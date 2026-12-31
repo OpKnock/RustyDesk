@@ -128,3 +128,9 @@ The full license texts are in `shell/winrust/LICENSE-MIT` and `shell/winrust/LIC
 RustyDesk builds it unchanged as the optional companion installer `RustyDesk-Shell-Tools.exe`
 (Task Manager, Topbar taskbar, Rust Explorer / ReShell, Debloat, Purge, WinTools, and the other
 WinRust plugins listed in `shell/winrust/payload.txt`). See `shell/winrust/RUSTYDESK-NOTICE.md`.
+
+## RustyDesk (this project)
+
+RustyDesk is created and maintained by **Mehul Wagde (OpKnock)** — <https://github.com/OpKnock>.
+Derived from RustyFiles (MIT) and incorporating WinRust (MIT OR Apache-2.0) as an optional companion.
+RustyDesk itself is licensed under the MIT License (see `LICENSE`).

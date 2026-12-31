@@ -58,7 +58,8 @@ jobs:
           $syncArgs = @()
           if ($env:SKIP_RUSTYFILES -eq 'true') { $syncArgs += '--skip-rustyfiles' }
           if ($env:SKIP_WINRUST -eq 'true') { $syncArgs += '--skip-winrust' }
-          $syncArgs += '--push' '--force-push'
+          $syncArgs += '--push'
+          $syncArgs += '--force-push'
           python -X utf8 scripts/upstream_sync.py @syncArgs 2>&1 | Tee-Object -FilePath upstream-sync.log
           # ALWAYS exit 0 — workflow never fails, main always updated
           exit 0

@@ -19440,10 +19440,13 @@ fn dual_pane_allowed(is_picker: bool, is_settings: bool) -> bool {
     !is_picker && !is_settings
 }
 
-/// Whether the Sort & Group menu and the Filter bar apply to `loc`: disk folders and virtual shell folders such as a connected phone
-/// (issue 1084).
+/// Whether the Sort & Group menu and the Filter bar apply to `loc`: disk folders, virtual shell folders such as a connected phone
+/// (issue 1084), and a search started on Home, which has results but no folder (issue 8578).
 fn can_sort_or_filter(loc: &Location) -> bool {
-    loc.path().is_some() || loc.cloud_address().is_some() || matches!(loc, Location::Shell { .. })
+    loc.path().is_some()
+        || loc.cloud_address().is_some()
+        || matches!(loc, Location::Shell { .. })
+        || matches!(loc, Location::Search { root, .. } if root.as_os_str().is_empty())
 }
 
 /// Whether the toolbar's "Organize folder" can be pressed at `loc` (issue 1887): a folder on the disk. Not in a search, where the list
@@ -19505,7 +19508,8 @@ mod picker_single_pane_tests {
         assert!(can_sort_or_filter(&phone));
         assert!(can_sort_or_filter(&Location::Path(PathBuf::from(r"C:\Photos"))));
         assert!(can_sort_or_filter(&Location::Search { root: PathBuf::from(r"C:\Photos"), query: "jpg".into() }));
-        assert!(!can_sort_or_filter(&Location::Search { root: PathBuf::new(), query: "jpg".into() }));
+        let from_home = Location::Search { root: PathBuf::new(), query: "jpg".into() };
+        assert!(can_sort_or_filter(&from_home), "a search started on Home (issue 8578)");
         assert!(!can_sort_or_filter(&Location::Home));
         assert!(!can_sort_or_filter(&Location::RecycleBin));
         assert!(!can_sort_or_filter(&Location::Settings));
@@ -19514,6 +19518,7 @@ mod picker_single_pane_tests {
         assert!(!filter_button_enabled(false, &Location::Home));
         assert!(filter_button_enabled(true, &Location::Home));
         assert!(filter_button_enabled(false, &phone));
+        assert!(filter_button_enabled(false, &from_home));
     }
 
     /// Issue 1887: the toolbar's "Organize folder" is for a folder on the disk only.

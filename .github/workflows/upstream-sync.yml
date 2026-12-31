@@ -71,7 +71,7 @@ jobs:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           if (-not (Test-Path upstream-sync.log)) { exit 0 }
-          $tail = Get-Content upstream-sync.log -Tail 80 -Raw
+          $tail = Get-Content upstream-sync.log -Tail 80 | Out-String
           $needsReview = $tail -match 'CONFLICT|VALIDATION FAILED|needs a manual merge|compilation error|cargo check failed'
           if (-not $needsReview) { exit 0 }
           $title = 'Upstream sync: review recommended (auto-pushed)'

@@ -1,4 +1,5 @@
 upstream-sync: fetching gelenmedya/rustyfiles main
-upstream-sync: merging 60 new upstream commit(s) from ef0aaf4a66
-upstream-sync:  34 files changed, 1313 insertions(+), 165 deletions(-)
-upstream-sync: validating with cargo check (this can take a few minutes)
+upstream-sync: merging 113 new upstream commit(s) from 640bfa09a0
+upstream-sync: both deleted: warning: in the working copy of 'upstream-sync.log', CRLF will be replaced by LF the next time Git touches it
+upstream-sync: resolved by rebranding upstream's side: addons.json
+upstream-sync: WARNING: some conflicts could not be auto-resolved, forcing ours

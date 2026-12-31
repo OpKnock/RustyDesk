@@ -1,3 +1,4 @@
 upstream-sync: fetching gelenmedya/rustyfiles main
 upstream-sync: merging 60 new upstream commit(s) from ef0aaf4a66
 upstream-sync:  34 files changed, 1313 insertions(+), 165 deletions(-)
+upstream-sync: validating with cargo check (this can take a few minutes)

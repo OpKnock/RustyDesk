@@ -5,9 +5,10 @@ Short rules for a tool that writes code here (and for the person driving it). Th
 
 ## Before you write anything
 
-1. **Work from today's `main` of `gelenmedya/rustydesk`.** Fixes land every day. In a fork, `origin`
-   is the fork, and its `main` is usually behind, so name the real repository:
-   `git fetch https://github.com/OpKnock/RustyDesk main && git rebase FETCH_HEAD`.
+1. **Work from today's `main` of `OpKnock/RustyDesk`.** RustyDesk is a derivative of
+   [RustyFiles](https://github.com/gelenmedya/rustyfiles) that syncs upstream through
+   `.github/workflows/upstream-sync.yml`; pull new upstream work with that workflow or
+   `python scripts/upstream_sync.py --push`, never by force-pushing over `main`.
    Read the code as it is there, not the released version the issue was written against.
 2. **Check that the work is still open.** Read the whole issue, its last comments included, and search
    the open and recently merged pull requests for the same fix (`gh pr list --state all --search "<issue number or words>"`).

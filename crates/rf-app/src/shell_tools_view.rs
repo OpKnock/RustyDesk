@@ -337,7 +337,8 @@ impl Render for ShellToolsView {
 
 #[cfg(test)]
 mod tests {
-    use super::*;
+    // Explicit imports: `use super::*` would also pull in `gpui::test` (its attribute macro) and shadow `#[test]`.
+    use super::{ASSET, DOWNLOAD_URL, TOOLS, download};
 
     #[test]
     fn download_url_points_at_the_release_asset() {

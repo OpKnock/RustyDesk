@@ -531,7 +531,8 @@ impl Render for AiView {
 
 #[cfg(test)]
 mod tests {
-    use super::*;
+    // Explicit imports: `use super::*` would also pull in `gpui::test` (its attribute macro) and shadow `#[test]`.
+    use super::{AiConfig, build_request, endpoint, folder_context, parse_reply};
 
     fn cfg() -> AiConfig {
         AiConfig {

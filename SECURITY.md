@@ -2,8 +2,7 @@
 
 ## Supported versions
 
-Only the latest release gets security fixes. On Windows, open Settings › System › Updates › Check for updates.
-For the Microsoft Store edition, check for updates in the Store.
+Only the latest release gets security fixes. Open Settings › Updates › Check for updates to update an installed copy.
 
 | Version | Supported |
 |---|---|
@@ -32,9 +31,13 @@ connections on the local network. Reports about any of them are welcome.
 
 ## Scope
 
-In scope: the rustydesk app for Windows and macOS, its Open / Save dialog component, the Dock and
-desktop, DirectLook, Ferry, the archive and copy engines, the updater, and the hyperdownload
-add-on. Out of scope: problems that need an attacker who already runs code as your user or as an
-administrator, and bugs in Windows or macOS themselves (report those to Microsoft or Apple).
+In scope: the RustyDesk app for Windows, its Open / Save dialog component, the Dock and desktop,
+DirectLook, Ferry, RustyDesk AI (including how the API key is handled), the Shell Tools download
+and launch path, the archive and copy engines, the updater, and the hyperdownload add-on. WinRust's
+own components in `RustyDesk-Shell-Tools.exe` (Task Manager, Topbar, Rust Explorer / ReShell,
+Debloat, Purge, WinTools) are upstream WinRust code — report those to
+<https://github.com/HuhDept/WinRust> as well. Out of scope: problems that need an attacker who
+already runs code as your user or as an administrator, and bugs in Windows itself (report those to
+Microsoft).
 
 Thanks to everyone who has reported problems privately so far, among them Ruchir317.

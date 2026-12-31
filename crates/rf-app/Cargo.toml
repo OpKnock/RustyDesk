@@ -5,6 +5,9 @@ edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
 publish.workspace = true
+# The ai_view and shell_tools_view test modules use explicit imports to avoid pulling in
+# gpui::test's attribute macro; the recursion limit is raised as a safety net.
+recursion_limit = "256"
 
 [[bin]]
 name = "rustydesk"

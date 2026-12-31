@@ -1,8 +1,3 @@
 upstream-sync: fetching gelenmedya/rustyfiles main
-upstream-sync: merging 19 new upstream commit(s) from d68764cdf0
-upstream-sync: resolved by rebranding upstream's side: crates/rf-app/src/settings.rs
-upstream-sync: resolved by rebranding upstream's side: crates/rf-elevate/build.rs
-upstream-sync: resolved by rebranding upstream's side: crates/rf-launcher/build.rs
-upstream-sync: resolved by rebranding upstream's side: crates/rf-shellguard/build.rs
-upstream-sync: resolved by rebranding upstream's side: crates/rf-win/src/app_icon.rs
-upstream-sync: validating with cargo check (this can take a few minutes)
+upstream-sync: merging 60 new upstream commit(s) from ef0aaf4a66
+upstream-sync:  34 files changed, 1313 insertions(+), 165 deletions(-)

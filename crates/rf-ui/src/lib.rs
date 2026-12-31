@@ -1,4 +1,4 @@
-//! Shared GPUI controls and layout for rustyfiles.
+//! Shared GPUI controls and layout for rustydesk.
 
 pub mod a11y;
 mod assets;

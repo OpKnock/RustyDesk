@@ -1,13 +1,13 @@
 # Writing the update notes
 
-People read about an update in two places: the release notes on GitHub, and the "What's new" page that opens in rustyfiles after an
+People read about an update in two places: the release notes on GitHub, and the "What's new" page that opens in rustydesk after an
 update. Both are for someone who wants to know in ten seconds whether there is something for them.
 
 ## The release notes on GitHub
 
 The order, top to bottom:
 
-1. **One line on how to get it.** "Already have rustyfiles? It updates itself." and links to the Windows installer and the Mac image.
+1. **One line on how to get it.** "Already have rustydesk? It updates itself." and links to the Windows installer and the Mac image.
 2. **Highlights.** Three to five changes most people will notice. Each has a heading, a picture, one to three sentences, and where to
    turn it on.
 3. **New**, then **Faster**, then **Fixed**, grouped by area (Files and folders, Previews, Tabs, Dock, Add-ons...).
@@ -15,7 +15,7 @@ The order, top to bottom:
 5. **Downloads** and **Thanks**, folded with `<details>`.
 
 `<!-- virustotal -->` stays the last thing: the VirusTotal workflow replaces everything after that mark. An important release keeps
-its `<!-- rustyfiles: important -->` line, which the updater looks for.
+its `<!-- rustydesk: important -->` line, which the updater looks for.
 
 ### The words
 
@@ -52,7 +52,7 @@ After:
 ### The template
 
 ```markdown
-**Already have rustyfiles? It updates itself.** New here? Get it for [Windows](...) or [Mac](...), or see [all downloads](#downloads).
+**Already have rustydesk? It updates itself.** New here? Get it for [Windows](...) or [Mac](...), or see [all downloads](#downloads).
 
 ## Highlights
 

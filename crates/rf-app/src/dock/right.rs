@@ -1,8 +1,8 @@
 //! The right island: a network and a volume symbol (they show the real state and open our own control centre, `control_centre.rs`;
-//! with "rustyfiles denetim merkezini kullan" off they open Windows' quick settings as before), a thin separator, the time and the date in two
-//! lines (they open our own calendar panel, `cal_view.rs`; Windows' notification centre and calendar with "rustyfiles takvimini kullan"
+//! with "rustydesk denetim merkezini kullan" off they open Windows' quick settings as before), a thin separator, the time and the date in two
+//! lines (they open our own calendar panel, `cal_view.rs`; Windows' notification centre and calendar with "rustydesk takvimini kullan"
 //! off) and a bell (our own notification panel, `notif_view.rs`, with a badge carrying the count of notifications while there are
-//! any; Windows' notification centre with "rustyfiles bildirim panelini kullan" off). All of it is the user's
+//! any; Windows' notification centre with "rustydesk bildirim panelini kullan" off). All of it is the user's
 //! own click on that element; nothing here ever presses a key by itself.
 //!
 //! THE SYMBOLS follow the system: the volume symbol is the level in steps, muted, or no sound device; the network symbol is Ethernet,
@@ -1202,13 +1202,13 @@ fn language_poll_needed(mon: MonId, cx: &App) -> bool {
         .is_none_or(|s| s.dock_hyperisland || (!hidden && !status_order::is_hidden(&s.dock_status_hidden, Status::Language)))
 }
 
-/// The input language as the island reads it. `RUSTYFILES_DOCK_LANG=ENG` stands in for a second keyboard layout on a PC that has one,
+/// The input language as the island reads it. `RUSTYDESK_DOCK_LANG=ENG` stands in for a second keyboard layout on a PC that has one,
 /// so that the button can be looked at there (a developer's switch: a click still asks the window in front, which then has nothing
 /// to switch to).
 fn read_language() -> rf_win::inputlang::Current {
     static OVERRIDE: std::sync::OnceLock<Option<String>> = std::sync::OnceLock::new();
     let code = OVERRIDE.get_or_init(|| {
-        std::env::var("RUSTYFILES_DOCK_LANG")
+        std::env::var("RUSTYDESK_DOCK_LANG")
             .ok()
             .map(|v| v.trim().to_string())
             .filter(|v| !v.is_empty())
@@ -1275,17 +1275,17 @@ fn lit_status(open: Option<geo::PanelId>, from: Option<Status>, buttons: &[Statu
     }
 }
 
-/// Whether the symbols open our own control centre (the setting "rustyfiles denetim merkezini kullan"; on by default).
+/// Whether the symbols open our own control centre (the setting "rustydesk denetim merkezini kullan"; on by default).
 fn own_control_centre(cx: &App) -> bool {
     cx.try_global::<crate::settings::Settings>().is_none_or(|s| s.dock_own_control_centre)
 }
 
-/// Whether the clock opens our own calendar (the setting "rustyfiles takvimini kullan"; on by default).
+/// Whether the clock opens our own calendar (the setting "rustydesk takvimini kullan"; on by default).
 fn own_calendar(cx: &App) -> bool {
     cx.try_global::<crate::settings::Settings>().is_none_or(|s| s.dock_own_calendar)
 }
 
-/// Whether the bell opens our own notification panel (the setting "rustyfiles bildirim panelini kullan"; on by default).
+/// Whether the bell opens our own notification panel (the setting "rustydesk bildirim panelini kullan"; on by default).
 fn own_notifications(cx: &App) -> bool {
     cx.try_global::<crate::settings::Settings>().is_none_or(|s| s.dock_own_notifications)
 }

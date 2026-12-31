@@ -1142,15 +1142,15 @@
  },
  {
   "id": "e67eea17",
-  "key": "Klasörler ve Win+E rustyfiles ile açılır. Önce scripts\\install.ps1 ile kurun (şu an derleme klasöründen çalışıyor).",
-  "tr": "Klasörler ve Win+E rustyfiles ile açılır. Önce scripts\\install.ps1 ile kurun (şu an derleme klasöründen çalışıyor).",
-  "en": "Folders and Win+E open in rustyfiles. Install it first with scripts\\install.ps1 (currently running from the build folder)."
+  "key": "Klasörler ve Win+E rustydesk ile açılır. Önce scripts\\install.ps1 ile kurun (şu an derleme klasöründen çalışıyor).",
+  "tr": "Klasörler ve Win+E rustydesk ile açılır. Önce scripts\\install.ps1 ile kurun (şu an derleme klasöründen çalışıyor).",
+  "en": "Folders and Win+E open in rustydesk. Install it first with scripts\\install.ps1 (currently running from the build folder)."
  },
  {
   "id": "86ffdbca",
-  "key": "Klasörler ve Win+E rustyfiles ile açılır. Yalnızca bu kullanıcı için, istediğiniz an geri alınır.",
-  "tr": "Klasörler ve Win+E rustyfiles ile açılır. Yalnızca bu kullanıcı için, istediğiniz an geri alınır.",
-  "en": "Folders and Win+E open in rustyfiles. Applies to this user only and can be reverted at any time."
+  "key": "Klasörler ve Win+E rustydesk ile açılır. Yalnızca bu kullanıcı için, istediğiniz an geri alınır.",
+  "tr": "Klasörler ve Win+E rustydesk ile açılır. Yalnızca bu kullanıcı için, istediğiniz an geri alınır.",
+  "en": "Folders and Win+E open in rustydesk. Applies to this user only and can be reverted at any time."
  },
  {
   "id": "e733698e",
@@ -1244,15 +1244,15 @@
  },
  {
   "id": "ca7298dc",
-  "key": "Arşivleri rustyfiles ile aç",
-  "tr": "Arşivleri rustyfiles ile aç",
-  "en": "Open archives with rustyfiles"
+  "key": "Arşivleri rustydesk ile aç",
+  "tr": "Arşivleri rustydesk ile aç",
+  "en": "Open archives with rustydesk"
  },
  {
   "id": "ea38eca8",
-  "key": "Zip, 7z, rar, tar için varsayılan uygulama Windows'ta seçilir. Açılan sayfada rustyfiles'ı varsayılan yapın.",
-  "tr": "Zip, 7z, rar, tar için varsayılan uygulama Windows'ta seçilir. Açılan sayfada rustyfiles'ı varsayılan yapın.",
-  "en": "The default app for zip, 7z, rar and tar is chosen in Windows. Make rustyfiles the default on the page that opens."
+  "key": "Zip, 7z, rar, tar için varsayılan uygulama Windows'ta seçilir. Açılan sayfada rustydesk'ı varsayılan yapın.",
+  "tr": "Zip, 7z, rar, tar için varsayılan uygulama Windows'ta seçilir. Açılan sayfada rustydesk'ı varsayılan yapın.",
+  "en": "The default app for zip, 7z, rar and tar is chosen in Windows. Make rustydesk the default on the page that opens."
  },
  {
   "id": "819bdc03",
@@ -2462,15 +2462,15 @@
  },
  {
   "id": "2220b7a5",
-  "key": "rustyfiles {v} indiriliyor",
-  "tr": "rustyfiles {v} indiriliyor",
-  "en": "Downloading rustyfiles {v}"
+  "key": "rustydesk {v} indiriliyor",
+  "tr": "rustydesk {v} indiriliyor",
+  "en": "Downloading rustydesk {v}"
  },
  {
   "id": "7daa795d",
-  "key": "rustyfiles {v} hazır",
-  "tr": "rustyfiles {v} hazır",
-  "en": "rustyfiles {v} is ready"
+  "key": "rustydesk {v} hazır",
+  "tr": "rustydesk {v} hazır",
+  "en": "rustydesk {v} is ready"
  },
  {
   "id": "099cc52a",
@@ -2780,27 +2780,27 @@
  },
  {
   "id": "cf1e0c2e",
-  "key": "rustyfiles bilgisayarımda 100.000 dosyalık klasörü {ours} sürede açtı, Dosya Gezgini {theirs}.",
-  "tr": "rustyfiles bilgisayarımda 100.000 dosyalık klasörü {ours} sürede açtı, Dosya Gezgini {theirs}.",
-  "en": "rustyfiles opened a 100,000-file folder on my PC in {ours}. File Explorer took {theirs}."
+  "key": "rustydesk bilgisayarımda 100.000 dosyalık klasörü {ours} sürede açtı, Dosya Gezgini {theirs}.",
+  "tr": "rustydesk bilgisayarımda 100.000 dosyalık klasörü {ours} sürede açtı, Dosya Gezgini {theirs}.",
+  "en": "rustydesk opened a 100,000-file folder on my PC in {ours}. File Explorer took {theirs}."
  },
  {
   "id": "f8fbf8fa",
-  "key": "rustyfiles bu bilgisayarda büyük klasörü Dosya Gezgini'nden {x} hızlı açtı.",
-  "tr": "rustyfiles bu bilgisayarda büyük klasörü Dosya Gezgini'nden {x} hızlı açtı.",
-  "en": "On this PC, rustyfiles opened the big folder {x} faster than File Explorer."
+  "key": "rustydesk bu bilgisayarda büyük klasörü Dosya Gezgini'nden {x} hızlı açtı.",
+  "tr": "rustydesk bu bilgisayarda büyük klasörü Dosya Gezgini'nden {x} hızlı açtı.",
+  "en": "On this PC, rustydesk opened the big folder {x} faster than File Explorer."
  },
  {
   "id": "cee01668",
-  "key": "rustyfiles motorları ve Windows",
-  "tr": "rustyfiles motorları ve Windows",
-  "en": "rustyfiles' engines and Windows'"
+  "key": "rustydesk motorları ve Windows",
+  "tr": "rustydesk motorları ve Windows",
+  "en": "rustydesk' engines and Windows'"
  },
  {
   "id": "8fcddc58",
-  "key": "rustyfiles: Windows için hızlı, ücretsiz ve açık kaynak dosya yöneticisi.",
-  "tr": "rustyfiles: Windows için hızlı, ücretsiz ve açık kaynak dosya yöneticisi.",
-  "en": "rustyfiles: a fast, free and open-source file manager for Windows."
+  "key": "rustydesk: Windows için hızlı, ücretsiz ve açık kaynak dosya yöneticisi.",
+  "tr": "rustydesk: Windows için hızlı, ücretsiz ve açık kaynak dosya yöneticisi.",
+  "en": "rustydesk: a fast, free and open-source file manager for Windows."
  },
  {
   "id": "74633f5a",
@@ -2906,9 +2906,9 @@
  },
  {
   "id": "252ff602",
-  "key": "rustyfiles ücretsiz ve tek kişinin emeği. Beğendiysen GitHub'da bir yıldız ver: başkalarının da bulmasına yardım eder.",
-  "tr": "rustyfiles ücretsiz ve tek kişinin emeği. Beğendiysen GitHub'da bir yıldız ver: başkalarının da bulmasına yardım eder.",
-  "en": "rustyfiles is free and made by one person. If you like it, star it on GitHub: it helps others find it."
+  "key": "rustydesk ücretsiz ve tek kişinin emeği. Beğendiysen GitHub'da bir yıldız ver: başkalarının da bulmasına yardım eder.",
+  "tr": "rustydesk ücretsiz ve tek kişinin emeği. Beğendiysen GitHub'da bir yıldız ver: başkalarının da bulmasına yardım eder.",
+  "en": "rustydesk is free and made by one person. If you like it, star it on GitHub: it helps others find it."
  },
  {
   "id": "c0ac6ae1",
@@ -3500,9 +3500,9 @@
  },
  {
   "id": "a28aaea5",
-  "key": "rustyfiles güncel.",
-  "tr": "rustyfiles güncel.",
-  "en": "rustyfiles is up to date."
+  "key": "rustydesk güncel.",
+  "tr": "rustydesk güncel.",
+  "en": "rustydesk is up to date."
  },
  {
   "id": "809a61d8",
@@ -3566,9 +3566,9 @@
  },
  {
   "id": "30b905e5",
-  "key": "rustyfiles işinize yarıyorsa başkalarının da bulmasına yardım eder.",
-  "tr": "rustyfiles işinize yarıyorsa başkalarının da bulmasına yardım eder.",
-  "en": "If rustyfiles is useful to you, it helps others find it."
+  "key": "rustydesk işinize yarıyorsa başkalarının da bulmasına yardım eder.",
+  "tr": "rustydesk işinize yarıyorsa başkalarının da bulmasına yardım eder.",
+  "en": "If rustydesk is useful to you, it helps others find it."
  },
  {
   "id": "fb2db8ea",
@@ -3590,9 +3590,9 @@
  },
  {
   "id": "bc982215",
-  "key": "rustyfiles işinize yarıyor mu? GitHub'da bir yıldız, başkalarının da bulmasına yardım eder.",
-  "tr": "rustyfiles işinize yarıyor mu? GitHub'da bir yıldız, başkalarının da bulmasına yardım eder.",
-  "en": "Enjoying rustyfiles? A star on GitHub helps others find it."
+  "key": "rustydesk işinize yarıyor mu? GitHub'da bir yıldız, başkalarının da bulmasına yardım eder.",
+  "tr": "rustydesk işinize yarıyor mu? GitHub'da bir yıldız, başkalarının da bulmasına yardım eder.",
+  "en": "Enjoying rustydesk? A star on GitHub helps others find it."
  },
  {
   "id": "86fc237f",
@@ -3608,21 +3608,21 @@
  },
  {
   "id": "6685455e",
-  "key": "Aç / Kaydet pencerelerinde rustyfiles",
-  "tr": "Aç / Kaydet pencerelerinde rustyfiles",
-  "en": "rustyfiles in Open / Save dialogs"
+  "key": "Aç / Kaydet pencerelerinde rustydesk",
+  "tr": "Aç / Kaydet pencerelerinde rustydesk",
+  "en": "rustydesk in Open / Save dialogs"
  },
  {
   "id": "17d99477",
-  "key": "Uygulamaların dosya açma, kaydetme ve klasör seçme pencereleri rustyfiles ile açılır. Pencereye kendi seçeneklerini ekleyen uygulamalarda Windows'un penceresi açılır. Açık uygulamalarda, yeniden başlatınca geçerli olur.",
-  "tr": "Uygulamaların dosya açma, kaydetme ve klasör seçme pencereleri rustyfiles ile açılır. Pencereye kendi seçeneklerini ekleyen uygulamalarda Windows'un penceresi açılır. Açık uygulamalarda, yeniden başlatınca geçerli olur.",
-  "en": "Apps' open, save and select-folder dialogs open in rustyfiles. Apps that add their own options to the dialog keep Windows' one. Apps already running pick it up once restarted."
+  "key": "Uygulamaların dosya açma, kaydetme ve klasör seçme pencereleri rustydesk ile açılır. Pencereye kendi seçeneklerini ekleyen uygulamalarda Windows'un penceresi açılır. Açık uygulamalarda, yeniden başlatınca geçerli olur.",
+  "tr": "Uygulamaların dosya açma, kaydetme ve klasör seçme pencereleri rustydesk ile açılır. Pencereye kendi seçeneklerini ekleyen uygulamalarda Windows'un penceresi açılır. Açık uygulamalarda, yeniden başlatınca geçerli olur.",
+  "en": "Apps' open, save and select-folder dialogs open in rustydesk. Apps that add their own options to the dialog keep Windows' one. Apps already running pick it up once restarted."
  },
  {
   "id": "dc29599a",
-  "key": "rustyfiles_dialog.dll bulunamadı: rustyfiles'ı kurulum betiğiyle kurun.",
-  "tr": "rustyfiles_dialog.dll bulunamadı: rustyfiles'ı kurulum betiğiyle kurun.",
-  "en": "rustyfiles_dialog.dll is missing: install rustyfiles with the install script."
+  "key": "rustydesk_dialog.dll bulunamadı: rustydesk'ı kurulum betiğiyle kurun.",
+  "tr": "rustydesk_dialog.dll bulunamadı: rustydesk'ı kurulum betiğiyle kurun.",
+  "en": "rustydesk_dialog.dll is missing: install rustydesk with the install script."
  },
  {
   "id": "95e66d77",
@@ -4221,9 +4221,9 @@
  },
  {
   "id": "346e8945",
-  "key": "Windows başladığında rustyfiles'ı aç",
-  "tr": "Windows başladığında rustyfiles'ı aç",
-  "en": "Open rustyfiles when Windows starts"
+  "key": "Windows başladığında rustydesk'ı aç",
+  "tr": "Windows başladığında rustydesk'ı aç",
+  "en": "Open rustydesk when Windows starts"
  },
  {
   "id": "e6672c8e",
@@ -4821,15 +4821,15 @@
  },
  {
   "id": "05fcfc72",
-  "key": "Kopyalama, taşıma, sıkıştırma 10 saniyeden uzun sürdüyse ve rustyfiles önde değilse",
-  "tr": "Kopyalama, taşıma, sıkıştırma 10 saniyeden uzun sürdüyse ve rustyfiles önde değilse",
-  "en": "When copying, moving or compressing took over 10 seconds and rustyfiles isn't in front"
+  "key": "Kopyalama, taşıma, sıkıştırma 10 saniyeden uzun sürdüyse ve rustydesk önde değilse",
+  "tr": "Kopyalama, taşıma, sıkıştırma 10 saniyeden uzun sürdüyse ve rustydesk önde değilse",
+  "en": "When copying, moving or compressing took over 10 seconds and rustydesk isn't in front"
  },
  {
   "id": "bcbb332c",
-  "key": "rustyfiles'ı aç",
-  "tr": "rustyfiles'ı aç",
-  "en": "Open rustyfiles"
+  "key": "rustydesk'ı aç",
+  "tr": "rustydesk'ı aç",
+  "en": "Open rustydesk"
  },
  {
   "id": "26a92876",
@@ -5229,9 +5229,9 @@
  },
  {
   "id": "7c98a34c",
-  "key": "rustyfiles'ta aç",
-  "tr": "rustyfiles'ta aç",
-  "en": "Open in rustyfiles"
+  "key": "rustydesk'ta aç",
+  "tr": "rustydesk'ta aç",
+  "en": "Open in rustydesk"
  },
  {
   "id": "69c2d458",
@@ -5290,9 +5290,9 @@
  },
  {
   "id": "effdf47b",
-  "key": "Açılınca rustyfiles arka planda çalışır ve Windows başladığında açılır (bildirim alanında simge)",
-  "tr": "Açılınca rustyfiles arka planda çalışır ve Windows başladığında açılır (bildirim alanında simge)",
-  "en": "When on, rustyfiles keeps running in the background and opens when Windows starts (icon in the notification area)"
+  "key": "Açılınca rustydesk arka planda çalışır ve Windows başladığında açılır (bildirim alanında simge)",
+  "tr": "Açılınca rustydesk arka planda çalışır ve Windows başladığında açılır (bildirim alanında simge)",
+  "en": "When on, rustydesk keeps running in the background and opens when Windows starts (icon in the notification area)"
  },
  {
   "id": "38e53d30",
@@ -5440,9 +5440,9 @@
  },
  {
   "id": "1a86cf38",
-  "key": "Boşluk ile önizleme. Ayrı bir program olarak çalışır: rustyfiles'ı yavaşlatmaz, biri kapanınca öteki etkilenmez.",
-  "tr": "Boşluk ile önizleme. Ayrı bir program olarak çalışır: rustyfiles'ı yavaşlatmaz, biri kapanınca öteki etkilenmez.",
-  "en": "Preview with Space. Runs as a separate program: it doesn't slow rustyfiles down, and if one closes the other is unaffected."
+  "key": "Boşluk ile önizleme. Ayrı bir program olarak çalışır: rustydesk'ı yavaşlatmaz, biri kapanınca öteki etkilenmez.",
+  "tr": "Boşluk ile önizleme. Ayrı bir program olarak çalışır: rustydesk'ı yavaşlatmaz, biri kapanınca öteki etkilenmez.",
+  "en": "Preview with Space. Runs as a separate program: it doesn't slow rustydesk down, and if one closes the other is unaffected."
  },
  {
   "id": "9605c848",
@@ -5901,9 +5901,9 @@
  },
  {
   "id": "badacddf",
-  "key": "Uyarılar ve hatalar rustyfiles.log dosyasına yazılır (en çok 1 MB; dolunca eskisi .old olur). Bir sorunu bildirirken eklenebilir.",
-  "tr": "Uyarılar ve hatalar rustyfiles.log dosyasına yazılır (en çok 1 MB; dolunca eskisi .old olur). Bir sorunu bildirirken eklenebilir.",
-  "en": "Warnings and errors are written to rustyfiles.log (1 MB at most; a full one becomes .old). It can be attached when reporting a problem."
+  "key": "Uyarılar ve hatalar rustydesk.log dosyasına yazılır (en çok 1 MB; dolunca eskisi .old olur). Bir sorunu bildirirken eklenebilir.",
+  "tr": "Uyarılar ve hatalar rustydesk.log dosyasına yazılır (en çok 1 MB; dolunca eskisi .old olur). Bir sorunu bildirirken eklenebilir.",
+  "en": "Warnings and errors are written to rustydesk.log (1 MB at most; a full one becomes .old). It can be attached when reporting a problem."
  },
  {
   "id": "234605c0",
@@ -6171,9 +6171,9 @@
  },
  {
   "id": "c9f93dc1",
-  "key": "Ekranın altında üç yüzen ada: Başlat ve arama, uygulamalar, sistem simgeleri ve saat. Ayrı bir süreç olarak çalışır ve rustyfiles kapansa da açık kalır; Windows görev çubuğuna dokunmaz.",
-  "tr": "Ekranın altında üç yüzen ada: Başlat ve arama, uygulamalar, sistem simgeleri ve saat. Ayrı bir süreç olarak çalışır ve rustyfiles kapansa da açık kalır; Windows görev çubuğuna dokunmaz.",
-  "en": "Three floating islands at the bottom of the screen: Start and search, apps, system icons and the clock. It runs as a process of its own and stays open when rustyfiles closes; the Windows taskbar is left as it is."
+  "key": "Ekranın altında üç yüzen ada: Başlat ve arama, uygulamalar, sistem simgeleri ve saat. Ayrı bir süreç olarak çalışır ve rustydesk kapansa da açık kalır; Windows görev çubuğuna dokunmaz.",
+  "tr": "Ekranın altında üç yüzen ada: Başlat ve arama, uygulamalar, sistem simgeleri ve saat. Ayrı bir süreç olarak çalışır ve rustydesk kapansa da açık kalır; Windows görev çubuğuna dokunmaz.",
+  "en": "Three floating islands at the bottom of the screen: Start and search, apps, system icons and the clock. It runs as a process of its own and stays open when rustydesk closes; the Windows taskbar is left as it is."
  },
  {
   "id": "857a1cdb",
@@ -6291,9 +6291,9 @@
  },
  {
   "id": "dc8493b0",
-  "key": "Bu Windows sürümünde ya da ekran görüntüsü kenarlığı izni kapalıyken rustyfiles pencereleri ekran görüntülerinde, kayıtlarda ve ekran paylaşımında görünmez.",
-  "tr": "Bu Windows sürümünde ya da ekran görüntüsü kenarlığı izni kapalıyken rustyfiles pencereleri ekran görüntülerinde, kayıtlarda ve ekran paylaşımında görünmez.",
-  "en": "On this version of Windows, or while the screenshot border permission is off, rustyfiles windows do not appear in screenshots, recordings or screen sharing."
+  "key": "Bu Windows sürümünde ya da ekran görüntüsü kenarlığı izni kapalıyken rustydesk pencereleri ekran görüntülerinde, kayıtlarda ve ekran paylaşımında görünmez.",
+  "tr": "Bu Windows sürümünde ya da ekran görüntüsü kenarlığı izni kapalıyken rustydesk pencereleri ekran görüntülerinde, kayıtlarda ve ekran paylaşımında görünmez.",
+  "en": "On this version of Windows, or while the screenshot border permission is off, rustydesk windows do not appear in screenshots, recordings or screen sharing."
  },
  {
   "id": "ae35b06a",
@@ -6309,9 +6309,9 @@
  },
  {
   "id": "7aaebf4d",
-  "key": "Dosyaları aramak için rustyfiles'ı arka planda başlat",
-  "tr": "Dosyaları aramak için rustyfiles'ı arka planda başlat",
-  "en": "Start rustyfiles in the background to search files"
+  "key": "Dosyaları aramak için rustydesk'ı arka planda başlat",
+  "tr": "Dosyaları aramak için rustydesk'ı arka planda başlat",
+  "en": "Start rustydesk in the background to search files"
  },
  {
   "id": "4c46d867",
@@ -6471,27 +6471,27 @@
  },
  {
   "id": "c42ebb7e",
-  "key": "rustyfiles Başlat menüsünü kullan",
-  "tr": "rustyfiles Başlat menüsünü kullan",
-  "en": "Use the rustyfiles Start menu"
+  "key": "rustydesk Başlat menüsünü kullan",
+  "tr": "rustydesk Başlat menüsünü kullan",
+  "en": "Use the rustydesk Start menu"
  },
  {
   "id": "d95f3c3f",
-  "key": "Dock'taki logo ve arama alanı Windows'un Başlat menüsü yerine rustyfiles'ın kendi panelini açar. Kapalıyken Windows'un Başlat menüsü ve hızlı arama açılır.",
-  "tr": "Dock'taki logo ve arama alanı Windows'un Başlat menüsü yerine rustyfiles'ın kendi panelini açar. Kapalıyken Windows'un Başlat menüsü ve hızlı arama açılır.",
-  "en": "The dock's logo and search field open the rustyfiles Start panel instead of Windows' Start menu. When off, Windows' Start menu and the quick search open."
+  "key": "Dock'taki logo ve arama alanı Windows'un Başlat menüsü yerine rustydesk'ın kendi panelini açar. Kapalıyken Windows'un Başlat menüsü ve hızlı arama açılır.",
+  "tr": "Dock'taki logo ve arama alanı Windows'un Başlat menüsü yerine rustydesk'ın kendi panelini açar. Kapalıyken Windows'un Başlat menüsü ve hızlı arama açılır.",
+  "en": "The dock's logo and search field open the rustydesk Start panel instead of Windows' Start menu. When off, Windows' Start menu and the quick search open."
  },
  {
   "id": "7dbe8ecc",
-  "key": "rustyfiles denetim merkezini kullan",
-  "tr": "rustyfiles denetim merkezini kullan",
-  "en": "Use the rustyfiles control centre"
+  "key": "rustydesk denetim merkezini kullan",
+  "tr": "rustydesk denetim merkezini kullan",
+  "en": "Use the rustydesk control centre"
  },
  {
   "id": "77b68886",
-  "key": "Dock'taki ağ ve ses simgeleri Windows'un hızlı ayarları yerine rustyfiles'ın panelini açar: ses, ağ, Bluetooth, şimdi çalan, parlaklık. Kapalıyken Windows'un hızlı ayarları açılır.",
-  "tr": "Dock'taki ağ ve ses simgeleri Windows'un hızlı ayarları yerine rustyfiles'ın panelini açar: ses, ağ, Bluetooth, şimdi çalan, parlaklık. Kapalıyken Windows'un hızlı ayarları açılır.",
-  "en": "The dock's network and volume symbols open the rustyfiles panel instead of Windows' quick settings: sound, network, Bluetooth, now playing, brightness. When off, Windows' quick settings open."
+  "key": "Dock'taki ağ ve ses simgeleri Windows'un hızlı ayarları yerine rustydesk'ın panelini açar: ses, ağ, Bluetooth, şimdi çalan, parlaklık. Kapalıyken Windows'un hızlı ayarları açılır.",
+  "tr": "Dock'taki ağ ve ses simgeleri Windows'un hızlı ayarları yerine rustydesk'ın panelini açar: ses, ağ, Bluetooth, şimdi çalan, parlaklık. Kapalıyken Windows'un hızlı ayarları açılır.",
+  "en": "The dock's network and volume symbols open the rustydesk panel instead of Windows' quick settings: sound, network, Bluetooth, now playing, brightness. When off, Windows' quick settings open."
  },
  {
   "id": "a839a55a",
@@ -6921,15 +6921,15 @@
  },
  {
   "id": "11bc9f8f",
-  "key": "Kural dosyası okunamadı ve yan yana alınamadı; kurallar kaydedilmeyecek. rustyfiles'ı yeniden başlatın.",
-  "tr": "Kural dosyası okunamadı ve yan yana alınamadı; kurallar kaydedilmeyecek. rustyfiles'ı yeniden başlatın.",
-  "en": "The rules file could not be read or set aside; rules will not be saved. Restart rustyfiles."
+  "key": "Kural dosyası okunamadı ve yan yana alınamadı; kurallar kaydedilmeyecek. rustydesk'ı yeniden başlatın.",
+  "tr": "Kural dosyası okunamadı ve yan yana alınamadı; kurallar kaydedilmeyecek. rustydesk'ı yeniden başlatın.",
+  "en": "The rules file could not be read or set aside; rules will not be saved. Restart rustydesk."
  },
  {
   "id": "4bd0c988",
-  "key": "Kural dosyası şu an okunamıyor; yazmak onu ezebileceğinden kurallar kaydedilmeyecek. rustyfiles'ı yeniden başlatın.",
-  "tr": "Kural dosyası şu an okunamıyor; yazmak onu ezebileceğinden kurallar kaydedilmeyecek. rustyfiles'ı yeniden başlatın.",
-  "en": "The rules file cannot be read right now; writing could overwrite it, so rules will not be saved. Restart rustyfiles."
+  "key": "Kural dosyası şu an okunamıyor; yazmak onu ezebileceğinden kurallar kaydedilmeyecek. rustydesk'ı yeniden başlatın.",
+  "tr": "Kural dosyası şu an okunamıyor; yazmak onu ezebileceğinden kurallar kaydedilmeyecek. rustydesk'ı yeniden başlatın.",
+  "en": "The rules file cannot be read right now; writing could overwrite it, so rules will not be saved. Restart rustydesk."
  },
  {
   "id": "d5724b8b",
@@ -7149,9 +7149,9 @@
  },
  {
   "id": "9f4ea023",
-  "key": "rustyfiles'ın kendi ayar ve veri klasörü düzenlenemez",
-  "tr": "rustyfiles'ın kendi ayar ve veri klasörü düzenlenemez",
-  "en": "rustyfiles' own settings and data folder cannot be organized"
+  "key": "rustydesk'ın kendi ayar ve veri klasörü düzenlenemez",
+  "tr": "rustydesk'ın kendi ayar ve veri klasörü düzenlenemez",
+  "en": "rustydesk' own settings and data folder cannot be organized"
  },
  {
   "id": "7def4607",
@@ -7389,9 +7389,9 @@
  },
  {
   "id": "ce92e96d",
-  "key": "Klasör bulunamadı ya da açılamadı; kural kendiliğinden çalışmıyor. Klasör yerine gelince kuralı kaydedin ya da rustyfiles'ı yeniden başlatın.",
-  "tr": "Klasör bulunamadı ya da açılamadı; kural kendiliğinden çalışmıyor. Klasör yerine gelince kuralı kaydedin ya da rustyfiles'ı yeniden başlatın.",
-  "en": "The folder was not found or cannot be opened; the rule is not running by itself. Save the rule once the folder is back, or restart rustyfiles."
+  "key": "Klasör bulunamadı ya da açılamadı; kural kendiliğinden çalışmıyor. Klasör yerine gelince kuralı kaydedin ya da rustydesk'ı yeniden başlatın.",
+  "tr": "Klasör bulunamadı ya da açılamadı; kural kendiliğinden çalışmıyor. Klasör yerine gelince kuralı kaydedin ya da rustydesk'ı yeniden başlatın.",
+  "en": "The folder was not found or cannot be opened; the rule is not running by itself. Save the rule once the folder is back, or restart rustydesk."
  },
  {
   "id": "72318c2f",
@@ -7737,15 +7737,15 @@
  },
  {
   "id": "4b46b10d",
-  "key": "rustyfiles masaüstü (önizleme, deneme klasörü)",
-  "tr": "rustyfiles masaüstü (önizleme, deneme klasörü)",
-  "en": "rustyfiles desktop (preview, scratch folder)"
+  "key": "rustydesk masaüstü (önizleme, deneme klasörü)",
+  "tr": "rustydesk masaüstü (önizleme, deneme klasörü)",
+  "en": "rustydesk desktop (preview, scratch folder)"
  },
  {
   "id": "70095f3c",
-  "key": "rustyfiles masaüstü (önizleme)",
-  "tr": "rustyfiles masaüstü (önizleme)",
-  "en": "rustyfiles desktop (preview)"
+  "key": "rustydesk masaüstü (önizleme)",
+  "tr": "rustydesk masaüstü (önizleme)",
+  "en": "rustydesk desktop (preview)"
  },
  {
   "id": "33e5715f",
@@ -7821,9 +7821,9 @@
  },
  {
   "id": "b28bcc80",
-  "key": "Masaüstünü rustyfiles çizsin (deneysel)",
-  "tr": "Masaüstünü rustyfiles çizsin (deneysel)",
-  "en": "Let rustyfiles draw the desktop (experimental)"
+  "key": "Masaüstünü rustydesk çizsin (deneysel)",
+  "tr": "Masaüstünü rustydesk çizsin (deneysel)",
+  "en": "Let rustydesk draw the desktop (experimental)"
  },
  {
   "id": "f542bb4a",
@@ -7833,9 +7833,9 @@
  },
  {
   "id": "74012269",
-  "key": "Gerçek masaüstü korumalı: deneme kopyasına RUSTYFILES_DESKTOP_DIR verilmedi",
-  "tr": "Gerçek masaüstü korumalı: deneme kopyasına RUSTYFILES_DESKTOP_DIR verilmedi",
-  "en": "The real Desktop is protected: this test copy was not given RUSTYFILES_DESKTOP_DIR"
+  "key": "Gerçek masaüstü korumalı: deneme kopyasına RUSTYDESK_DESKTOP_DIR verilmedi",
+  "tr": "Gerçek masaüstü korumalı: deneme kopyasına RUSTYDESK_DESKTOP_DIR verilmedi",
+  "en": "The real Desktop is protected: this test copy was not given RUSTYDESK_DESKTOP_DIR"
  },
  {
   "id": "341083b0",
@@ -7923,15 +7923,15 @@
  },
  {
   "id": "c920928a",
-  "key": "rustyfiles takvimini kullan",
-  "tr": "rustyfiles takvimini kullan",
-  "en": "Use rustyfiles' calendar"
+  "key": "rustydesk takvimini kullan",
+  "tr": "rustydesk takvimini kullan",
+  "en": "Use rustydesk' calendar"
  },
  {
   "id": "2a186a48",
-  "key": "rustyfiles bildirim panelini kullan",
-  "tr": "rustyfiles bildirim panelini kullan",
-  "en": "Use rustyfiles' notification panel"
+  "key": "rustydesk bildirim panelini kullan",
+  "tr": "rustydesk bildirim panelini kullan",
+  "en": "Use rustydesk' notification panel"
  },
  {
   "id": "1d7d8489",
@@ -7947,27 +7947,27 @@
  },
  {
   "id": "fa8f574a",
-  "key": "Windows tuşu rustyfiles Başlat'ını açsın (deneysel)",
-  "tr": "Windows tuşu rustyfiles Başlat'ını açsın (deneysel)",
-  "en": "Windows key opens rustyfiles' Start (experimental)"
+  "key": "Windows tuşu rustydesk Başlat'ını açsın (deneysel)",
+  "tr": "Windows tuşu rustydesk Başlat'ını açsın (deneysel)",
+  "en": "Windows key opens rustydesk' Start (experimental)"
  },
  {
   "id": "7eb53d49",
-  "key": "Açıkken rustyfiles klavyeyi sistem genelinde bir kancayla dinler ve yalnızca Windows tuşuna tek başına basıp bırakmaya bakar; başka hiçbir tuşu saklamaz, kaydetmez ya da başka yere göndermez. Windows'un kendi Başlat menüsü açılmasın diye tek bir görünmez, hiçbir şey yapmayan tuş gönderir. Windows tuşlu kısayollara dokunmaz. rustyfiles durursa ya da takılırsa Windows eski davranışına döner.",
-  "tr": "Açıkken rustyfiles klavyeyi sistem genelinde bir kancayla dinler ve yalnızca Windows tuşuna tek başına basıp bırakmaya bakar; başka hiçbir tuşu saklamaz, kaydetmez ya da başka yere göndermez. Windows'un kendi Başlat menüsü açılmasın diye tek bir görünmez, hiçbir şey yapmayan tuş gönderir. Windows tuşlu kısayollara dokunmaz. rustyfiles durursa ya da takılırsa Windows eski davranışına döner.",
-  "en": "While on, rustyfiles listens to the keyboard with a system-wide hook and looks only at a tap of the Windows key by itself; it does not store, record or forward any other key. To keep Windows' own Start menu from opening it sends one invisible key that does nothing. Shortcuts that use the Windows key are left alone. If rustyfiles stops or stalls, Windows goes back to its own behaviour."
+  "key": "Açıkken rustydesk klavyeyi sistem genelinde bir kancayla dinler ve yalnızca Windows tuşuna tek başına basıp bırakmaya bakar; başka hiçbir tuşu saklamaz, kaydetmez ya da başka yere göndermez. Windows'un kendi Başlat menüsü açılmasın diye tek bir görünmez, hiçbir şey yapmayan tuş gönderir. Windows tuşlu kısayollara dokunmaz. rustydesk durursa ya da takılırsa Windows eski davranışına döner.",
+  "tr": "Açıkken rustydesk klavyeyi sistem genelinde bir kancayla dinler ve yalnızca Windows tuşuna tek başına basıp bırakmaya bakar; başka hiçbir tuşu saklamaz, kaydetmez ya da başka yere göndermez. Windows'un kendi Başlat menüsü açılmasın diye tek bir görünmez, hiçbir şey yapmayan tuş gönderir. Windows tuşlu kısayollara dokunmaz. rustydesk durursa ya da takılırsa Windows eski davranışına döner.",
+  "en": "While on, rustydesk listens to the keyboard with a system-wide hook and looks only at a tap of the Windows key by itself; it does not store, record or forward any other key. To keep Windows' own Start menu from opening it sends one invisible key that does nothing. Shortcuts that use the Windows key are left alone. If rustydesk stops or stalls, Windows goes back to its own behaviour."
  },
  {
   "id": "0d6e292d",
-  "key": "Alt+Tab rustyfiles pencere değiştiricisini açsın (deneysel)",
-  "tr": "Alt+Tab rustyfiles pencere değiştiricisini açsın (deneysel)",
-  "en": "Alt+Tab opens rustyfiles' window switcher (experimental)"
+  "key": "Alt+Tab rustydesk pencere değiştiricisini açsın (deneysel)",
+  "tr": "Alt+Tab rustydesk pencere değiştiricisini açsın (deneysel)",
+  "en": "Alt+Tab opens rustydesk' window switcher (experimental)"
  },
  {
   "id": "147cbee7",
-  "key": "Açıkken rustyfiles klavyeyi sistem genelinde bir kancayla dinler ve yalnızca Alt+Tab'a (ve açıkken Sekme, oklar, Enter, Esc, Alt'ı bırakmaya) bakar; başka hiçbir tuşu saklamaz, kaydetmez ya da başka yere göndermez. Alt bırakılırken öndeki programın menü çubuğu etkinleşmesin diye tek bir görünmez, hiçbir şey yapmayan tuş gönderir. rustyfiles durursa ya da takılırsa Windows'un kendi Alt+Tab'ı geri gelir.",
-  "tr": "Açıkken rustyfiles klavyeyi sistem genelinde bir kancayla dinler ve yalnızca Alt+Tab'a (ve açıkken Sekme, oklar, Enter, Esc, Alt'ı bırakmaya) bakar; başka hiçbir tuşu saklamaz, kaydetmez ya da başka yere göndermez. Alt bırakılırken öndeki programın menü çubuğu etkinleşmesin diye tek bir görünmez, hiçbir şey yapmayan tuş gönderir. rustyfiles durursa ya da takılırsa Windows'un kendi Alt+Tab'ı geri gelir.",
-  "en": "While on, rustyfiles listens to the keyboard with a system-wide hook and looks only at Alt+Tab (and, while the switcher is open, Tab, the arrows, Enter, Esc and letting go of Alt); it does not store, record or forward any other key. To keep the menu bar of the program in front from activating when Alt is released it sends one invisible key that does nothing. If rustyfiles stops or stalls, Windows' own Alt+Tab comes back."
+  "key": "Açıkken rustydesk klavyeyi sistem genelinde bir kancayla dinler ve yalnızca Alt+Tab'a (ve açıkken Sekme, oklar, Enter, Esc, Alt'ı bırakmaya) bakar; başka hiçbir tuşu saklamaz, kaydetmez ya da başka yere göndermez. Alt bırakılırken öndeki programın menü çubuğu etkinleşmesin diye tek bir görünmez, hiçbir şey yapmayan tuş gönderir. rustydesk durursa ya da takılırsa Windows'un kendi Alt+Tab'ı geri gelir.",
+  "tr": "Açıkken rustydesk klavyeyi sistem genelinde bir kancayla dinler ve yalnızca Alt+Tab'a (ve açıkken Sekme, oklar, Enter, Esc, Alt'ı bırakmaya) bakar; başka hiçbir tuşu saklamaz, kaydetmez ya da başka yere göndermez. Alt bırakılırken öndeki programın menü çubuğu etkinleşmesin diye tek bir görünmez, hiçbir şey yapmayan tuş gönderir. rustydesk durursa ya da takılırsa Windows'un kendi Alt+Tab'ı geri gelir.",
+  "en": "While on, rustydesk listens to the keyboard with a system-wide hook and looks only at Alt+Tab (and, while the switcher is open, Tab, the arrows, Enter, Esc and letting go of Alt); it does not store, record or forward any other key. To keep the menu bar of the program in front from activating when Alt is released it sends one invisible key that does nothing. If rustydesk stops or stalls, Windows' own Alt+Tab comes back."
  },
  {
   "id": "8395560c",
@@ -8019,9 +8019,9 @@
  },
  {
   "id": "35b8fa67",
-  "key": "Dock'taki bir uygulamanın simgesine sağ tıklayınca rustyfiles'ın kendi menüsü açılır: uygulamanın adı, Dock'a sabitle / Dock'tan kaldır ve pencereleri kapat. Dock'un sabitleme listesi kendisinindir; Windows'un görev çubuğu sabitlerine yazılmaz.",
-  "tr": "Dock'taki bir uygulamanın simgesine sağ tıklayınca rustyfiles'ın kendi menüsü açılır: uygulamanın adı, Dock'a sabitle / Dock'tan kaldır ve pencereleri kapat. Dock'un sabitleme listesi kendisinindir; Windows'un görev çubuğu sabitlerine yazılmaz.",
-  "en": "A right click on an app's icon in the dock opens rustyfiles' own menu: the app's name, pin to / remove from the dock, and close windows. The dock keeps its own list of pins; the Windows taskbar's pins are never written."
+  "key": "Dock'taki bir uygulamanın simgesine sağ tıklayınca rustydesk'ın kendi menüsü açılır: uygulamanın adı, Dock'a sabitle / Dock'tan kaldır ve pencereleri kapat. Dock'un sabitleme listesi kendisinindir; Windows'un görev çubuğu sabitlerine yazılmaz.",
+  "tr": "Dock'taki bir uygulamanın simgesine sağ tıklayınca rustydesk'ın kendi menüsü açılır: uygulamanın adı, Dock'a sabitle / Dock'tan kaldır ve pencereleri kapat. Dock'un sabitleme listesi kendisinindir; Windows'un görev çubuğu sabitlerine yazılmaz.",
+  "en": "A right click on an app's icon in the dock opens rustydesk' own menu: the app's name, pin to / remove from the dock, and close windows. The dock keeps its own list of pins; the Windows taskbar's pins are never written."
  },
  {
   "id": "fca9e5c0",
@@ -8295,15 +8295,15 @@
  },
  {
   "id": "ee680141",
-  "key": "Tepsi simgelerini rustyfiles de toplasın (deneysel)",
-  "tr": "Tepsi simgelerini rustyfiles de toplasın (deneysel)",
-  "en": "Let rustyfiles collect tray icons too (experimental)"
+  "key": "Tepsi simgelerini rustydesk de toplasın (deneysel)",
+  "tr": "Tepsi simgelerini rustydesk de toplasın (deneysel)",
+  "en": "Let rustydesk collect tray icons too (experimental)"
  },
  {
   "id": "4c5c2d8f",
-  "key": "Açıkken rustyfiles, programların bildirim alanına gönderdiği simge iletilerini Explorer'ın görev çubuğu penceresinin önünde bir pencereyle karşılar, kendine kaydeder ve her iletiyi değiştirmeden Explorer'a da iletir; Explorer'ın kendi tepsisi aynen çalışır. Dock simgeleri henüz göstermez. Kapatınca ya da rustyfiles durunca bu pencere kaldırılır ve programlardan simgelerini yeniden eklemeleri istenir. Her ileti Explorer'a da gittiği için Explorer'ın kendi listesi eksiksiz kalır.",
-  "tr": "Açıkken rustyfiles, programların bildirim alanına gönderdiği simge iletilerini Explorer'ın görev çubuğu penceresinin önünde bir pencereyle karşılar, kendine kaydeder ve her iletiyi değiştirmeden Explorer'a da iletir; Explorer'ın kendi tepsisi aynen çalışır. Dock simgeleri henüz göstermez. Kapatınca ya da rustyfiles durunca bu pencere kaldırılır ve programlardan simgelerini yeniden eklemeleri istenir. Her ileti Explorer'a da gittiği için Explorer'ın kendi listesi eksiksiz kalır.",
-  "en": "When on, rustyfiles receives the icon messages that programs send to the notification area with a window placed in front of the Explorer taskbar's window, keeps them, and also passes every message on to Explorer unchanged; Explorer's own tray works exactly as before. The dock does not show the icons yet. When you turn it off, or when rustyfiles stops, this window is removed and programs are asked to add their icons again. Because every message also goes to Explorer, Explorer's own list stays complete."
+  "key": "Açıkken rustydesk, programların bildirim alanına gönderdiği simge iletilerini Explorer'ın görev çubuğu penceresinin önünde bir pencereyle karşılar, kendine kaydeder ve her iletiyi değiştirmeden Explorer'a da iletir; Explorer'ın kendi tepsisi aynen çalışır. Dock simgeleri henüz göstermez. Kapatınca ya da rustydesk durunca bu pencere kaldırılır ve programlardan simgelerini yeniden eklemeleri istenir. Her ileti Explorer'a da gittiği için Explorer'ın kendi listesi eksiksiz kalır.",
+  "tr": "Açıkken rustydesk, programların bildirim alanına gönderdiği simge iletilerini Explorer'ın görev çubuğu penceresinin önünde bir pencereyle karşılar, kendine kaydeder ve her iletiyi değiştirmeden Explorer'a da iletir; Explorer'ın kendi tepsisi aynen çalışır. Dock simgeleri henüz göstermez. Kapatınca ya da rustydesk durunca bu pencere kaldırılır ve programlardan simgelerini yeniden eklemeleri istenir. Her ileti Explorer'a da gittiği için Explorer'ın kendi listesi eksiksiz kalır.",
+  "en": "When on, rustydesk receives the icon messages that programs send to the notification area with a window placed in front of the Explorer taskbar's window, keeps them, and also passes every message on to Explorer unchanged; Explorer's own tray works exactly as before. The dock does not show the icons yet. When you turn it off, or when rustydesk stops, this window is removed and programs are asked to add their icons again. Because every message also goes to Explorer, Explorer's own list stays complete."
  },
  {
   "id": "445037c1",
@@ -8313,9 +8313,9 @@
  },
  {
   "id": "cb8c604c",
-  "key": "Dock çalıştığı sürece Windows'un görev çubuğu ve bildirim alanı simgeleri gizlenir; dock durunca geri gelir. Windows'un hiçbir görev çubuğu ayarı değiştirilmez. rustyfiles beklenmedik biçimde durursa küçük bir yardımcı program (rustyfiles-shellguard.exe) görev çubuğunu bir iki saniye içinde geri getirir; yardımcı çalışmıyorsa görev çubuğu gizlenmez. Windows tuşu ve Windows'un kendi açılır pencereleri (Başlat, hızlı ayarlar, saat) hâlâ gizli görev çubuğunun yerine göre açılır; Windows tuşunun rustyfiles Başlat'ını açması için aşağıdaki Windows tuşu anahtarını da açmanız önerilir.",
-  "tr": "Dock çalıştığı sürece Windows'un görev çubuğu ve bildirim alanı simgeleri gizlenir; dock durunca geri gelir. Windows'un hiçbir görev çubuğu ayarı değiştirilmez. rustyfiles beklenmedik biçimde durursa küçük bir yardımcı program (rustyfiles-shellguard.exe) görev çubuğunu bir iki saniye içinde geri getirir; yardımcı çalışmıyorsa görev çubuğu gizlenmez. Windows tuşu ve Windows'un kendi açılır pencereleri (Başlat, hızlı ayarlar, saat) hâlâ gizli görev çubuğunun yerine göre açılır; Windows tuşunun rustyfiles Başlat'ını açması için aşağıdaki Windows tuşu anahtarını da açmanız önerilir.",
-  "en": "While the dock runs, the Windows taskbar and its notification-area icons are hidden; they come back when the dock stops. None of Windows' taskbar settings is changed. If rustyfiles stops unexpectedly, a small helper program (rustyfiles-shellguard.exe) brings the taskbar back within a second or two; if the helper is not running, the taskbar is not hidden. The Windows key and Windows' own flyouts (Start, quick settings, clock) still open where the hidden taskbar was; to have the Windows key open the rustyfiles Start panel, turn on the Windows key switch below as well."
+  "key": "Dock çalıştığı sürece Windows'un görev çubuğu ve bildirim alanı simgeleri gizlenir; dock durunca geri gelir. Windows'un hiçbir görev çubuğu ayarı değiştirilmez. rustydesk beklenmedik biçimde durursa küçük bir yardımcı program (rustydesk-shellguard.exe) görev çubuğunu bir iki saniye içinde geri getirir; yardımcı çalışmıyorsa görev çubuğu gizlenmez. Windows tuşu ve Windows'un kendi açılır pencereleri (Başlat, hızlı ayarlar, saat) hâlâ gizli görev çubuğunun yerine göre açılır; Windows tuşunun rustydesk Başlat'ını açması için aşağıdaki Windows tuşu anahtarını da açmanız önerilir.",
+  "tr": "Dock çalıştığı sürece Windows'un görev çubuğu ve bildirim alanı simgeleri gizlenir; dock durunca geri gelir. Windows'un hiçbir görev çubuğu ayarı değiştirilmez. rustydesk beklenmedik biçimde durursa küçük bir yardımcı program (rustydesk-shellguard.exe) görev çubuğunu bir iki saniye içinde geri getirir; yardımcı çalışmıyorsa görev çubuğu gizlenmez. Windows tuşu ve Windows'un kendi açılır pencereleri (Başlat, hızlı ayarlar, saat) hâlâ gizli görev çubuğunun yerine göre açılır; Windows tuşunun rustydesk Başlat'ını açması için aşağıdaki Windows tuşu anahtarını da açmanız önerilir.",
+  "en": "While the dock runs, the Windows taskbar and its notification-area icons are hidden; they come back when the dock stops. None of Windows' taskbar settings is changed. If rustydesk stops unexpectedly, a small helper program (rustydesk-shellguard.exe) brings the taskbar back within a second or two; if the helper is not running, the taskbar is not hidden. The Windows key and Windows' own flyouts (Start, quick settings, clock) still open where the hidden taskbar was; to have the Windows key open the rustydesk Start panel, turn on the Windows key switch below as well."
  },
  {
   "id": "7719c317",
@@ -8631,15 +8631,15 @@
  },
  {
   "id": "edda4d66",
-  "key": "Windows'un ayarları yalnızca okunur, hiçbir zaman değiştirilmez. \"Windows ayarını izle\" seçiliyken simge Windows'un kendi ayarına göre görünür; \"Göster\" ve \"Gizle\" yalnızca rustyfiles masaüstünü etkiler, Explorer'ın masaüstüne dokunmaz.",
-  "tr": "Windows'un ayarları yalnızca okunur, hiçbir zaman değiştirilmez. \"Windows ayarını izle\" seçiliyken simge Windows'un kendi ayarına göre görünür; \"Göster\" ve \"Gizle\" yalnızca rustyfiles masaüstünü etkiler, Explorer'ın masaüstüne dokunmaz.",
-  "en": "Windows' settings are only read and never changed. With \"Follow Windows' setting\" an icon appears as Windows' own setting says; \"Show\" and \"Hide\" affect only the rustyfiles desktop and leave Explorer's desktop alone."
+  "key": "Windows'un ayarları yalnızca okunur, hiçbir zaman değiştirilmez. \"Windows ayarını izle\" seçiliyken simge Windows'un kendi ayarına göre görünür; \"Göster\" ve \"Gizle\" yalnızca rustydesk masaüstünü etkiler, Explorer'ın masaüstüne dokunmaz.",
+  "tr": "Windows'un ayarları yalnızca okunur, hiçbir zaman değiştirilmez. \"Windows ayarını izle\" seçiliyken simge Windows'un kendi ayarına göre görünür; \"Göster\" ve \"Gizle\" yalnızca rustydesk masaüstünü etkiler, Explorer'ın masaüstüne dokunmaz.",
+  "en": "Windows' settings are only read and never changed. With \"Follow Windows' setting\" an icon appears as Windows' own setting says; \"Show\" and \"Hide\" affect only the rustydesk desktop and leave Explorer's desktop alone."
  },
  {
   "id": "688c5828",
-  "key": "rustyfiles masaüstü kapalı: seçimleriniz kaydedilir ve masaüstü açılınca uygulanır.",
-  "tr": "rustyfiles masaüstü kapalı: seçimleriniz kaydedilir ve masaüstü açılınca uygulanır.",
-  "en": "The rustyfiles desktop is off: your choices are saved and applied when the desktop is turned on."
+  "key": "rustydesk masaüstü kapalı: seçimleriniz kaydedilir ve masaüstü açılınca uygulanır.",
+  "tr": "rustydesk masaüstü kapalı: seçimleriniz kaydedilir ve masaüstü açılınca uygulanır.",
+  "en": "The rustydesk desktop is off: your choices are saved and applied when the desktop is turned on."
  },
  {
   "id": "71329280",
@@ -8661,9 +8661,9 @@
  },
  {
   "id": "00ab9813",
-  "key": "Çift tıklayınca rustyfiles'ta açılır; sağ tık menüsünde Özellikler (Sistem) vardır.",
-  "tr": "Çift tıklayınca rustyfiles'ta açılır; sağ tık menüsünde Özellikler (Sistem) vardır.",
-  "en": "A double click opens it in rustyfiles; its right-click menu has Properties (System)."
+  "key": "Çift tıklayınca rustydesk'ta açılır; sağ tık menüsünde Özellikler (Sistem) vardır.",
+  "tr": "Çift tıklayınca rustydesk'ta açılır; sağ tık menüsünde Özellikler (Sistem) vardır.",
+  "en": "A double click opens it in rustydesk; its right-click menu has Properties (System)."
  },
  {
   "id": "1c9b0657",
@@ -9015,9 +9015,9 @@
  },
  {
   "id": "ac337139",
-  "key": "Explorer kabuk olarak çalışmıyorsa Windows tuşu hiçbir şey açmaz: Windows tuşunun rustyfiles Başlat'ını açması için bu anahtar GEREKLİDİR (Explorer çalışırken de Windows'un Başlat'ı yerine rustyfiles'ınki açılır). Açıkken rustyfiles klavyeyi sistem genelinde bir kancayla dinler ve yalnızca Windows tuşuna tek başına basıp bırakmaya (ve Windows tuşuyla E ya da D'ye) bakar; başka hiçbir tuşu saklamaz, kaydetmez ya da başka yere göndermez. Windows'un kendi Başlat menüsü açılmasın diye tek bir görünmez, hiçbir şey yapmayan tuş gönderir. Explorer kabuk değilken Win+E bir rustyfiles penceresi açar, Win+D masaüstünü gösterir; Windows tuşlu diğer kısayollara dokunmaz. rustyfiles durursa ya da takılırsa Windows eski davranışına döner.",
-  "tr": "Explorer kabuk olarak çalışmıyorsa Windows tuşu hiçbir şey açmaz: Windows tuşunun rustyfiles Başlat'ını açması için bu anahtar GEREKLİDİR (Explorer çalışırken de Windows'un Başlat'ı yerine rustyfiles'ınki açılır). Açıkken rustyfiles klavyeyi sistem genelinde bir kancayla dinler ve yalnızca Windows tuşuna tek başına basıp bırakmaya (ve Windows tuşuyla E ya da D'ye) bakar; başka hiçbir tuşu saklamaz, kaydetmez ya da başka yere göndermez. Windows'un kendi Başlat menüsü açılmasın diye tek bir görünmez, hiçbir şey yapmayan tuş gönderir. Explorer kabuk değilken Win+E bir rustyfiles penceresi açar, Win+D masaüstünü gösterir; Windows tuşlu diğer kısayollara dokunmaz. rustyfiles durursa ya da takılırsa Windows eski davranışına döner.",
-  "en": "While Explorer is not the shell, the Windows key opens nothing: this switch is NEEDED for the Windows key to open the rustyfiles Start panel (with Explorer running, rustyfiles' Start opens instead of Windows'). While on, rustyfiles listens to the keyboard with a system-wide hook and looks only at a tap of the Windows key by itself (and at the Windows key with E or D); it does not store, record or forward any other key. To keep Windows' own Start menu from opening it sends one invisible key that does nothing. While Explorer is not the shell, Win+E opens a rustyfiles window and Win+D shows the desktop; other shortcuts that use the Windows key are left alone. If rustyfiles stops or stalls, Windows goes back to its own behaviour."
+  "key": "Explorer kabuk olarak çalışmıyorsa Windows tuşu hiçbir şey açmaz: Windows tuşunun rustydesk Başlat'ını açması için bu anahtar GEREKLİDİR (Explorer çalışırken de Windows'un Başlat'ı yerine rustydesk'ınki açılır). Açıkken rustydesk klavyeyi sistem genelinde bir kancayla dinler ve yalnızca Windows tuşuna tek başına basıp bırakmaya (ve Windows tuşuyla E ya da D'ye) bakar; başka hiçbir tuşu saklamaz, kaydetmez ya da başka yere göndermez. Windows'un kendi Başlat menüsü açılmasın diye tek bir görünmez, hiçbir şey yapmayan tuş gönderir. Explorer kabuk değilken Win+E bir rustydesk penceresi açar, Win+D masaüstünü gösterir; Windows tuşlu diğer kısayollara dokunmaz. rustydesk durursa ya da takılırsa Windows eski davranışına döner.",
+  "tr": "Explorer kabuk olarak çalışmıyorsa Windows tuşu hiçbir şey açmaz: Windows tuşunun rustydesk Başlat'ını açması için bu anahtar GEREKLİDİR (Explorer çalışırken de Windows'un Başlat'ı yerine rustydesk'ınki açılır). Açıkken rustydesk klavyeyi sistem genelinde bir kancayla dinler ve yalnızca Windows tuşuna tek başına basıp bırakmaya (ve Windows tuşuyla E ya da D'ye) bakar; başka hiçbir tuşu saklamaz, kaydetmez ya da başka yere göndermez. Windows'un kendi Başlat menüsü açılmasın diye tek bir görünmez, hiçbir şey yapmayan tuş gönderir. Explorer kabuk değilken Win+E bir rustydesk penceresi açar, Win+D masaüstünü gösterir; Windows tuşlu diğer kısayollara dokunmaz. rustydesk durursa ya da takılırsa Windows eski davranışına döner.",
+  "en": "While Explorer is not the shell, the Windows key opens nothing: this switch is NEEDED for the Windows key to open the rustydesk Start panel (with Explorer running, rustydesk' Start opens instead of Windows'). While on, rustydesk listens to the keyboard with a system-wide hook and looks only at a tap of the Windows key by itself (and at the Windows key with E or D); it does not store, record or forward any other key. To keep Windows' own Start menu from opening it sends one invisible key that does nothing. While Explorer is not the shell, Win+E opens a rustydesk window and Win+D shows the desktop; other shortcuts that use the Windows key are left alone. If rustydesk stops or stalls, Windows goes back to its own behaviour."
  },
  {
   "id": "5efd64a5",
@@ -9177,27 +9177,27 @@
  },
  {
   "id": "54113b92",
-  "key": "Başlat, arama ve denetim merkeziyle ekranın altında üç yüzen ada.\nKendi masaüstümüz (duvar kâğıdı ve simgeler), Explorer'ınkinin üstünde.\nProgramların tepsi simgeleri Dock'ta.\nDock çalıştığı sürece Windows görev çubuğu gizlenir; Dock durunca geri gelir.\nWindows tuşu ve Alt+Tab, Windows'unkini değil rustyfiles'ınkini açar.",
-  "tr": "Başlat, arama ve denetim merkeziyle ekranın altında üç yüzen ada.\nKendi masaüstümüz (duvar kâğıdı ve simgeler), Explorer'ınkinin üstünde.\nProgramların tepsi simgeleri Dock'ta.\nDock çalıştığı sürece Windows görev çubuğu gizlenir; Dock durunca geri gelir.\nWindows tuşu ve Alt+Tab, Windows'unkini değil rustyfiles'ınkini açar.",
-  "en": "Three floating islands at the bottom of the screen, with Start, search and the control centre.\nOur own desktop (wallpaper and icons), over Explorer's.\nThe programs' tray icons are in the Dock.\nWhile the Dock runs, Windows' taskbar is hidden; it comes back when the Dock stops.\nThe Windows key and Alt+Tab open rustyfiles' Start and switcher, not Windows'."
+  "key": "Başlat, arama ve denetim merkeziyle ekranın altında üç yüzen ada.\nKendi masaüstümüz (duvar kâğıdı ve simgeler), Explorer'ınkinin üstünde.\nProgramların tepsi simgeleri Dock'ta.\nDock çalıştığı sürece Windows görev çubuğu gizlenir; Dock durunca geri gelir.\nWindows tuşu ve Alt+Tab, Windows'unkini değil rustydesk'ınkini açar.",
+  "tr": "Başlat, arama ve denetim merkeziyle ekranın altında üç yüzen ada.\nKendi masaüstümüz (duvar kâğıdı ve simgeler), Explorer'ınkinin üstünde.\nProgramların tepsi simgeleri Dock'ta.\nDock çalıştığı sürece Windows görev çubuğu gizlenir; Dock durunca geri gelir.\nWindows tuşu ve Alt+Tab, Windows'unkini değil rustydesk'ınkini açar.",
+  "en": "Three floating islands at the bottom of the screen, with Start, search and the control centre.\nOur own desktop (wallpaper and icons), over Explorer's.\nThe programs' tray icons are in the Dock.\nWhile the Dock runs, Windows' taskbar is hidden; it comes back when the Dock stops.\nThe Windows key and Alt+Tab open rustydesk' Start and switcher, not Windows'."
  },
  {
   "id": "063918f8",
-  "key": "Görev çubuğu gizlenemedi: rustyfiles-shellguard.exe program dosyasının yanında bulunamadı.",
-  "tr": "Görev çubuğu gizlenemedi: rustyfiles-shellguard.exe program dosyasının yanında bulunamadı.",
-  "en": "The taskbar could not be hidden: rustyfiles-shellguard.exe was not found next to the program."
+  "key": "Görev çubuğu gizlenemedi: rustydesk-shellguard.exe program dosyasının yanında bulunamadı.",
+  "tr": "Görev çubuğu gizlenemedi: rustydesk-shellguard.exe program dosyasının yanında bulunamadı.",
+  "en": "The taskbar could not be hidden: rustydesk-shellguard.exe was not found next to the program."
  },
  {
   "id": "31ecc0bf",
-  "key": "Görev çubuğu gizlenemedi: yardımcı program (rustyfiles-shellguard.exe) çalıştığını bildirmedi.",
-  "tr": "Görev çubuğu gizlenemedi: yardımcı program (rustyfiles-shellguard.exe) çalıştığını bildirmedi.",
-  "en": "The taskbar could not be hidden: the helper program (rustyfiles-shellguard.exe) did not confirm that it is running."
+  "key": "Görev çubuğu gizlenemedi: yardımcı program (rustydesk-shellguard.exe) çalıştığını bildirmedi.",
+  "tr": "Görev çubuğu gizlenemedi: yardımcı program (rustydesk-shellguard.exe) çalıştığını bildirmedi.",
+  "en": "The taskbar could not be hidden: the helper program (rustydesk-shellguard.exe) did not confirm that it is running."
  },
  {
   "id": "783e6d3f",
-  "key": "Görev çubuğu geri getirildi: yardımcı program (rustyfiles-shellguard.exe) durdu.",
-  "tr": "Görev çubuğu geri getirildi: yardımcı program (rustyfiles-shellguard.exe) durdu.",
-  "en": "The taskbar was brought back: the helper program (rustyfiles-shellguard.exe) stopped."
+  "key": "Görev çubuğu geri getirildi: yardımcı program (rustydesk-shellguard.exe) durdu.",
+  "tr": "Görev çubuğu geri getirildi: yardımcı program (rustydesk-shellguard.exe) durdu.",
+  "en": "The taskbar was brought back: the helper program (rustydesk-shellguard.exe) stopped."
  },
  {
   "id": "a7859007",
@@ -9243,15 +9243,15 @@
  },
  {
   "id": "a872ef8b",
-  "key": "Windows tuşu ve Alt+Tab için klavye, sistem genelinde bir kancayla dinlenir; yalnızca Windows tuşuna tek başına basmaya (ve Windows tuşuyla E ya da D'ye) ve Alt+Tab'a (açıkken Sekme, oklar, Enter, Esc ve Alt'ı bırakmaya da) bakılır, başka hiçbir tuşu saklamaz, kaydetmez ya da başka yere göndermez. Windows'un kendi Başlat menüsü ve öndeki programın menü çubuğu açılmasın diye tek bir görünmez, hiçbir şey yapmayan tuş gönderilir. Explorer kabuk değilken Win+E bir rustyfiles penceresi açar, Win+D masaüstünü gösterir; Windows tuşlu diğer kısayollara dokunulmaz. rustyfiles durursa ya da takılırsa Windows eski davranışına döner.",
-  "tr": "Windows tuşu ve Alt+Tab için klavye, sistem genelinde bir kancayla dinlenir; yalnızca Windows tuşuna tek başına basmaya (ve Windows tuşuyla E ya da D'ye) ve Alt+Tab'a (açıkken Sekme, oklar, Enter, Esc ve Alt'ı bırakmaya da) bakılır, başka hiçbir tuşu saklamaz, kaydetmez ya da başka yere göndermez. Windows'un kendi Başlat menüsü ve öndeki programın menü çubuğu açılmasın diye tek bir görünmez, hiçbir şey yapmayan tuş gönderilir. Explorer kabuk değilken Win+E bir rustyfiles penceresi açar, Win+D masaüstünü gösterir; Windows tuşlu diğer kısayollara dokunulmaz. rustyfiles durursa ya da takılırsa Windows eski davranışına döner.",
-  "en": "For the Windows key and Alt+Tab the keyboard is listened to with a system-wide hook; it only looks at the Windows key pressed alone (and the Windows key with E or D) and at Alt+Tab (and, while the switcher is open, Tab, the arrows, Enter, Esc and releasing Alt), and does not keep, record or forward any other key. So that Windows' own Start menu and the foreground program's menu bar do not open, one invisible key that does nothing is sent. While Explorer is not the shell, Win+E opens a rustyfiles window and Win+D shows the desktop; other shortcuts with the Windows key are left alone. If rustyfiles stops or hangs, Windows goes back to its old behaviour."
+  "key": "Windows tuşu ve Alt+Tab için klavye, sistem genelinde bir kancayla dinlenir; yalnızca Windows tuşuna tek başına basmaya (ve Windows tuşuyla E ya da D'ye) ve Alt+Tab'a (açıkken Sekme, oklar, Enter, Esc ve Alt'ı bırakmaya da) bakılır, başka hiçbir tuşu saklamaz, kaydetmez ya da başka yere göndermez. Windows'un kendi Başlat menüsü ve öndeki programın menü çubuğu açılmasın diye tek bir görünmez, hiçbir şey yapmayan tuş gönderilir. Explorer kabuk değilken Win+E bir rustydesk penceresi açar, Win+D masaüstünü gösterir; Windows tuşlu diğer kısayollara dokunulmaz. rustydesk durursa ya da takılırsa Windows eski davranışına döner.",
+  "tr": "Windows tuşu ve Alt+Tab için klavye, sistem genelinde bir kancayla dinlenir; yalnızca Windows tuşuna tek başına basmaya (ve Windows tuşuyla E ya da D'ye) ve Alt+Tab'a (açıkken Sekme, oklar, Enter, Esc ve Alt'ı bırakmaya da) bakılır, başka hiçbir tuşu saklamaz, kaydetmez ya da başka yere göndermez. Windows'un kendi Başlat menüsü ve öndeki programın menü çubuğu açılmasın diye tek bir görünmez, hiçbir şey yapmayan tuş gönderilir. Explorer kabuk değilken Win+E bir rustydesk penceresi açar, Win+D masaüstünü gösterir; Windows tuşlu diğer kısayollara dokunulmaz. rustydesk durursa ya da takılırsa Windows eski davranışına döner.",
+  "en": "For the Windows key and Alt+Tab the keyboard is listened to with a system-wide hook; it only looks at the Windows key pressed alone (and the Windows key with E or D) and at Alt+Tab (and, while the switcher is open, Tab, the arrows, Enter, Esc and releasing Alt), and does not keep, record or forward any other key. So that Windows' own Start menu and the foreground program's menu bar do not open, one invisible key that does nothing is sent. While Explorer is not the shell, Win+E opens a rustydesk window and Win+D shows the desktop; other shortcuts with the Windows key are left alone. If rustydesk stops or hangs, Windows goes back to its old behaviour."
  },
  {
   "id": "b2489267",
-  "key": "Windows'un hiçbir görev çubuğu ayarı değiştirilmez. Görev çubuğu, Dock durunca geri gelir. Dock beklenmedik biçimde ölürse küçük bir yardımcı program (rustyfiles-shellguard.exe) onu bir iki saniye içinde geri getirir; yardımcı çalışmıyorsa görev çubuğu hiç gizlenmez.",
-  "tr": "Windows'un hiçbir görev çubuğu ayarı değiştirilmez. Görev çubuğu, Dock durunca geri gelir. Dock beklenmedik biçimde ölürse küçük bir yardımcı program (rustyfiles-shellguard.exe) onu bir iki saniye içinde geri getirir; yardımcı çalışmıyorsa görev çubuğu hiç gizlenmez.",
-  "en": "No Windows taskbar setting is changed. The taskbar comes back when the Dock stops. If the Dock dies unexpectedly, a small helper program (rustyfiles-shellguard.exe) brings it back within a second or two; if the helper is not running, the taskbar is not hidden at all."
+  "key": "Windows'un hiçbir görev çubuğu ayarı değiştirilmez. Görev çubuğu, Dock durunca geri gelir. Dock beklenmedik biçimde ölürse küçük bir yardımcı program (rustydesk-shellguard.exe) onu bir iki saniye içinde geri getirir; yardımcı çalışmıyorsa görev çubuğu hiç gizlenmez.",
+  "tr": "Windows'un hiçbir görev çubuğu ayarı değiştirilmez. Görev çubuğu, Dock durunca geri gelir. Dock beklenmedik biçimde ölürse küçük bir yardımcı program (rustydesk-shellguard.exe) onu bir iki saniye içinde geri getirir; yardımcı çalışmıyorsa görev çubuğu hiç gizlenmez.",
+  "en": "No Windows taskbar setting is changed. The taskbar comes back when the Dock stops. If the Dock dies unexpectedly, a small helper program (rustydesk-shellguard.exe) brings it back within a second or two; if the helper is not running, the taskbar is not hidden at all."
  },
  {
   "id": "5d229a97",
@@ -9369,9 +9369,9 @@
  },
  {
   "id": "2142b9ce",
-  "key": "rustyfiles ayarları",
-  "tr": "rustyfiles ayarları",
-  "en": "rustyfiles settings"
+  "key": "rustydesk ayarları",
+  "tr": "rustydesk ayarları",
+  "en": "rustydesk settings"
  },
  {
   "id": "dbb620a7",
@@ -9774,9 +9774,9 @@
  },
  {
   "id": "633435a8",
-  "key": "rustyfiles arka planda çalışırken gösterilmez: tek simge rustyfiles'ınkidir",
-  "tr": "rustyfiles arka planda çalışırken gösterilmez: tek simge rustyfiles'ınkidir",
-  "en": "Not shown while rustyfiles runs in the background: then rustyfiles' icon is the only one"
+  "key": "rustydesk arka planda çalışırken gösterilmez: tek simge rustydesk'ınkidir",
+  "tr": "rustydesk arka planda çalışırken gösterilmez: tek simge rustydesk'ınkidir",
+  "en": "Not shown while rustydesk runs in the background: then rustydesk' icon is the only one"
  },
  {
   "id": "535c8baa",
@@ -10438,21 +10438,21 @@
  },
  {
   "id": "8978479c",
-  "key": "Merhaba, ben Özer. rustyfiles'ı tek başıma, boş zamanlarımda geliştiriyorum. İşine yarıyorsa bana bir kahve ısmarlar mısın?",
-  "tr": "Merhaba, ben Özer. rustyfiles'ı tek başıma, boş zamanlarımda geliştiriyorum. İşine yarıyorsa bana bir kahve ısmarlar mısın?",
-  "en": "Hi, I'm Özer. I build rustyfiles on my own, in my spare time. If it helps you, would you buy me a coffee?"
+  "key": "Merhaba, ben Özer. rustydesk'ı tek başıma, boş zamanlarımda geliştiriyorum. İşine yarıyorsa bana bir kahve ısmarlar mısın?",
+  "tr": "Merhaba, ben Özer. rustydesk'ı tek başıma, boş zamanlarımda geliştiriyorum. İşine yarıyorsa bana bir kahve ısmarlar mısın?",
+  "en": "Hi, I'm Özer. I build rustydesk on my own, in my spare time. If it helps you, would you buy me a coffee?"
  },
  {
   "id": "8219562e",
-  "key": "rustyfiles'ı şimdiye kadar {n} kez açtın; demek ki işine yarıyor. Bir kahveyle destek olursan bir sonraki özellik biraz daha çabuk gelir.",
-  "tr": "rustyfiles'ı şimdiye kadar {n} kez açtın; demek ki işine yarıyor. Bir kahveyle destek olursan bir sonraki özellik biraz daha çabuk gelir.",
-  "en": "You've opened rustyfiles {n} times so far, so it must be earning its keep. A coffee helps the next feature arrive a little sooner."
+  "key": "rustydesk'ı şimdiye kadar {n} kez açtın; demek ki işine yarıyor. Bir kahveyle destek olursan bir sonraki özellik biraz daha çabuk gelir.",
+  "tr": "rustydesk'ı şimdiye kadar {n} kez açtın; demek ki işine yarıyor. Bir kahveyle destek olursan bir sonraki özellik biraz daha çabuk gelir.",
+  "en": "You've opened rustydesk {n} times so far, so it must be earning its keep. A coffee helps the next feature arrive a little sooner."
  },
  {
   "id": "aa48f133",
-  "key": "rustyfiles ücretsiz, reklamsız ve açık kaynak; öyle de kalacak. Yaşaması, senin gibi kullananların küçük desteklerine bağlı.",
-  "tr": "rustyfiles ücretsiz, reklamsız ve açık kaynak; öyle de kalacak. Yaşaması, senin gibi kullananların küçük desteklerine bağlı.",
-  "en": "rustyfiles is free, ad-free and open source, and it will stay that way. It lives on small support from people like you."
+  "key": "rustydesk ücretsiz, reklamsız ve açık kaynak; öyle de kalacak. Yaşaması, senin gibi kullananların küçük desteklerine bağlı.",
+  "tr": "rustydesk ücretsiz, reklamsız ve açık kaynak; öyle de kalacak. Yaşaması, senin gibi kullananların küçük desteklerine bağlı.",
+  "en": "rustydesk is free, ad-free and open source, and it will stay that way. It lives on small support from people like you."
  },
  {
   "id": "d42a0144",
@@ -10480,9 +10480,9 @@
  },
  {
   "id": "7f657a3a",
-  "key": "rustyfiles'ı tek başıma geliştiriyorum; her destek, devam etmeme yardım eder.",
-  "tr": "rustyfiles'ı tek başıma geliştiriyorum; her destek, devam etmeme yardım eder.",
-  "en": "I build rustyfiles on my own; every bit of support helps me keep going."
+  "key": "rustydesk'ı tek başıma geliştiriyorum; her destek, devam etmeme yardım eder.",
+  "tr": "rustydesk'ı tek başıma geliştiriyorum; her destek, devam etmeme yardım eder.",
+  "en": "I build rustydesk on my own; every bit of support helps me keep going."
  },
  {
   "id": "b96dcc2f",
@@ -10492,33 +10492,33 @@
  },
  {
   "id": "27a4fe13",
-  "key": "Bu bilgisayardaki hız testinde rustyfiles {files} dosyalık bir klasörü Dosya Gezgini'nden {x} kat hızlı açtı.",
-  "tr": "Bu bilgisayardaki hız testinde rustyfiles {files} dosyalık bir klasörü Dosya Gezgini'nden {x} kat hızlı açtı.",
-  "en": "In the speed test on this PC, rustyfiles opened a folder of {files} files {x}× faster than File Explorer."
+  "key": "Bu bilgisayardaki hız testinde rustydesk {files} dosyalık bir klasörü Dosya Gezgini'nden {x} kat hızlı açtı.",
+  "tr": "Bu bilgisayardaki hız testinde rustydesk {files} dosyalık bir klasörü Dosya Gezgini'nden {x} kat hızlı açtı.",
+  "en": "In the speed test on this PC, rustydesk opened a folder of {files} files {x}× faster than File Explorer."
  },
  {
   "id": "73f2f739",
-  "key": "Bu bilgisayardaki hız testinde rustyfiles aynı klasörü gösterirken, Görev Yöneticisi'ne göre Dosya Gezgini'nden {x} kat daha az bellek kullandı.",
-  "tr": "Bu bilgisayardaki hız testinde rustyfiles aynı klasörü gösterirken, Görev Yöneticisi'ne göre Dosya Gezgini'nden {x} kat daha az bellek kullandı.",
-  "en": "In the speed test on this PC, showing the same folder, rustyfiles used {x}× less memory than File Explorer, as Task Manager counts it."
+  "key": "Bu bilgisayardaki hız testinde rustydesk aynı klasörü gösterirken, Görev Yöneticisi'ne göre Dosya Gezgini'nden {x} kat daha az bellek kullandı.",
+  "tr": "Bu bilgisayardaki hız testinde rustydesk aynı klasörü gösterirken, Görev Yöneticisi'ne göre Dosya Gezgini'nden {x} kat daha az bellek kullandı.",
+  "en": "In the speed test on this PC, showing the same folder, rustydesk used {x}× less memory than File Explorer, as Task Manager counts it."
  },
  {
   "id": "b4fb4c4a",
-  "key": "Bu bilgisayardaki hız testinde rustyfiles dosyaları Windows'tan {x} kat hızlı kopyaladı.",
-  "tr": "Bu bilgisayardaki hız testinde rustyfiles dosyaları Windows'tan {x} kat hızlı kopyaladı.",
-  "en": "In the speed test on this PC, rustyfiles copied files {x}× faster than Windows."
+  "key": "Bu bilgisayardaki hız testinde rustydesk dosyaları Windows'tan {x} kat hızlı kopyaladı.",
+  "tr": "Bu bilgisayardaki hız testinde rustydesk dosyaları Windows'tan {x} kat hızlı kopyaladı.",
+  "en": "In the speed test on this PC, rustydesk copied files {x}× faster than Windows."
  },
  {
   "id": "17ecb2f2",
-  "key": "Bu bilgisayardaki hız testinde rustyfiles bir ZIP arşivini Windows'tan {x} kat hızlı çıkardı.",
-  "tr": "Bu bilgisayardaki hız testinde rustyfiles bir ZIP arşivini Windows'tan {x} kat hızlı çıkardı.",
-  "en": "In the speed test on this PC, rustyfiles extracted a ZIP archive {x}× faster than Windows."
+  "key": "Bu bilgisayardaki hız testinde rustydesk bir ZIP arşivini Windows'tan {x} kat hızlı çıkardı.",
+  "tr": "Bu bilgisayardaki hız testinde rustydesk bir ZIP arşivini Windows'tan {x} kat hızlı çıkardı.",
+  "en": "In the speed test on this PC, rustydesk extracted a ZIP archive {x}× faster than Windows."
  },
  {
   "id": "8449c6fa",
-  "key": "Bu bilgisayardaki hız testinde rustyfiles {entries} öğe arasında adla aramayı {ms} ms'de bitirdi.",
-  "tr": "Bu bilgisayardaki hız testinde rustyfiles {entries} öğe arasında adla aramayı {ms} ms'de bitirdi.",
-  "en": "In the speed test on this PC, rustyfiles searched {entries} items by name in {ms} ms."
+  "key": "Bu bilgisayardaki hız testinde rustydesk {entries} öğe arasında adla aramayı {ms} ms'de bitirdi.",
+  "tr": "Bu bilgisayardaki hız testinde rustydesk {entries} öğe arasında adla aramayı {ms} ms'de bitirdi.",
+  "en": "In the speed test on this PC, rustydesk searched {entries} items by name in {ms} ms."
  },
  {
   "id": "dd32fa89",
@@ -11034,9 +11034,9 @@
  },
  {
   "id": "cb4114f9",
-  "key": "Bir dosya türü için kendi program listenizi yapın: listedeki ilk program o türü çift tıklamada açar, hepsi sağ tık menüsündeki \"Birlikte aç\"ın başında durur. Programlar yollarıyla verilir; Windows'un tanımadığı bir program da olabilir. Bu listelere yalnızca rustyfiles uyar, Windows'un varsayılan programları değişmez.",
-  "tr": "Bir dosya türü için kendi program listenizi yapın: listedeki ilk program o türü çift tıklamada açar, hepsi sağ tık menüsündeki \"Birlikte aç\"ın başında durur. Programlar yollarıyla verilir; Windows'un tanımadığı bir program da olabilir. Bu listelere yalnızca rustyfiles uyar, Windows'un varsayılan programları değişmez.",
-  "en": "Make your own list of programs for a file type: the first program in the list opens that type on a double click, and all of them stand at the top of \"Open with\" in the right-click menu. Programs are given by their paths, so a program Windows does not know works too. Only rustyfiles follows these lists; Windows' default programs do not change."
+  "key": "Bir dosya türü için kendi program listenizi yapın: listedeki ilk program o türü çift tıklamada açar, hepsi sağ tık menüsündeki \"Birlikte aç\"ın başında durur. Programlar yollarıyla verilir; Windows'un tanımadığı bir program da olabilir. Bu listelere yalnızca rustydesk uyar, Windows'un varsayılan programları değişmez.",
+  "tr": "Bir dosya türü için kendi program listenizi yapın: listedeki ilk program o türü çift tıklamada açar, hepsi sağ tık menüsündeki \"Birlikte aç\"ın başında durur. Programlar yollarıyla verilir; Windows'un tanımadığı bir program da olabilir. Bu listelere yalnızca rustydesk uyar, Windows'un varsayılan programları değişmez.",
+  "en": "Make your own list of programs for a file type: the first program in the list opens that type on a double click, and all of them stand at the top of \"Open with\" in the right-click menu. Programs are given by their paths, so a program Windows does not know works too. Only rustydesk follows these lists; Windows' default programs do not change."
  },
  {
   "id": "f4d44539",
@@ -11246,9 +11246,9 @@
  },
  {
   "id": "d8f517bd",
-  "key": "rustyfiles'ı yeniden başlat",
-  "tr": "rustyfiles'ı yeniden başlat",
-  "en": "Restart rustyfiles"
+  "key": "rustydesk'ı yeniden başlat",
+  "tr": "rustydesk'ı yeniden başlat",
+  "en": "Restart rustydesk"
  },
  {
   "id": "dac24e1d",
@@ -11362,9 +11362,9 @@
  },
  {
   "id": "4317c020",
-  "key": "Önemli güncelleme: rustyfiles {v}",
-  "tr": "Önemli güncelleme: rustyfiles {v}",
-  "en": "Important update: rustyfiles {v}"
+  "key": "Önemli güncelleme: rustydesk {v}",
+  "tr": "Önemli güncelleme: rustydesk {v}",
+  "en": "Important update: rustydesk {v}"
  },
  {
   "id": "20d40d60",
@@ -11519,9 +11519,9 @@
  },
  {
   "id": "067fc2a0",
-  "key": "Aynı ağdaki rustyfiles'lar birbirini bulur; dosyalar şifreli olarak doğrudan cihazdan cihaza gider, sunucu ya da hesap yok. Açınca Windows Güvenlik Duvarı rustyfiles'ın ağı kullanmasına izin vermenizi isteyebilir: özel ağlar için izin verin.",
-  "tr": "Aynı ağdaki rustyfiles'lar birbirini bulur; dosyalar şifreli olarak doğrudan cihazdan cihaza gider, sunucu ya da hesap yok. Açınca Windows Güvenlik Duvarı rustyfiles'ın ağı kullanmasına izin vermenizi isteyebilir: özel ağlar için izin verin.",
-  "en": "rustyfiles on the same network find each other; files go encrypted straight from device to device, with no server or account. When you turn it on, Windows Firewall may ask you to let rustyfiles use the network: allow it for private networks."
+  "key": "Aynı ağdaki rustydesk'lar birbirini bulur; dosyalar şifreli olarak doğrudan cihazdan cihaza gider, sunucu ya da hesap yok. Açınca Windows Güvenlik Duvarı rustydesk'ın ağı kullanmasına izin vermenizi isteyebilir: özel ağlar için izin verin.",
+  "tr": "Aynı ağdaki rustydesk'lar birbirini bulur; dosyalar şifreli olarak doğrudan cihazdan cihaza gider, sunucu ya da hesap yok. Açınca Windows Güvenlik Duvarı rustydesk'ın ağı kullanmasına izin vermenizi isteyebilir: özel ağlar için izin verin.",
+  "en": "rustydesk on the same network find each other; files go encrypted straight from device to device, with no server or account. When you turn it on, Windows Firewall may ask you to let rustydesk use the network: allow it for private networks."
  },
  {
   "id": "0504d607",
@@ -11612,9 +11612,9 @@
  },
  {
   "id": "48a5bed4",
-  "key": "Diğer cihazda rustyfiles açık ve Ferry'si açık olmalı. Eşleşmemiş bir cihaz yalnızca görünürlüğü Herkes iken listelenir.",
-  "tr": "Diğer cihazda rustyfiles açık ve Ferry'si açık olmalı. Eşleşmemiş bir cihaz yalnızca görünürlüğü Herkes iken listelenir.",
-  "en": "rustyfiles must be open on the other device, with Ferry on. A device you haven't paired with is listed only while its visibility is Everyone."
+  "key": "Diğer cihazda rustydesk açık ve Ferry'si açık olmalı. Eşleşmemiş bir cihaz yalnızca görünürlüğü Herkes iken listelenir.",
+  "tr": "Diğer cihazda rustydesk açık ve Ferry'si açık olmalı. Eşleşmemiş bir cihaz yalnızca görünürlüğü Herkes iken listelenir.",
+  "en": "rustydesk must be open on the other device, with Ferry on. A device you haven't paired with is listed only while its visibility is Everyone."
  },
  {
   "id": "6c403ff8",
@@ -11688,9 +11688,9 @@
  },
  {
   "id": "d073f7af",
-  "key": "Diğer cihazda rustyfiles açık ve Ferry'si açık olmalı. İki cihaz henüz eşleşmediyse en az birinin görünürlüğü Herkes olmalı.",
-  "tr": "Diğer cihazda rustyfiles açık ve Ferry'si açık olmalı. İki cihaz henüz eşleşmediyse en az birinin görünürlüğü Herkes olmalı.",
-  "en": "rustyfiles must be open on the other device, with Ferry on. If the two haven't paired yet, at least one must be visible to Everyone."
+  "key": "Diğer cihazda rustydesk açık ve Ferry'si açık olmalı. İki cihaz henüz eşleşmediyse en az birinin görünürlüğü Herkes olmalı.",
+  "tr": "Diğer cihazda rustydesk açık ve Ferry'si açık olmalı. İki cihaz henüz eşleşmediyse en az birinin görünürlüğü Herkes olmalı.",
+  "en": "rustydesk must be open on the other device, with Ferry on. If the two haven't paired yet, at least one must be visible to Everyone."
  },
  {
   "id": "e2e00af6",
@@ -12208,9 +12208,9 @@
  },
  {
   "id": "4fc8af2d",
-  "key": "Eklentiler rustyfiles'a ayrı programlar olarak eklenir: yalnızca siz kurunca indirilir, rustyfiles'ın listesindeki parmak iziyle (SHA-256) denetlenir ve istediğiniz zaman kaldırılır.",
-  "tr": "Eklentiler rustyfiles'a ayrı programlar olarak eklenir: yalnızca siz kurunca indirilir, rustyfiles'ın listesindeki parmak iziyle (SHA-256) denetlenir ve istediğiniz zaman kaldırılır.",
-  "en": "Add-ons join rustyfiles as programs of their own: they are downloaded only when you install them, checked against the fingerprint (SHA-256) in rustyfiles' list, and can be removed at any time."
+  "key": "Eklentiler rustydesk'a ayrı programlar olarak eklenir: yalnızca siz kurunca indirilir, rustydesk'ın listesindeki parmak iziyle (SHA-256) denetlenir ve istediğiniz zaman kaldırılır.",
+  "tr": "Eklentiler rustydesk'a ayrı programlar olarak eklenir: yalnızca siz kurunca indirilir, rustydesk'ın listesindeki parmak iziyle (SHA-256) denetlenir ve istediğiniz zaman kaldırılır.",
+  "en": "Add-ons join rustydesk as programs of their own: they are downloaded only when you install them, checked against the fingerprint (SHA-256) in rustydesk' list, and can be removed at any time."
  },
  {
   "id": "fb510192",
@@ -12622,9 +12622,9 @@
  },
  {
   "id": "e0eca68c",
-  "key": "Başlat menüsündeki, masaüstündeki ve görev çubuğuna sabitlenmiş rustyfiles kısayollarının simgesi. Güncellemelerden sonra da kalır.",
-  "tr": "Başlat menüsündeki, masaüstündeki ve görev çubuğuna sabitlenmiş rustyfiles kısayollarının simgesi. Güncellemelerden sonra da kalır.",
-  "en": "The icon of rustyfiles' shortcuts in the Start menu, on the desktop and pinned to the taskbar. It stays after updates."
+  "key": "Başlat menüsündeki, masaüstündeki ve görev çubuğuna sabitlenmiş rustydesk kısayollarının simgesi. Güncellemelerden sonra da kalır.",
+  "tr": "Başlat menüsündeki, masaüstündeki ve görev çubuğuna sabitlenmiş rustydesk kısayollarının simgesi. Güncellemelerden sonra da kalır.",
+  "en": "The icon of rustydesk' shortcuts in the Start menu, on the desktop and pinned to the taskbar. It stays after updates."
  },
  {
   "id": "ad4e6b1d",
@@ -13310,9 +13310,9 @@
  },
  {
   "id": "83ecca07",
-  "key": "{program} klasörleri açan program olarak kayıtlı: Windows klasörleri onunla açar, rustyfiles'ın varsayılan dosya yöneticisi ayarı geçerli olmaz.",
-  "tr": "{program} klasörleri açan program olarak kayıtlı: Windows klasörleri onunla açar, rustyfiles'ın varsayılan dosya yöneticisi ayarı geçerli olmaz.",
-  "en": "{program} is registered as the program that opens folders: Windows opens them with it, and rustyfiles' default file manager setting has no effect."
+  "key": "{program} klasörleri açan program olarak kayıtlı: Windows klasörleri onunla açar, rustydesk'ın varsayılan dosya yöneticisi ayarı geçerli olmaz.",
+  "tr": "{program} klasörleri açan program olarak kayıtlı: Windows klasörleri onunla açar, rustydesk'ın varsayılan dosya yöneticisi ayarı geçerli olmaz.",
+  "en": "{program} is registered as the program that opens folders: Windows opens them with it, and rustydesk' default file manager setting has no effect."
  },
  {
   "id": "d6e6d0df",
@@ -13322,9 +13322,9 @@
  },
  {
   "id": "479d7896",
-  "key": "Yine de rustyfiles kullansın",
-  "tr": "Yine de rustyfiles kullansın",
-  "en": "Use rustyfiles anyway"
+  "key": "Yine de rustydesk kullansın",
+  "tr": "Yine de rustydesk kullansın",
+  "en": "Use rustydesk anyway"
  },
  {
   "id": "01e543e3",
@@ -13662,39 +13662,39 @@
  },
  {
   "id": "f26f2b09",
-  "key": "Windows kabuğu olarak rustyfiles (deneysel)",
-  "tr": "Windows kabuğu olarak rustyfiles (deneysel)",
-  "en": "rustyfiles as the Windows shell (experimental)"
+  "key": "Windows kabuğu olarak rustydesk (deneysel)",
+  "tr": "Windows kabuğu olarak rustydesk (deneysel)",
+  "en": "rustydesk as the Windows shell (experimental)"
  },
  {
   "id": "94c0b6c3",
-  "key": "Bir sonraki oturum açışından itibaren Explorer yerine rustyfiles'ın masaüstü, dock'u ve Başlat'ı açılır. Kapatıp oturumu yeniden açınca Explorer geri gelir. Bir sorun olursa ya da oturum açarken Shift basılı tutulursa Explorer kendiliğinden açılır.",
-  "tr": "Bir sonraki oturum açışından itibaren Explorer yerine rustyfiles'ın masaüstü, dock'u ve Başlat'ı açılır. Kapatıp oturumu yeniden açınca Explorer geri gelir. Bir sorun olursa ya da oturum açarken Shift basılı tutulursa Explorer kendiliğinden açılır.",
-  "en": "From the next sign-in, rustyfiles' desktop, dock and Start open instead of Explorer. Turn it off and sign in again to get Explorer back. If something goes wrong, or Shift is held while signing in, Explorer opens by itself."
+  "key": "Bir sonraki oturum açışından itibaren Explorer yerine rustydesk'ın masaüstü, dock'u ve Başlat'ı açılır. Kapatıp oturumu yeniden açınca Explorer geri gelir. Bir sorun olursa ya da oturum açarken Shift basılı tutulursa Explorer kendiliğinden açılır.",
+  "tr": "Bir sonraki oturum açışından itibaren Explorer yerine rustydesk'ın masaüstü, dock'u ve Başlat'ı açılır. Kapatıp oturumu yeniden açınca Explorer geri gelir. Bir sorun olursa ya da oturum açarken Shift basılı tutulursa Explorer kendiliğinden açılır.",
+  "en": "From the next sign-in, rustydesk' desktop, dock and Start open instead of Explorer. Turn it off and sign in again to get Explorer back. If something goes wrong, or Shift is held while signing in, Explorer opens by itself."
  },
  {
   "id": "28e997cf",
-  "key": "rustyfiles Windows kabuğu olsun mu?",
-  "tr": "rustyfiles Windows kabuğu olsun mu?",
-  "en": "Make rustyfiles the Windows shell?"
+  "key": "rustydesk Windows kabuğu olsun mu?",
+  "tr": "rustydesk Windows kabuğu olsun mu?",
+  "en": "Make rustydesk the Windows shell?"
  },
  {
   "id": "59c01024",
-  "key": "Bir sonraki oturum açışında Explorer başlamaz; masaüstü, görev çubuğu ve Başlat rustyfiles'tan gelir. Deneysel: bazı Windows parçaları (bildirimler, bazı uygulamaların açılışı) eksik kalabilir. Geri dönmek için bu anahtarı kapatıp oturumu yeniden açın; oturum açarken Shift basılı tutmak da o seferlik Explorer'ı açar.",
-  "tr": "Bir sonraki oturum açışında Explorer başlamaz; masaüstü, görev çubuğu ve Başlat rustyfiles'tan gelir. Deneysel: bazı Windows parçaları (bildirimler, bazı uygulamaların açılışı) eksik kalabilir. Geri dönmek için bu anahtarı kapatıp oturumu yeniden açın; oturum açarken Shift basılı tutmak da o seferlik Explorer'ı açar.",
-  "en": "At the next sign-in Explorer does not start; the desktop, taskbar and Start come from rustyfiles. Experimental: some parts of Windows (notifications, starting some apps) may be missing. To go back, turn this switch off and sign in again; holding Shift while signing in also opens Explorer that once."
+  "key": "Bir sonraki oturum açışında Explorer başlamaz; masaüstü, görev çubuğu ve Başlat rustydesk'tan gelir. Deneysel: bazı Windows parçaları (bildirimler, bazı uygulamaların açılışı) eksik kalabilir. Geri dönmek için bu anahtarı kapatıp oturumu yeniden açın; oturum açarken Shift basılı tutmak da o seferlik Explorer'ı açar.",
+  "tr": "Bir sonraki oturum açışında Explorer başlamaz; masaüstü, görev çubuğu ve Başlat rustydesk'tan gelir. Deneysel: bazı Windows parçaları (bildirimler, bazı uygulamaların açılışı) eksik kalabilir. Geri dönmek için bu anahtarı kapatıp oturumu yeniden açın; oturum açarken Shift basılı tutmak da o seferlik Explorer'ı açar.",
+  "en": "At the next sign-in Explorer does not start; the desktop, taskbar and Start come from rustydesk. Experimental: some parts of Windows (notifications, starting some apps) may be missing. To go back, turn this switch off and sign in again; holding Shift while signing in also opens Explorer that once."
  },
  {
   "id": "a821856f",
-  "key": "rustyfiles'ın Aç / Kaydet pencereleri",
-  "tr": "rustyfiles'ın Aç / Kaydet pencereleri",
-  "en": "rustyfiles' Open / Save windows"
+  "key": "rustydesk'ın Aç / Kaydet pencereleri",
+  "tr": "rustydesk'ın Aç / Kaydet pencereleri",
+  "en": "rustydesk' Open / Save windows"
  },
  {
   "id": "4463d036",
-  "key": "Bu dosya rustyfiles'ın çalıştıracağı programları da değiştiriyor. Yalnızca dosyaya güveniyorsan al:",
-  "tr": "Bu dosya rustyfiles'ın çalıştıracağı programları da değiştiriyor. Yalnızca dosyaya güveniyorsan al:",
-  "en": "This file also changes programs rustyfiles starts. Take them only if you trust the file:"
+  "key": "Bu dosya rustydesk'ın çalıştıracağı programları da değiştiriyor. Yalnızca dosyaya güveniyorsan al:",
+  "tr": "Bu dosya rustydesk'ın çalıştıracağı programları da değiştiriyor. Yalnızca dosyaya güveniyorsan al:",
+  "en": "This file also changes programs rustydesk starts. Take them only if you trust the file:"
  },
  {
   "id": "37def16a",
@@ -13834,9 +13834,9 @@
  },
  {
   "id": "1d914c84",
-  "key": "\"rustyfiles --state\" açık pencereleri, sekmelerin klasörlerini ve seçimi JSON olarak yazar. Yalnızca bu Windows kullanıcısının programları okuyabilir; hiçbir şey değiştirilemez.",
-  "tr": "\"rustyfiles --state\" açık pencereleri, sekmelerin klasörlerini ve seçimi JSON olarak yazar. Yalnızca bu Windows kullanıcısının programları okuyabilir; hiçbir şey değiştirilemez.",
-  "en": "\"rustyfiles --state\" prints the open windows, their tabs' folders and the selection as JSON. Only programs of this Windows user can read it, and nothing can be changed through it."
+  "key": "\"rustydesk --state\" açık pencereleri, sekmelerin klasörlerini ve seçimi JSON olarak yazar. Yalnızca bu Windows kullanıcısının programları okuyabilir; hiçbir şey değiştirilemez.",
+  "tr": "\"rustydesk --state\" açık pencereleri, sekmelerin klasörlerini ve seçimi JSON olarak yazar. Yalnızca bu Windows kullanıcısının programları okuyabilir; hiçbir şey değiştirilemez.",
+  "en": "\"rustydesk --state\" prints the open windows, their tabs' folders and the selection as JSON. Only programs of this Windows user can read it, and nothing can be changed through it."
  },
  {
   "id": "f35516ac",
@@ -13889,15 +13889,15 @@
  },
  {
   "id": "5d3e18c7",
-  "key": "Son kullanılanlarda rustyfiles menüsü",
-  "tr": "Son kullanılanlarda rustyfiles menüsü",
-  "en": "rustyfiles' menu on Recent items"
+  "key": "Son kullanılanlarda rustydesk menüsü",
+  "tr": "Son kullanılanlarda rustydesk menüsü",
+  "en": "rustydesk' menu on Recent items"
  },
  {
   "id": "f501009b",
-  "key": "Giriş sayfasındaki son kullanılan öğelere sağ tıklayınca Windows'un menüsü yerine rustyfiles'ın menüsü açılır",
-  "tr": "Giriş sayfasındaki son kullanılan öğelere sağ tıklayınca Windows'un menüsü yerine rustyfiles'ın menüsü açılır",
-  "en": "A right click on Home's recent items opens rustyfiles' menu instead of Windows' own"
+  "key": "Giriş sayfasındaki son kullanılan öğelere sağ tıklayınca Windows'un menüsü yerine rustydesk'ın menüsü açılır",
+  "tr": "Giriş sayfasındaki son kullanılan öğelere sağ tıklayınca Windows'un menüsü yerine rustydesk'ın menüsü açılır",
+  "en": "A right click on Home's recent items opens rustydesk' menu instead of Windows' own"
  },
  {
   "id": "975e41e0",
@@ -13919,9 +13919,9 @@
  },
  {
   "id": "4deb6dc5",
-  "key": "Bir öğenin kendi resmi gelene kadar ve önizleme bölmesinde, rustyfiles'ın simgeleri yerine Windows'un o türün simgesi gösterilir (klasörün, dosya türünün, kişiselleştirilmiş simgenin)",
-  "tr": "Bir öğenin kendi resmi gelene kadar ve önizleme bölmesinde, rustyfiles'ın simgeleri yerine Windows'un o türün simgesi gösterilir (klasörün, dosya türünün, kişiselleştirilmiş simgenin)",
-  "en": "Until an item's own picture comes, and in the preview pane, Windows' icon for its type (the folder's, the file type's, a custom one) instead of rustyfiles' own"
+  "key": "Bir öğenin kendi resmi gelene kadar ve önizleme bölmesinde, rustydesk'ın simgeleri yerine Windows'un o türün simgesi gösterilir (klasörün, dosya türünün, kişiselleştirilmiş simgenin)",
+  "tr": "Bir öğenin kendi resmi gelene kadar ve önizleme bölmesinde, rustydesk'ın simgeleri yerine Windows'un o türün simgesi gösterilir (klasörün, dosya türünün, kişiselleştirilmiş simgenin)",
+  "en": "Until an item's own picture comes, and in the preview pane, Windows' icon for its type (the folder's, the file type's, a custom one) instead of rustydesk' own"
  },
  {
   "id": "daad8c01",
@@ -14267,15 +14267,15 @@
  },
  {
   "id": "2f4ffabc",
-  "key": "Masaüstü, Explorer'ın masaüstünün üstüne rustyfiles'ın çizdiği masaüstüdür: duvar kâğıdınız, simgeleriniz, sürükle-bırak ve menüler. Varsayılan olarak kapalıdır.",
-  "tr": "Masaüstü, Explorer'ın masaüstünün üstüne rustyfiles'ın çizdiği masaüstüdür: duvar kâğıdınız, simgeleriniz, sürükle-bırak ve menüler. Varsayılan olarak kapalıdır.",
-  "en": "The desktop is the one rustyfiles draws over Explorer's: your wallpaper, your icons, drag and drop and menus. It is off by default."
+  "key": "Masaüstü, Explorer'ın masaüstünün üstüne rustydesk'ın çizdiği masaüstüdür: duvar kâğıdınız, simgeleriniz, sürükle-bırak ve menüler. Varsayılan olarak kapalıdır.",
+  "tr": "Masaüstü, Explorer'ın masaüstünün üstüne rustydesk'ın çizdiği masaüstüdür: duvar kâğıdınız, simgeleriniz, sürükle-bırak ve menüler. Varsayılan olarak kapalıdır.",
+  "en": "The desktop is the one rustydesk draws over Explorer's: your wallpaper, your icons, drag and drop and menus. It is off by default."
  },
  {
   "id": "0595b100",
-  "key": "rustyfiles Dock'unu kullan",
-  "tr": "rustyfiles Dock'unu kullan",
-  "en": "Use the rustyfiles Dock"
+  "key": "rustydesk Dock'unu kullan",
+  "tr": "rustydesk Dock'unu kullan",
+  "en": "Use the rustydesk Dock"
  },
  {
   "id": "aed5a071",
@@ -14792,9 +14792,9 @@
  },
  {
   "id": "d013761e",
-  "key": "Açınca Windows bir kez yönetici izni sorar; ondan sonra yönetici izni gereken özellikler sormadan çalışır. Kapalıyken rustyfiles hiçbir zaman yönetici izni istemez. Kapatınca yapılan her şey geri alınır.",
-  "tr": "Açınca Windows bir kez yönetici izni sorar; ondan sonra yönetici izni gereken özellikler sormadan çalışır. Kapalıyken rustyfiles hiçbir zaman yönetici izni istemez. Kapatınca yapılan her şey geri alınır.",
-  "en": "Turning it on asks Windows for administrator rights once; from then on the features that need them work without asking. Off, rustyfiles never asks for administrator rights. Turning it off undoes everything it did."
+  "key": "Açınca Windows bir kez yönetici izni sorar; ondan sonra yönetici izni gereken özellikler sormadan çalışır. Kapalıyken rustydesk hiçbir zaman yönetici izni istemez. Kapatınca yapılan her şey geri alınır.",
+  "tr": "Açınca Windows bir kez yönetici izni sorar; ondan sonra yönetici izni gereken özellikler sormadan çalışır. Kapalıyken rustydesk hiçbir zaman yönetici izni istemez. Kapatınca yapılan her şey geri alınır.",
+  "en": "Turning it on asks Windows for administrator rights once; from then on the features that need them work without asking. Off, rustydesk never asks for administrator rights. Turning it off undoes everything it did."
  },
  {
   "id": "feb20fe4",
@@ -15129,9 +15129,9 @@
  },
  {
   "id": "2254923d",
-  "key": "Bu, RAR 1.3/1.4 biçiminde çok eski bir arşiv (1990'lar); rustyfiles bu biçimi açmıyor. WinRAR ya da 7-Zip açabilir.",
-  "tr": "Bu, RAR 1.3/1.4 biçiminde çok eski bir arşiv (1990'lar); rustyfiles bu biçimi açmıyor. WinRAR ya da 7-Zip açabilir.",
-  "en": "This is a very old archive in RAR 1.3/1.4 format (1990s); rustyfiles does not open this format. WinRAR or 7-Zip can."
+  "key": "Bu, RAR 1.3/1.4 biçiminde çok eski bir arşiv (1990'lar); rustydesk bu biçimi açmıyor. WinRAR ya da 7-Zip açabilir.",
+  "tr": "Bu, RAR 1.3/1.4 biçiminde çok eski bir arşiv (1990'lar); rustydesk bu biçimi açmıyor. WinRAR ya da 7-Zip açabilir.",
+  "en": "This is a very old archive in RAR 1.3/1.4 format (1990s); rustydesk does not open this format. WinRAR or 7-Zip can."
  },
  {
   "id": "7566df72",
@@ -15153,9 +15153,9 @@
  },
  {
   "id": "ea06733d",
-  "key": "Bu arşiv RAR 1.5/2.0'ın eski şifrelemesini kullanıyor; rustyfiles bunu açmıyor. WinRAR ya da 7-Zip açabilir.",
-  "tr": "Bu arşiv RAR 1.5/2.0'ın eski şifrelemesini kullanıyor; rustyfiles bunu açmıyor. WinRAR ya da 7-Zip açabilir.",
-  "en": "This archive uses the old encryption of RAR 1.5/2.0; rustyfiles does not open it. WinRAR or 7-Zip can."
+  "key": "Bu arşiv RAR 1.5/2.0'ın eski şifrelemesini kullanıyor; rustydesk bunu açmıyor. WinRAR ya da 7-Zip açabilir.",
+  "tr": "Bu arşiv RAR 1.5/2.0'ın eski şifrelemesini kullanıyor; rustydesk bunu açmıyor. WinRAR ya da 7-Zip açabilir.",
+  "en": "This archive uses the old encryption of RAR 1.5/2.0; rustydesk does not open it. WinRAR or 7-Zip can."
  },
  {
   "id": "b5bb0e55",
@@ -15634,9 +15634,9 @@
  },
  {
   "id": "7d9fa33a",
-  "key": "Hazırlanan küçük resimler rustyfiles'ın kendi klasörüne de yazılır; bir klasör ikinci kez açılınca ya da program yeniden başlayınca diskten okunur. Dosya değişince yeniden hazırlanır. Yalnızca hız farkı yaratır.",
-  "tr": "Hazırlanan küçük resimler rustyfiles'ın kendi klasörüne de yazılır; bir klasör ikinci kez açılınca ya da program yeniden başlayınca diskten okunur. Dosya değişince yeniden hazırlanır. Yalnızca hız farkı yaratır.",
-  "en": "Thumbnails that are made are also written to rustyfiles' own folder; a folder opened a second time, or after a restart, reads them from there. A changed file is made again. Only speed changes."
+  "key": "Hazırlanan küçük resimler rustydesk'ın kendi klasörüne de yazılır; bir klasör ikinci kez açılınca ya da program yeniden başlayınca diskten okunur. Dosya değişince yeniden hazırlanır. Yalnızca hız farkı yaratır.",
+  "tr": "Hazırlanan küçük resimler rustydesk'ın kendi klasörüne de yazılır; bir klasör ikinci kez açılınca ya da program yeniden başlayınca diskten okunur. Dosya değişince yeniden hazırlanır. Yalnızca hız farkı yaratır.",
+  "en": "Thumbnails that are made are also written to rustydesk' own folder; a folder opened a second time, or after a restart, reads them from there. A changed file is made again. Only speed changes."
  },
  {
   "id": "530d74a1",
@@ -16248,9 +16248,9 @@
  },
  {
   "id": "b4a99b5e",
-  "key": "rustyfiles masaüstü ve simgeleri",
-  "tr": "rustyfiles masaüstü ve simgeleri",
-  "en": "The rustyfiles desktop and its icons"
+  "key": "rustydesk masaüstü ve simgeleri",
+  "tr": "rustydesk masaüstü ve simgeleri",
+  "en": "The rustydesk desktop and its icons"
  },
  {
   "id": "e25009b5",
@@ -16347,9 +16347,9 @@
  },
  {
   "id": "3b382172",
-  "key": "rustyfiles'ın hızını bu bilgisayarda ölçme",
-  "tr": "rustyfiles'ın hızını bu bilgisayarda ölçme",
-  "en": "Measuring rustyfiles' speed on this PC"
+  "key": "rustydesk'ın hızını bu bilgisayarda ölçme",
+  "tr": "rustydesk'ın hızını bu bilgisayarda ölçme",
+  "en": "Measuring rustydesk' speed on this PC"
  },
  {
   "id": "65afb408",
@@ -16372,9 +16372,9 @@
  },
  {
   "id": "1892127a",
-  "key": "Klasörler rustyfiles'ta açılsın",
-  "tr": "Klasörler rustyfiles'ta açılsın",
-  "en": "Open folders in rustyfiles"
+  "key": "Klasörler rustydesk'ta açılsın",
+  "tr": "Klasörler rustydesk'ta açılsın",
+  "en": "Open folders in rustydesk"
  },
  {
   "id": "ee057da4",
@@ -16402,15 +16402,15 @@
  },
  {
   "id": "099dcaf0",
-  "key": "Arşivler rustyfiles'ta açılsın",
-  "tr": "Arşivler rustyfiles'ta açılsın",
-  "en": "Open archives in rustyfiles"
+  "key": "Arşivler rustydesk'ta açılsın",
+  "tr": "Arşivler rustydesk'ta açılsın",
+  "en": "Open archives in rustydesk"
  },
  {
   "id": "137f7d9f",
-  "key": "Zip, 7z, rar çift tıklayınca açılır; Windows'un sayfasında rustyfiles'ı seçin",
-  "tr": "Zip, 7z, rar çift tıklayınca açılır; Windows'un sayfasında rustyfiles'ı seçin",
-  "en": "Zip, 7z and rar open with a double-click; pick rustyfiles on Windows' page"
+  "key": "Zip, 7z, rar çift tıklayınca açılır; Windows'un sayfasında rustydesk'ı seçin",
+  "tr": "Zip, 7z, rar çift tıklayınca açılır; Windows'un sayfasında rustydesk'ı seçin",
+  "en": "Zip, 7z and rar open with a double-click; pick rustydesk on Windows' page"
  },
  {
   "id": "67168899",
@@ -16420,9 +16420,9 @@
  },
  {
   "id": "8850d321",
-  "key": "Diğer programların dosya açma ve kaydetme pencereleri rustyfiles ile açılır",
-  "tr": "Diğer programların dosya açma ve kaydetme pencereleri rustyfiles ile açılır",
-  "en": "Other programs' open and save dialogs open with rustyfiles"
+  "key": "Diğer programların dosya açma ve kaydetme pencereleri rustydesk ile açılır",
+  "tr": "Diğer programların dosya açma ve kaydetme pencereleri rustydesk ile açılır",
+  "en": "Other programs' open and save dialogs open with rustydesk"
  },
  {
   "id": "65800a42",
@@ -16457,27 +16457,27 @@
  },
  {
   "id": "8513add6",
-  "key": "rustyfiles'tan en iyi şekilde yararlanmak için önerilenler. Hiçbiri siz açmadan açılmaz; hepsi Ayarlar'dan geri alınır.",
-  "tr": "rustyfiles'tan en iyi şekilde yararlanmak için önerilenler. Hiçbiri siz açmadan açılmaz; hepsi Ayarlar'dan geri alınır.",
-  "en": "What we suggest to get the most out of rustyfiles. Nothing turns on unless you turn it on; everything can be undone in Settings."
+  "key": "rustydesk'tan en iyi şekilde yararlanmak için önerilenler. Hiçbiri siz açmadan açılmaz; hepsi Ayarlar'dan geri alınır.",
+  "tr": "rustydesk'tan en iyi şekilde yararlanmak için önerilenler. Hiçbiri siz açmadan açılmaz; hepsi Ayarlar'dan geri alınır.",
+  "en": "What we suggest to get the most out of rustydesk. Nothing turns on unless you turn it on; everything can be undone in Settings."
  },
  {
   "id": "cbf75ebe",
-  "key": "Win+E ve masaüstündeki klasörler hâlâ Explorer'ı açıyor. rustyfiles'ta açılsınlar mı?",
-  "tr": "Win+E ve masaüstündeki klasörler hâlâ Explorer'ı açıyor. rustyfiles'ta açılsınlar mı?",
-  "en": "Win+E and the folders on the desktop still open Explorer. Open them in rustyfiles?"
+  "key": "Win+E ve masaüstündeki klasörler hâlâ Explorer'ı açıyor. rustydesk'ta açılsınlar mı?",
+  "tr": "Win+E ve masaüstündeki klasörler hâlâ Explorer'ı açıyor. rustydesk'ta açılsınlar mı?",
+  "en": "Win+E and the folders on the desktop still open Explorer. Open them in rustydesk?"
  },
  {
   "id": "a8f2e9aa",
-  "key": "Bazı programlar Explorer'ı kendileri açıyor. O pencereler de rustyfiles'ta açılsın mı?",
-  "tr": "Bazı programlar Explorer'ı kendileri açıyor. O pencereler de rustyfiles'ta açılsın mı?",
-  "en": "Some programs open Explorer themselves. Open those windows in rustyfiles too?"
+  "key": "Bazı programlar Explorer'ı kendileri açıyor. O pencereler de rustydesk'ta açılsın mı?",
+  "tr": "Bazı programlar Explorer'ı kendileri açıyor. O pencereler de rustydesk'ta açılsın mı?",
+  "en": "Some programs open Explorer themselves. Open those windows in rustydesk too?"
  },
  {
   "id": "19204ebd",
-  "key": "Arşivler çift tıklayınca da rustyfiles'ta açılabilir: Windows'un sayfasında rustyfiles'ı seçin.",
-  "tr": "Arşivler çift tıklayınca da rustyfiles'ta açılabilir: Windows'un sayfasında rustyfiles'ı seçin.",
-  "en": "Archives can open in rustyfiles with a double-click too: pick rustyfiles on Windows' page."
+  "key": "Arşivler çift tıklayınca da rustydesk'ta açılabilir: Windows'un sayfasında rustydesk'ı seçin.",
+  "tr": "Arşivler çift tıklayınca da rustydesk'ta açılabilir: Windows'un sayfasında rustydesk'ı seçin.",
+  "en": "Archives can open in rustydesk with a double-click too: pick rustydesk on Windows' page."
  },
  {
   "id": "eb05b5b2",
@@ -16487,9 +16487,9 @@
  },
  {
   "id": "5d9702f6",
-  "key": "rustyfiles Dock'unu denemek ister misiniz? Görev çubuğunun yerine geçer, tek anahtarla kapanır.",
-  "tr": "rustyfiles Dock'unu denemek ister misiniz? Görev çubuğunun yerine geçer, tek anahtarla kapanır.",
-  "en": "Would you like to try the rustyfiles Dock? It takes the taskbar's place, and one switch turns it off."
+  "key": "rustydesk Dock'unu denemek ister misiniz? Görev çubuğunun yerine geçer, tek anahtarla kapanır.",
+  "tr": "rustydesk Dock'unu denemek ister misiniz? Görev çubuğunun yerine geçer, tek anahtarla kapanır.",
+  "en": "Would you like to try the rustydesk Dock? It takes the taskbar's place, and one switch turns it off."
  },
  {
   "id": "ebd5ce73",
@@ -16500,9 +16500,9 @@
  },
  {
   "id": "43581bc0",
-  "key": "Ana Sayfa'nın başında, rustyfiles'tan en iyi şekilde yararlanmak için önerilenler",
-  "tr": "Ana Sayfa'nın başında, rustyfiles'tan en iyi şekilde yararlanmak için önerilenler",
-  "en": "At the top of Home, what we suggest to get the most out of rustyfiles"
+  "key": "Ana Sayfa'nın başında, rustydesk'tan en iyi şekilde yararlanmak için önerilenler",
+  "tr": "Ana Sayfa'nın başında, rustydesk'tan en iyi şekilde yararlanmak için önerilenler",
+  "en": "At the top of Home, what we suggest to get the most out of rustydesk"
  },
  {
   "id": "6530beb3",
@@ -16619,9 +16619,9 @@
  },
  {
   "id": "fa2a11b7",
-  "key": "Bir komuta tıklayınca sağ tık menüsünde gösterilmez; yeniden tıklayınca yine gösterilir. Burada rustyfiles açıldığından beri menülerde görülen komutlar ve gizlenenler var.",
-  "tr": "Bir komuta tıklayınca sağ tık menüsünde gösterilmez; yeniden tıklayınca yine gösterilir. Burada rustyfiles açıldığından beri menülerde görülen komutlar ve gizlenenler var.",
-  "en": "Click a command to leave it out of the right-click menu, and again to show it. Listed: the commands seen in menus since rustyfiles started, and the hidden ones."
+  "key": "Bir komuta tıklayınca sağ tık menüsünde gösterilmez; yeniden tıklayınca yine gösterilir. Burada rustydesk açıldığından beri menülerde görülen komutlar ve gizlenenler var.",
+  "tr": "Bir komuta tıklayınca sağ tık menüsünde gösterilmez; yeniden tıklayınca yine gösterilir. Burada rustydesk açıldığından beri menülerde görülen komutlar ve gizlenenler var.",
+  "en": "Click a command to leave it out of the right-click menu, and again to show it. Listed: the commands seen in menus since rustydesk started, and the hidden ones."
  },
  {
   "id": "1510c24a",
@@ -16774,7 +16774,7 @@
   "key": "Sıkıştırılmış arşiv",
   "tr": "Sıkıştırılmış arşiv",
   "en": "Compressed archive",
-  "note": "the file type name Windows shows for .zip/.7z files that rustyfiles opens (Explorer's Type column)"
+  "note": "the file type name Windows shows for .zip/.7z files that rustydesk opens (Explorer's Type column)"
  },
  {
   "id": "01a0b751",
@@ -16909,9 +16909,9 @@
  },
  {
   "id": "a9f9aa0e",
-  "key": "Explorer'da açılan bir klasör, onu kim açmış olursa olsun rustyfiles'ta açılır",
-  "tr": "Explorer'da açılan bir klasör, onu kim açmış olursa olsun rustyfiles'ta açılır",
-  "en": "A folder opened in File Explorer opens in rustyfiles, whoever opened it"
+  "key": "Explorer'da açılan bir klasör, onu kim açmış olursa olsun rustydesk'ta açılır",
+  "tr": "Explorer'da açılan bir klasör, onu kim açmış olursa olsun rustydesk'ta açılır",
+  "en": "A folder opened in File Explorer opens in rustydesk, whoever opened it"
  },
  {
   "id": "74643610",
@@ -17169,9 +17169,9 @@
  },
  {
   "id": "6fbbc201",
-  "key": "rustyfiles zaten yönetici olarak çalışıyor ve normal açılan bir rustyfiles ona ulaşamıyor. O pencereyi kullanın ya da onu kapatıp rustyfiles'ı yeniden açın.",
-  "tr": "rustyfiles zaten yönetici olarak çalışıyor ve normal açılan bir rustyfiles ona ulaşamıyor. O pencereyi kullanın ya da onu kapatıp rustyfiles'ı yeniden açın.",
-  "en": "rustyfiles is already running as administrator, and a normal launch can't reach it. Use that window, or close it and open rustyfiles again."
+  "key": "rustydesk zaten yönetici olarak çalışıyor ve normal açılan bir rustydesk ona ulaşamıyor. O pencereyi kullanın ya da onu kapatıp rustydesk'ı yeniden açın.",
+  "tr": "rustydesk zaten yönetici olarak çalışıyor ve normal açılan bir rustydesk ona ulaşamıyor. O pencereyi kullanın ya da onu kapatıp rustydesk'ı yeniden açın.",
+  "en": "rustydesk is already running as administrator, and a normal launch can't reach it. Use that window, or close it and open rustydesk again."
  },
  {
   "id": "6f7482ac",
@@ -17206,15 +17206,15 @@
  },
  {
   "id": "f1cfe954",
-  "key": "Kapalıyken Shift+sağ tık rustyfiles'ın menüsünü bütün komutlarıyla açar.",
-  "tr": "Kapalıyken Shift+sağ tık rustyfiles'ın menüsünü bütün komutlarıyla açar.",
-  "en": "Off, Shift+right-click opens rustyfiles' menu with every command."
+  "key": "Kapalıyken Shift+sağ tık rustydesk'ın menüsünü bütün komutlarıyla açar.",
+  "tr": "Kapalıyken Shift+sağ tık rustydesk'ın menüsünü bütün komutlarıyla açar.",
+  "en": "Off, Shift+right-click opens rustydesk' menu with every command."
  },
  {
   "id": "e6662f89",
-  "key": "Sağ tık, rustyfiles'ın menüsü yerine Windows'un klasik menüsünü açar",
-  "tr": "Sağ tık, rustyfiles'ın menüsü yerine Windows'un klasik menüsünü açar",
-  "en": "A right click opens Windows' classic menu instead of rustyfiles' menu"
+  "key": "Sağ tık, rustydesk'ın menüsü yerine Windows'un klasik menüsünü açar",
+  "tr": "Sağ tık, rustydesk'ın menüsü yerine Windows'un klasik menüsünü açar",
+  "en": "A right click opens Windows' classic menu instead of rustydesk' menu"
  },
  {
   "id": "637b42e3",
@@ -17980,9 +17980,9 @@
  },
  {
   "id": "b4e92107",
-  "key": "Dock'taki zile tıklayınca Windows'un bildirim merkezi yerine rustyfiles'ın paneli açılır: diğer uygulamaların bildirimleri uygulamaya göre gruplanır, zilde bildirim varken vurgu renginde bir rozet ve bildirim sayısı görünür. Kapalıyken Windows'un bildirim merkezi açılır.",
-  "tr": "Dock'taki zile tıklayınca Windows'un bildirim merkezi yerine rustyfiles'ın paneli açılır: diğer uygulamaların bildirimleri uygulamaya göre gruplanır, zilde bildirim varken vurgu renginde bir rozet ve bildirim sayısı görünür. Kapalıyken Windows'un bildirim merkezi açılır.",
-  "en": "Clicking the bell in the dock opens rustyfiles' own panel instead of Windows' notification centre: other apps' notifications grouped by app, and an accent-coloured badge with the number of notifications on the bell while there are any. When off, Windows' notification centre opens."
+  "key": "Dock'taki zile tıklayınca Windows'un bildirim merkezi yerine rustydesk'ın paneli açılır: diğer uygulamaların bildirimleri uygulamaya göre gruplanır, zilde bildirim varken vurgu renginde bir rozet ve bildirim sayısı görünür. Kapalıyken Windows'un bildirim merkezi açılır.",
+  "tr": "Dock'taki zile tıklayınca Windows'un bildirim merkezi yerine rustydesk'ın paneli açılır: diğer uygulamaların bildirimleri uygulamaya göre gruplanır, zilde bildirim varken vurgu renginde bir rozet ve bildirim sayısı görünür. Kapalıyken Windows'un bildirim merkezi açılır.",
+  "en": "Clicking the bell in the dock opens rustydesk' own panel instead of Windows' notification centre: other apps' notifications grouped by app, and an accent-coloured badge with the number of notifications on the bell while there are any. When off, Windows' notification centre opens."
  },
  {
   "id": "6a4c0b60",
@@ -18022,9 +18022,9 @@
  },
  {
   "id": "0a13de86",
-  "key": "rustyfiles, arka planda",
-  "tr": "rustyfiles, arka planda",
-  "en": "rustyfiles, in the background"
+  "key": "rustydesk, arka planda",
+  "tr": "rustydesk, arka planda",
+  "en": "rustydesk, in the background"
  },
  {
   "id": "7ddca1b2",
@@ -18034,15 +18034,15 @@
  },
  {
   "id": "40788551",
-  "key": "Arka planda çalışma sizde kapalı, bu yüzden rustyfiles'ınız klasörleri bu testteki \"rustyfiles, arka planda\" satırından yavaş açıyor. Açarsanız o hızda açar.",
-  "tr": "Arka planda çalışma sizde kapalı, bu yüzden rustyfiles'ınız klasörleri bu testteki \"rustyfiles, arka planda\" satırından yavaş açıyor. Açarsanız o hızda açar.",
-  "en": "Running in the background is off for you, so your rustyfiles opens folders slower than the \"rustyfiles, in the background\" row of this test. Turn it on and it opens them at that speed."
+  "key": "Arka planda çalışma sizde kapalı, bu yüzden rustydesk'ınız klasörleri bu testteki \"rustydesk, arka planda\" satırından yavaş açıyor. Açarsanız o hızda açar.",
+  "tr": "Arka planda çalışma sizde kapalı, bu yüzden rustydesk'ınız klasörleri bu testteki \"rustydesk, arka planda\" satırından yavaş açıyor. Açarsanız o hızda açar.",
+  "en": "Running in the background is off for you, so your rustydesk opens folders slower than the \"rustydesk, in the background\" row of this test. Turn it on and it opens them at that speed."
  },
  {
   "id": "37d5e64a",
-  "key": "Arka planda çalışma kapalı, bu yüzden rustyfiles her pencerede sıfırdan başlıyor. Açarsanız klasörler birkaç kat hızlı açılır.",
-  "tr": "Arka planda çalışma kapalı, bu yüzden rustyfiles her pencerede sıfırdan başlıyor. Açarsanız klasörler birkaç kat hızlı açılır.",
-  "en": "Running in the background is off, so rustyfiles starts from scratch for every window. Turn it on and folders open several times faster."
+  "key": "Arka planda çalışma kapalı, bu yüzden rustydesk her pencerede sıfırdan başlıyor. Açarsanız klasörler birkaç kat hızlı açılır.",
+  "tr": "Arka planda çalışma kapalı, bu yüzden rustydesk her pencerede sıfırdan başlıyor. Açarsanız klasörler birkaç kat hızlı açılır.",
+  "en": "Running in the background is off, so rustydesk starts from scratch for every window. Turn it on and folders open several times faster."
  },
  {
   "id": "4869d47a",
@@ -18058,9 +18058,9 @@
  },
  {
   "id": "4ab5abe4",
-  "key": "rustyfiles has not connected to {server} before and cannot tell that it is the server it claims to be. Its key:",
-  "tr": "rustyfiles has not connected to {server} before and cannot tell that it is the server it claims to be. Its key:",
-  "en": "rustyfiles has not connected to {server} before and cannot tell that it is the server it claims to be. Its key:"
+  "key": "rustydesk has not connected to {server} before and cannot tell that it is the server it claims to be. Its key:",
+  "tr": "rustydesk has not connected to {server} before and cannot tell that it is the server it claims to be. Its key:",
+  "en": "rustydesk has not connected to {server} before and cannot tell that it is the server it claims to be. Its key:"
  },
  {
   "id": "c6287eb4",
@@ -18174,9 +18174,9 @@
  },
  {
   "id": "b7922dfd",
-  "key": "rustyfiles artık pencere kapanınca arka planda hazır bekliyor, böylece klasörler birkaç kat hızlı açılıyor. Bildirim alanında simgesi durur.",
-  "tr": "rustyfiles artık pencere kapanınca arka planda hazır bekliyor, böylece klasörler birkaç kat hızlı açılıyor. Bildirim alanında simgesi durur.",
-  "en": "rustyfiles now stays ready in the background when its window closes, so folders open several times faster. Its icon stays in the notification area."
+  "key": "rustydesk artık pencere kapanınca arka planda hazır bekliyor, böylece klasörler birkaç kat hızlı açılıyor. Bildirim alanında simgesi durur.",
+  "tr": "rustydesk artık pencere kapanınca arka planda hazır bekliyor, böylece klasörler birkaç kat hızlı açılıyor. Bildirim alanında simgesi durur.",
+  "en": "rustydesk now stays ready in the background when its window closes, so folders open several times faster. Its icon stays in the notification area."
  },
  {
   "id": "2444b918",
@@ -18258,9 +18258,9 @@
  },
  {
   "id": "2512ce68",
-  "key": "rustyfiles nasıl çalışsın",
-  "tr": "rustyfiles nasıl çalışsın",
-  "en": "How rustyfiles runs"
+  "key": "rustydesk nasıl çalışsın",
+  "tr": "rustydesk nasıl çalışsın",
+  "en": "How rustydesk runs"
  },
  {
   "id": "5ef4cf82",
@@ -18288,27 +18288,27 @@
  },
  {
   "id": "ab76380c",
-  "key": "rustyfiles bir uygulama gibi açılır; klasörler, Win+E ve Windows'un görev çubuğu Explorer'da kalır.",
-  "tr": "rustyfiles bir uygulama gibi açılır; klasörler, Win+E ve Windows'un görev çubuğu Explorer'da kalır.",
-  "en": "rustyfiles opens like any app; folders, Win+E and Windows' taskbar stay with Explorer."
+  "key": "rustydesk bir uygulama gibi açılır; klasörler, Win+E ve Windows'un görev çubuğu Explorer'da kalır.",
+  "tr": "rustydesk bir uygulama gibi açılır; klasörler, Win+E ve Windows'un görev çubuğu Explorer'da kalır.",
+  "en": "rustydesk opens like any app; folders, Win+E and Windows' taskbar stay with Explorer."
  },
  {
   "id": "e55cbed8",
-  "key": "Klasörler ve Win+E rustyfiles'ta açılır; Windows'un görev çubuğu ve masaüstü kalır. rustyfiles Windows'la başlar ve arka planda bekler.",
-  "tr": "Klasörler ve Win+E rustyfiles'ta açılır; Windows'un görev çubuğu ve masaüstü kalır. rustyfiles Windows'la başlar ve arka planda bekler.",
-  "en": "Folders and Win+E open in rustyfiles; Windows' taskbar and desktop stay. rustyfiles starts with Windows and waits in the background."
+  "key": "Klasörler ve Win+E rustydesk'ta açılır; Windows'un görev çubuğu ve masaüstü kalır. rustydesk Windows'la başlar ve arka planda bekler.",
+  "tr": "Klasörler ve Win+E rustydesk'ta açılır; Windows'un görev çubuğu ve masaüstü kalır. rustydesk Windows'la başlar ve arka planda bekler.",
+  "en": "Folders and Win+E open in rustydesk; Windows' taskbar and desktop stay. rustydesk starts with Windows and waits in the background."
  },
  {
   "id": "29d26c9d",
-  "key": "Klasörler ve Win+E rustyfiles'ta açılır; Windows'un görev çubuğu yerine rustyfiles'ın Dock'u, Başlat'ı ve masaüstü gelir. Explorer arkada çalışmaya devam eder.",
-  "tr": "Klasörler ve Win+E rustyfiles'ta açılır; Windows'un görev çubuğu yerine rustyfiles'ın Dock'u, Başlat'ı ve masaüstü gelir. Explorer arkada çalışmaya devam eder.",
-  "en": "Folders and Win+E open in rustyfiles, and rustyfiles' Dock, Start and desktop take the place of Windows' taskbar. Explorer keeps running underneath."
+  "key": "Klasörler ve Win+E rustydesk'ta açılır; Windows'un görev çubuğu yerine rustydesk'ın Dock'u, Başlat'ı ve masaüstü gelir. Explorer arkada çalışmaya devam eder.",
+  "tr": "Klasörler ve Win+E rustydesk'ta açılır; Windows'un görev çubuğu yerine rustydesk'ın Dock'u, Başlat'ı ve masaüstü gelir. Explorer arkada çalışmaya devam eder.",
+  "en": "Folders and Win+E open in rustydesk, and rustydesk' Dock, Start and desktop take the place of Windows' taskbar. Explorer keeps running underneath."
  },
  {
   "id": "fb67d3f7",
-  "key": "Oturum açınca Explorer hiç başlamaz; masaüstü, Dock, Başlat ve klasörler rustyfiles'tan gelir.",
-  "tr": "Oturum açınca Explorer hiç başlamaz; masaüstü, Dock, Başlat ve klasörler rustyfiles'tan gelir.",
-  "en": "Explorer does not start at sign-in; the desktop, Dock, Start and folders come from rustyfiles."
+  "key": "Oturum açınca Explorer hiç başlamaz; masaüstü, Dock, Başlat ve klasörler rustydesk'tan gelir.",
+  "tr": "Oturum açınca Explorer hiç başlamaz; masaüstü, Dock, Başlat ve klasörler rustydesk'tan gelir.",
+  "en": "Explorer does not start at sign-in; the desktop, Dock, Start and folders come from rustydesk."
  },
  {
   "id": "22be6178",
@@ -18342,9 +18342,9 @@
  },
  {
   "id": "31e2a9df",
-  "key": "Klasörler ve Win+E rustyfiles'ta",
-  "tr": "Klasörler ve Win+E rustyfiles'ta",
-  "en": "Folders and Win+E in rustyfiles"
+  "key": "Klasörler ve Win+E rustydesk'ta",
+  "tr": "Klasörler ve Win+E rustydesk'ta",
+  "en": "Folders and Win+E in rustydesk"
  },
  {
   "id": "2211df2d",
@@ -18572,9 +18572,9 @@
  },
  {
   "id": "4b7ca93c",
-  "key": "Tarayıcının indirmelerini devralan indirme yöneticisi. Bir dosyayı birçok bağlantıya bölerek indirir; duraklatılan ya da kesilen indirme kaldığı yerden sürer. Torrent dosyalarını ve magnet bağlantılarını da indirir. İndirilenler rustyfiles'ın içinde, kendi sayfasında listelenir.",
-  "tr": "Tarayıcının indirmelerini devralan indirme yöneticisi. Bir dosyayı birçok bağlantıya bölerek indirir; duraklatılan ya da kesilen indirme kaldığı yerden sürer. Torrent dosyalarını ve magnet bağlantılarını da indirir. İndirilenler rustyfiles'ın içinde, kendi sayfasında listelenir.",
-  "en": "A download manager that takes over the browser's downloads. It fetches a file over many connections at once; a paused or interrupted download goes on where it stopped. It downloads torrent files and magnet links too. The downloads are listed inside rustyfiles, on a page of their own."
+  "key": "Tarayıcının indirmelerini devralan indirme yöneticisi. Bir dosyayı birçok bağlantıya bölerek indirir; duraklatılan ya da kesilen indirme kaldığı yerden sürer. Torrent dosyalarını ve magnet bağlantılarını da indirir. İndirilenler rustydesk'ın içinde, kendi sayfasında listelenir.",
+  "tr": "Tarayıcının indirmelerini devralan indirme yöneticisi. Bir dosyayı birçok bağlantıya bölerek indirir; duraklatılan ya da kesilen indirme kaldığı yerden sürer. Torrent dosyalarını ve magnet bağlantılarını da indirir. İndirilenler rustydesk'ın içinde, kendi sayfasında listelenir.",
+  "en": "A download manager that takes over the browser's downloads. It fetches a file over many connections at once; a paused or interrupted download goes on where it stopped. It downloads torrent files and magnet links too. The downloads are listed inside rustydesk, on a page of their own."
  },
  {
   "id": "b61c044a",
@@ -18602,9 +18602,9 @@
  },
  {
   "id": "de9fe0bf",
-  "key": "Aç düğmesiyle ya da Başlat menüsünden başlatılır. Kuruluyken rustyfiles'ın terminal seçiminde de yer alır: \"Terminalde aç\" komutu klasörü inalterm'de açabilir.",
-  "tr": "Aç düğmesiyle ya da Başlat menüsünden başlatılır. Kuruluyken rustyfiles'ın terminal seçiminde de yer alır: \"Terminalde aç\" komutu klasörü inalterm'de açabilir.",
-  "en": "It is started with the Open button or from the Start menu. While installed it is also among rustyfiles' terminal choices: \"Open in Terminal\" can open the folder in inalterm."
+  "key": "Aç düğmesiyle ya da Başlat menüsünden başlatılır. Kuruluyken rustydesk'ın terminal seçiminde de yer alır: \"Terminalde aç\" komutu klasörü inalterm'de açabilir.",
+  "tr": "Aç düğmesiyle ya da Başlat menüsünden başlatılır. Kuruluyken rustydesk'ın terminal seçiminde de yer alır: \"Terminalde aç\" komutu klasörü inalterm'de açabilir.",
+  "en": "It is started with the Open button or from the Start menu. While installed it is also among rustydesk' terminal choices: \"Open in Terminal\" can open the folder in inalterm."
  },
  {
   "id": "3b35045a",
@@ -19429,9 +19429,9 @@
  },
  {
   "id": "9cc3e868",
-  "key": "rustyfiles bu oturumda Windows kabuğu. Dock açık kalır, çünkü kapatılırsa görev çubuğu kalmaz. Explorer'a dönmek için kabuk modunu kapatıp yeniden oturum açın.",
-  "tr": "rustyfiles bu oturumda Windows kabuğu. Dock açık kalır, çünkü kapatılırsa görev çubuğu kalmaz. Explorer'a dönmek için kabuk modunu kapatıp yeniden oturum açın.",
-  "en": "rustyfiles is the Windows shell in this session. The Dock stays on because turning it off would leave no taskbar. Turn shell mode off and sign in again to use Explorer instead."
+  "key": "rustydesk bu oturumda Windows kabuğu. Dock açık kalır, çünkü kapatılırsa görev çubuğu kalmaz. Explorer'a dönmek için kabuk modunu kapatıp yeniden oturum açın.",
+  "tr": "rustydesk bu oturumda Windows kabuğu. Dock açık kalır, çünkü kapatılırsa görev çubuğu kalmaz. Explorer'a dönmek için kabuk modunu kapatıp yeniden oturum açın.",
+  "en": "rustydesk is the Windows shell in this session. The Dock stays on because turning it off would leave no taskbar. Turn shell mode off and sign in again to use Explorer instead."
  },
  {
   "id": "5e7863f1",
@@ -19640,9 +19640,9 @@
  },
  {
   "id": "32ecabf5",
-  "key": "Diğer sayfaların ayarları, diliniz, etiketleriniz, sık kullanılanlarınız ve sekmeleriniz aynen kalır. Birkaç ayar ancak yeniden başlatılınca etkili olur; rustyfiles bunu sorar.",
-  "tr": "Diğer sayfaların ayarları, diliniz, etiketleriniz, sık kullanılanlarınız ve sekmeleriniz aynen kalır. Birkaç ayar ancak yeniden başlatılınca etkili olur; rustyfiles bunu sorar.",
-  "en": "Other pages' settings, your language, tags, favourites and tabs stay as they are. A few settings only take effect after a restart; rustyfiles will ask."
+  "key": "Diğer sayfaların ayarları, diliniz, etiketleriniz, sık kullanılanlarınız ve sekmeleriniz aynen kalır. Birkaç ayar ancak yeniden başlatılınca etkili olur; rustydesk bunu sorar.",
+  "tr": "Diğer sayfaların ayarları, diliniz, etiketleriniz, sık kullanılanlarınız ve sekmeleriniz aynen kalır. Birkaç ayar ancak yeniden başlatılınca etkili olur; rustydesk bunu sorar.",
+  "en": "Other pages' settings, your language, tags, favourites and tabs stay as they are. A few settings only take effect after a restart; rustydesk will ask."
  },
  {
   "id": "a7b1c010",
@@ -19664,9 +19664,9 @@
  },
  {
   "id": "eed30792",
-  "key": "Diliniz, etiketleriniz, sık kullanılanlarınız ve sekmeleriniz kalır. Birkaç ayar ancak yeniden başlatılınca etkili olur; rustyfiles bunu sorar.",
-  "tr": "Diliniz, etiketleriniz, sık kullanılanlarınız ve sekmeleriniz kalır. Birkaç ayar ancak yeniden başlatılınca etkili olur; rustyfiles bunu sorar.",
-  "en": "Your language, tags, favourites and tabs stay. A few settings only take effect after a restart; rustyfiles will ask."
+  "key": "Diliniz, etiketleriniz, sık kullanılanlarınız ve sekmeleriniz kalır. Birkaç ayar ancak yeniden başlatılınca etkili olur; rustydesk bunu sorar.",
+  "tr": "Diliniz, etiketleriniz, sık kullanılanlarınız ve sekmeleriniz kalır. Birkaç ayar ancak yeniden başlatılınca etkili olur; rustydesk bunu sorar.",
+  "en": "Your language, tags, favourites and tabs stay. A few settings only take effect after a restart; rustydesk will ask."
  },
  {
   "id": "9eb6f911",
@@ -19834,9 +19834,9 @@
  },
  {
   "id": "b10b3ed5",
-  "key": "Dock'taki ses simgesine tıklayınca denetim merkezi uygulama sesleri açık gelir: her çıkış aygıtı kendi ses düzeyiyle, altında o aygıtta çalan uygulamalar simgeleri ve kendi düzeyleriyle. Simgenin üstünde fare tekerleği yine sistemin sesini değiştirir. Yalnızca rustyfiles denetim merkezi kullanılırken.",
-  "tr": "Dock'taki ses simgesine tıklayınca denetim merkezi uygulama sesleri açık gelir: her çıkış aygıtı kendi ses düzeyiyle, altında o aygıtta çalan uygulamalar simgeleri ve kendi düzeyleriyle. Simgenin üstünde fare tekerleği yine sistemin sesini değiştirir. Yalnızca rustyfiles denetim merkezi kullanılırken.",
-  "en": "A click on the dock's volume button opens the control centre with the app volumes out: every output device with its own level, and under it the apps that play on that device, each with its icon and its own level. The mouse wheel over the button still changes the system volume. Only while the rustyfiles control centre is in use."
+  "key": "Dock'taki ses simgesine tıklayınca denetim merkezi uygulama sesleri açık gelir: her çıkış aygıtı kendi ses düzeyiyle, altında o aygıtta çalan uygulamalar simgeleri ve kendi düzeyleriyle. Simgenin üstünde fare tekerleği yine sistemin sesini değiştirir. Yalnızca rustydesk denetim merkezi kullanılırken.",
+  "tr": "Dock'taki ses simgesine tıklayınca denetim merkezi uygulama sesleri açık gelir: her çıkış aygıtı kendi ses düzeyiyle, altında o aygıtta çalan uygulamalar simgeleri ve kendi düzeyleriyle. Simgenin üstünde fare tekerleği yine sistemin sesini değiştirir. Yalnızca rustydesk denetim merkezi kullanılırken.",
+  "en": "A click on the dock's volume button opens the control centre with the app volumes out: every output device with its own level, and under it the apps that play on that device, each with its icon and its own level. The mouse wheel over the button still changes the system volume. Only while the rustydesk control centre is in use."
  },
  {
   "id": "4f015da6",
@@ -20086,9 +20086,9 @@
  },
  {
   "id": "5699c4cc",
-  "key": "Ctrl+Shift+Esc tuşlarına basınca Windows'un Görev Yöneticisi yerine HyperTask açılır. Yönetici izni ya da kayıt defteri değişikliği gerekmez; rustyfiles çalışırken geçerlidir. HyperTask kurulu değilse ya da açılamazsa Windows'un Görev Yöneticisi açılır.",
-  "tr": "Ctrl+Shift+Esc tuşlarına basınca Windows'un Görev Yöneticisi yerine HyperTask açılır. Yönetici izni ya da kayıt defteri değişikliği gerekmez; rustyfiles çalışırken geçerlidir. HyperTask kurulu değilse ya da açılamazsa Windows'un Görev Yöneticisi açılır.",
-  "en": "Pressing Ctrl+Shift+Esc opens HyperTask instead of Windows' Task Manager. No administrator right or registry change is needed; it works while rustyfiles runs. If HyperTask is not installed or does not start, Windows' Task Manager opens."
+  "key": "Ctrl+Shift+Esc tuşlarına basınca Windows'un Görev Yöneticisi yerine HyperTask açılır. Yönetici izni ya da kayıt defteri değişikliği gerekmez; rustydesk çalışırken geçerlidir. HyperTask kurulu değilse ya da açılamazsa Windows'un Görev Yöneticisi açılır.",
+  "tr": "Ctrl+Shift+Esc tuşlarına basınca Windows'un Görev Yöneticisi yerine HyperTask açılır. Yönetici izni ya da kayıt defteri değişikliği gerekmez; rustydesk çalışırken geçerlidir. HyperTask kurulu değilse ya da açılamazsa Windows'un Görev Yöneticisi açılır.",
+  "en": "Pressing Ctrl+Shift+Esc opens HyperTask instead of Windows' Task Manager. No administrator right or registry change is needed; it works while rustydesk runs. If HyperTask is not installed or does not start, Windows' Task Manager opens."
  },
  {
   "id": "b295bf88",
@@ -20110,9 +20110,9 @@
  },
  {
   "id": "d9a59c8d",
-  "key": "rustyfiles'ın terminali inalterm olsun",
-  "tr": "rustyfiles'ın terminali inalterm olsun",
-  "en": "Use inalterm as rustyfiles' terminal"
+  "key": "rustydesk'ın terminali inalterm olsun",
+  "tr": "rustydesk'ın terminali inalterm olsun",
+  "en": "Use inalterm as rustydesk' terminal"
  },
  {
   "id": "b78eab5f",
@@ -20151,7 +20151,7 @@
   "key": "Yerleşik",
   "tr": "Yerleşik",
   "en": "Built in",
-  "note": "a small badge next to a font name in the font list: the font ships inside rustyfiles (built-in)"
+  "note": "a small badge next to a font name in the font list: the font ships inside rustydesk (built-in)"
  },
  {
   "id": "0abacef9",
@@ -20292,9 +20292,9 @@
  },
  {
   "id": "19f9f548",
-  "key": "Win+V'ye basınca Windows'unki yerine rustyfiles'ın kendi pano geçmişi açılır. Geçmiş yalnızca bellekte tutulur, kapanınca silinir. Parolalar için kopyalanmasını istemeyen programların işaretine uyulur.",
-  "tr": "Win+V'ye basınca Windows'unki yerine rustyfiles'ın kendi pano geçmişi açılır. Geçmiş yalnızca bellekte tutulur, kapanınca silinir. Parolalar için kopyalanmasını istemeyen programların işaretine uyulur.",
-  "en": "Win+V opens rustyfiles' own clipboard history instead of Windows'. The history is kept in memory only and is gone when rustyfiles closes. Programs that ask not to be recorded (password managers) are respected."
+  "key": "Win+V'ye basınca Windows'unki yerine rustydesk'ın kendi pano geçmişi açılır. Geçmiş yalnızca bellekte tutulur, kapanınca silinir. Parolalar için kopyalanmasını istemeyen programların işaretine uyulur.",
+  "tr": "Win+V'ye basınca Windows'unki yerine rustydesk'ın kendi pano geçmişi açılır. Geçmiş yalnızca bellekte tutulur, kapanınca silinir. Parolalar için kopyalanmasını istemeyen programların işaretine uyulur.",
+  "en": "Win+V opens rustydesk' own clipboard history instead of Windows'. The history is kept in memory only and is gone when rustydesk closes. Programs that ask not to be recorded (password managers) are respected."
  },
  {
   "id": "7c7cb117",
@@ -20328,15 +20328,15 @@
  },
  {
   "id": "330df368",
-  "key": "rustyfiles'ı yeniden başlatmak açık pencereyi öne getirsin",
-  "tr": "rustyfiles'ı yeniden başlatmak açık pencereyi öne getirsin",
-  "en": "Starting rustyfiles again brings the open window forward"
+  "key": "rustydesk'ı yeniden başlatmak açık pencereyi öne getirsin",
+  "tr": "rustydesk'ı yeniden başlatmak açık pencereyi öne getirsin",
+  "en": "Starting rustydesk again brings the open window forward"
  },
  {
   "id": "54a6dd92",
-  "key": "Başlat menüsünden, bir kısayoldan ya da rustyfiles.exe ile klasör vermeden yeniden açınca, açık pencere (küçültülmüşse geri yüklenerek) öne gelir ve yeni sekme eklenmez. Yeni pencere Ctrl+N ile ya da menüden açılır.",
-  "tr": "Başlat menüsünden, bir kısayoldan ya da rustyfiles.exe ile klasör vermeden yeniden açınca, açık pencere (küçültülmüşse geri yüklenerek) öne gelir ve yeni sekme eklenmez. Yeni pencere Ctrl+N ile ya da menüden açılır.",
-  "en": "Starting rustyfiles again with no folder (the Start menu, a shortcut, rustyfiles.exe) brings the open window to the front, restored if it was minimised, and adds no tab. A new window comes from Ctrl+N or the menu."
+  "key": "Başlat menüsünden, bir kısayoldan ya da rustydesk.exe ile klasör vermeden yeniden açınca, açık pencere (küçültülmüşse geri yüklenerek) öne gelir ve yeni sekme eklenmez. Yeni pencere Ctrl+N ile ya da menüden açılır.",
+  "tr": "Başlat menüsünden, bir kısayoldan ya da rustydesk.exe ile klasör vermeden yeniden açınca, açık pencere (küçültülmüşse geri yüklenerek) öne gelir ve yeni sekme eklenmez. Yeni pencere Ctrl+N ile ya da menüden açılır.",
+  "en": "Starting rustydesk again with no folder (the Start menu, a shortcut, rustydesk.exe) brings the open window to the front, restored if it was minimised, and adds no tab. A new window comes from Ctrl+N or the menu."
  },
  {
   "id": "c760f520",
@@ -20445,15 +20445,15 @@
  },
  {
   "id": "67f87c87",
-  "key": "Klasörler rustyfiles'ta açılsın mı?",
-  "tr": "Klasörler rustyfiles'ta açılsın mı?",
-  "en": "Open folders in rustyfiles?"
+  "key": "Klasörler rustydesk'ta açılsın mı?",
+  "tr": "Klasörler rustydesk'ta açılsın mı?",
+  "en": "Open folders in rustydesk?"
  },
  {
   "id": "8dd16dfd",
-  "key": "Evet derseniz rustyfiles varsayılan dosya yöneticiniz olur: masaüstündeki klasörler, Win+E, Geri Dönüşüm Kutusu ve başka programların \"Klasörde göster\" komutu rustyfiles'ta açılır. İstediğiniz zaman Ayarlar'dan ya da Ana Sayfa'daki Hızlı kurulum'dan değiştirebilirsiniz.",
-  "tr": "Evet derseniz rustyfiles varsayılan dosya yöneticiniz olur: masaüstündeki klasörler, Win+E, Geri Dönüşüm Kutusu ve başka programların \"Klasörde göster\" komutu rustyfiles'ta açılır. İstediğiniz zaman Ayarlar'dan ya da Ana Sayfa'daki Hızlı kurulum'dan değiştirebilirsiniz.",
-  "en": "With Yes, rustyfiles becomes your default file manager: folders on the desktop, Win+E, the Recycle Bin and other programs' \"Show in folder\" open in rustyfiles. You can change it at any time in Settings or in Quick setup on Home."
+  "key": "Evet derseniz rustydesk varsayılan dosya yöneticiniz olur: masaüstündeki klasörler, Win+E, Geri Dönüşüm Kutusu ve başka programların \"Klasörde göster\" komutu rustydesk'ta açılır. İstediğiniz zaman Ayarlar'dan ya da Ana Sayfa'daki Hızlı kurulum'dan değiştirebilirsiniz.",
+  "tr": "Evet derseniz rustydesk varsayılan dosya yöneticiniz olur: masaüstündeki klasörler, Win+E, Geri Dönüşüm Kutusu ve başka programların \"Klasörde göster\" komutu rustydesk'ta açılır. İstediğiniz zaman Ayarlar'dan ya da Ana Sayfa'daki Hızlı kurulum'dan değiştirebilirsiniz.",
+  "en": "With Yes, rustydesk becomes your default file manager: folders on the desktop, Win+E, the Recycle Bin and other programs' \"Show in folder\" open in rustydesk. You can change it at any time in Settings or in Quick setup on Home."
  },
  {
   "id": "2c2609ce",
@@ -20591,9 +20591,9 @@
  },
  {
   "id": "0dcf1501",
-  "key": "Bu eklentiyi rustyfiles değil, yazarı yapıyor. İndirilen dosya listedeki sürümle karşılaştırılır; ama eklenti her program gibi sizin yetkilerinizle çalışır. Yalnızca yazarına güveniyorsanız kurun.",
-  "tr": "Bu eklentiyi rustyfiles değil, yazarı yapıyor. İndirilen dosya listedeki sürümle karşılaştırılır; ama eklenti her program gibi sizin yetkilerinizle çalışır. Yalnızca yazarına güveniyorsanız kurun.",
-  "en": "This add-on is made by its author, not by rustyfiles. The downloaded file is checked against the version in the list, but the add-on runs with your rights, like any program. Install it only if you trust its author."
+  "key": "Bu eklentiyi rustydesk değil, yazarı yapıyor. İndirilen dosya listedeki sürümle karşılaştırılır; ama eklenti her program gibi sizin yetkilerinizle çalışır. Yalnızca yazarına güveniyorsanız kurun.",
+  "tr": "Bu eklentiyi rustydesk değil, yazarı yapıyor. İndirilen dosya listedeki sürümle karşılaştırılır; ama eklenti her program gibi sizin yetkilerinizle çalışır. Yalnızca yazarına güveniyorsanız kurun.",
+  "en": "This add-on is made by its author, not by rustydesk. The downloaded file is checked against the version in the list, but the add-on runs with your rights, like any program. Install it only if you trust its author."
  },
  {
   "id": "a43ac862",
@@ -20615,9 +20615,9 @@
  },
  {
   "id": "328e924f",
-  "key": "rustyfiles {v} hazırlanıyor",
-  "tr": "rustyfiles {v} hazırlanıyor",
-  "en": "Preparing rustyfiles {v}"
+  "key": "rustydesk {v} hazırlanıyor",
+  "tr": "rustydesk {v} hazırlanıyor",
+  "en": "Preparing rustydesk {v}"
  },
  {
   "id": "41558c7e",
@@ -20646,15 +20646,15 @@
  },
  {
   "id": "2e526207",
-  "key": "Akıllı Uygulama Denetimi açık: rustyfiles imzalanana kadar tarayıcılarda indirmeler engellenebilir.",
-  "tr": "Akıllı Uygulama Denetimi açık: rustyfiles imzalanana kadar tarayıcılarda indirmeler engellenebilir.",
-  "en": "Smart App Control is on: downloads in browsers may be blocked until rustyfiles is signed."
+  "key": "Akıllı Uygulama Denetimi açık: rustydesk imzalanana kadar tarayıcılarda indirmeler engellenebilir.",
+  "tr": "Akıllı Uygulama Denetimi açık: rustydesk imzalanana kadar tarayıcılarda indirmeler engellenebilir.",
+  "en": "Smart App Control is on: downloads in browsers may be blocked until rustydesk is signed."
  },
  {
   "id": "80ac9a34",
-  "key": "Akıllı Uygulama Denetimi açık: \"Aç / Kaydet pencerelerinde rustyfiles\" işaretliyken tarayıcılarda indirmeler engellenebilir (rustyfiles imzalanana kadar).",
-  "tr": "Akıllı Uygulama Denetimi açık: \"Aç / Kaydet pencerelerinde rustyfiles\" işaretliyken tarayıcılarda indirmeler engellenebilir (rustyfiles imzalanana kadar).",
-  "en": "Smart App Control is on: while \"rustyfiles in Open / Save dialogs\" is ticked, downloads in browsers may be blocked (until rustyfiles is signed)."
+  "key": "Akıllı Uygulama Denetimi açık: \"Aç / Kaydet pencerelerinde rustydesk\" işaretliyken tarayıcılarda indirmeler engellenebilir (rustydesk imzalanana kadar).",
+  "tr": "Akıllı Uygulama Denetimi açık: \"Aç / Kaydet pencerelerinde rustydesk\" işaretliyken tarayıcılarda indirmeler engellenebilir (rustydesk imzalanana kadar).",
+  "en": "Smart App Control is on: while \"rustydesk in Open / Save dialogs\" is ticked, downloads in browsers may be blocked (until rustydesk is signed)."
  },
  {
   "id": "82c7a12d",
@@ -20664,9 +20664,9 @@
  },
  {
   "id": "f51dd662",
-  "key": "Oturum açıldığında rustyfiles'ı aç",
-  "tr": "Oturum açıldığında rustyfiles'ı aç",
-  "en": "Open rustyfiles when you sign in"
+  "key": "Oturum açıldığında rustydesk'ı aç",
+  "tr": "Oturum açıldığında rustydesk'ı aç",
+  "en": "Open rustydesk when you sign in"
  },
  {
   "id": "ea17ce07",
@@ -20700,9 +20700,9 @@
  },
  {
   "id": "ee713f98",
-  "key": "rustyfiles, oturumu kapatıp yeniden açtığınızda Windows kabuğu olur. Önce açık işlerinizi kaydedin.",
-  "tr": "rustyfiles, oturumu kapatıp yeniden açtığınızda Windows kabuğu olur. Önce açık işlerinizi kaydedin.",
-  "en": "rustyfiles becomes the Windows shell when you sign out and sign in again. Save your open work first."
+  "key": "rustydesk, oturumu kapatıp yeniden açtığınızda Windows kabuğu olur. Önce açık işlerinizi kaydedin.",
+  "tr": "rustydesk, oturumu kapatıp yeniden açtığınızda Windows kabuğu olur. Önce açık işlerinizi kaydedin.",
+  "en": "rustydesk becomes the Windows shell when you sign out and sign in again. Save your open work first."
  },
  {
   "id": "bbecf93b",
@@ -20718,15 +20718,15 @@
  },
  {
   "id": "9b9ddcef",
-  "key": "Win+. ile rustyfiles emoji panelini aç",
-  "tr": "Win+. ile rustyfiles emoji panelini aç",
-  "en": "Open the rustyfiles emoji panel with Win+."
+  "key": "Win+. ile rustydesk emoji panelini aç",
+  "tr": "Win+. ile rustydesk emoji panelini aç",
+  "en": "Open the rustydesk emoji panel with Win+."
  },
  {
   "id": "0f876aac",
-  "key": "rustyfiles çalışırken Dosya Gezgini ile birlikte de kullanabilirsiniz. Pano geçmişini açmaz.",
-  "tr": "rustyfiles çalışırken Dosya Gezgini ile birlikte de kullanabilirsiniz. Pano geçmişini açmaz.",
-  "en": "Works while rustyfiles is running, including alongside File Explorer. Does not turn on clipboard history."
+  "key": "rustydesk çalışırken Dosya Gezgini ile birlikte de kullanabilirsiniz. Pano geçmişini açmaz.",
+  "tr": "rustydesk çalışırken Dosya Gezgini ile birlikte de kullanabilirsiniz. Pano geçmişini açmaz.",
+  "en": "Works while rustydesk is running, including alongside File Explorer. Does not turn on clipboard history."
  },
  {
   "id": "2e9e3b03",
@@ -20800,9 +20800,9 @@
  },
  {
   "id": "cb868e93",
-  "key": "Win+V ile rustyfiles pano geçmişini aç",
-  "tr": "Win+V ile rustyfiles pano geçmişini aç",
-  "en": "Open rustyfiles clipboard history with Win+V"
+  "key": "Win+V ile rustydesk pano geçmişini aç",
+  "tr": "Win+V ile rustydesk pano geçmişini aç",
+  "en": "Open rustydesk clipboard history with Win+V"
  },
  {
   "id": "281e8a1d",
@@ -20818,9 +20818,9 @@
  },
  {
   "id": "f452f0a7",
-  "key": "Dosya Gezgini'nin yanında Win+V'yi yalnızca bu anahtar alır; Windows kabuğuyken “Windows tuşu rustyfiles Başlat'ını açsın” da gerekir. rustyfiles çalışırken işe yarar.",
-  "tr": "Dosya Gezgini'nin yanında Win+V'yi yalnızca bu anahtar alır; Windows kabuğuyken “Windows tuşu rustyfiles Başlat'ını açsın” da gerekir. rustyfiles çalışırken işe yarar.",
-  "en": "Beside File Explorer this switch alone takes Win+V; as the Windows shell it also needs “Windows key opens rustyfiles' Start”. Works while rustyfiles runs."
+  "key": "Dosya Gezgini'nin yanında Win+V'yi yalnızca bu anahtar alır; Windows kabuğuyken “Windows tuşu rustydesk Başlat'ını açsın” da gerekir. rustydesk çalışırken işe yarar.",
+  "tr": "Dosya Gezgini'nin yanında Win+V'yi yalnızca bu anahtar alır; Windows kabuğuyken “Windows tuşu rustydesk Başlat'ını açsın” da gerekir. rustydesk çalışırken işe yarar.",
+  "en": "Beside File Explorer this switch alone takes Win+V; as the Windows shell it also needs “Windows key opens rustydesk' Start”. Works while rustydesk runs."
  },
  {
   "id": "9124afbf",
@@ -20955,9 +20955,9 @@
  },
  {
   "id": "c4c8905b",
-  "key": "Windows tuşuyla rustyfiles Başlat menüsünü açmayı etkinleştirin.",
-  "tr": "Windows tuşuyla rustyfiles Başlat menüsünü açmayı etkinleştirin.",
-  "en": "Set the Windows key to open the rustyfiles Start menu."
+  "key": "Windows tuşuyla rustydesk Başlat menüsünü açmayı etkinleştirin.",
+  "tr": "Windows tuşuyla rustydesk Başlat menüsünü açmayı etkinleştirin.",
+  "en": "Set the Windows key to open the rustydesk Start menu."
  },
  {
   "id": "80d168f9",
@@ -21270,9 +21270,9 @@
  },
  {
   "id": "a097febb",
-  "key": "PDF dosyalarını rustyfiles gösterir",
-  "tr": "PDF dosyalarını rustyfiles gösterir",
-  "en": "PDF files drawn by rustyfiles"
+  "key": "PDF dosyalarını rustydesk gösterir",
+  "tr": "PDF dosyalarını rustydesk gösterir",
+  "en": "PDF files drawn by rustydesk"
  },
  {
   "id": "fc277dea",
@@ -21301,9 +21301,9 @@
  },
  {
   "id": "294afc4d",
-  "key": "Otomatik ekran kartıyla çizer, bir oyun onu meşgul ederken işlemciye geçer. rustyfiles çok CPU kullanıyorsa Ekran kartı'nı deneyin.",
-  "tr": "Otomatik ekran kartıyla çizer, bir oyun onu meşgul ederken işlemciye geçer. rustyfiles çok CPU kullanıyorsa Ekran kartı'nı deneyin.",
-  "en": "Automatic draws with the graphics card and moves to the processor while a game keeps it busy. If rustyfiles uses a lot of CPU, try Graphics card."
+  "key": "Otomatik ekran kartıyla çizer, bir oyun onu meşgul ederken işlemciye geçer. rustydesk çok CPU kullanıyorsa Ekran kartı'nı deneyin.",
+  "tr": "Otomatik ekran kartıyla çizer, bir oyun onu meşgul ederken işlemciye geçer. rustydesk çok CPU kullanıyorsa Ekran kartı'nı deneyin.",
+  "en": "Automatic draws with the graphics card and moves to the processor while a game keeps it busy. If rustydesk uses a lot of CPU, try Graphics card."
  },
  {
   "id": "235d6f54",
@@ -21313,9 +21313,9 @@
  },
  {
   "id": "fc9d0d03",
-  "key": "Kendi penceresi olan eklentilerin Başlat menüsünde bir kısayolu olur ve güncellemeden sonra yeni sürümü açar. Kapatınca rustyfiles'ın oraya koyduğu kısayollar kaldırılır; kendi yaptıkların kalır.",
-  "tr": "Kendi penceresi olan eklentilerin Başlat menüsünde bir kısayolu olur ve güncellemeden sonra yeni sürümü açar. Kapatınca rustyfiles'ın oraya koyduğu kısayollar kaldırılır; kendi yaptıkların kalır.",
-  "en": "Add-ons with a window of their own get a shortcut in the Start menu, and it opens the new version after an update. When you turn this off, the shortcuts rustyfiles put there are removed; the ones you made yourself stay."
+  "key": "Kendi penceresi olan eklentilerin Başlat menüsünde bir kısayolu olur ve güncellemeden sonra yeni sürümü açar. Kapatınca rustydesk'ın oraya koyduğu kısayollar kaldırılır; kendi yaptıkların kalır.",
+  "tr": "Kendi penceresi olan eklentilerin Başlat menüsünde bir kısayolu olur ve güncellemeden sonra yeni sürümü açar. Kapatınca rustydesk'ın oraya koyduğu kısayollar kaldırılır; kendi yaptıkların kalır.",
+  "en": "Add-ons with a window of their own get a shortcut in the Start menu, and it opens the new version after an update. When you turn this off, the shortcuts rustydesk put there are removed; the ones you made yourself stay."
  },
  {
   "id": "19d9b52c",
@@ -21463,9 +21463,9 @@
  },
  {
   "id": "1f092b30",
-  "key": "Bir klasörde daraltılan gruplar, klasör yeniden açıldığında da daraltılmış gelir; rustyfiles yeniden başlatıldıktan sonra da",
-  "tr": "Bir klasörde daraltılan gruplar, klasör yeniden açıldığında da daraltılmış gelir; rustyfiles yeniden başlatıldıktan sonra da",
-  "en": "Groups collapsed in a folder are still collapsed when it is opened again, also after rustyfiles restarts"
+  "key": "Bir klasörde daraltılan gruplar, klasör yeniden açıldığında da daraltılmış gelir; rustydesk yeniden başlatıldıktan sonra da",
+  "tr": "Bir klasörde daraltılan gruplar, klasör yeniden açıldığında da daraltılmış gelir; rustydesk yeniden başlatıldıktan sonra da",
+  "en": "Groups collapsed in a folder are still collapsed when it is opened again, also after rustydesk restarts"
  },
  {
   "id": "86ba4fee",
@@ -21529,9 +21529,9 @@
  },
  {
   "id": "51e44cc1",
-  "key": "Kontrol merkezindeki Ekran alıntısı düğmesi, rustyfiles --snip ve rustyfiles Explorer'ın yerine çalışırken Win+Shift+S, rustyfiles'ın kendi alıntısı yerine hypersnip'i açar. Explorer çalışırken Win+Shift+S Windows'undur; hypersnip'in kendi ayarlarından başka bir kısayol seçebilirsiniz.",
-  "tr": "Kontrol merkezindeki Ekran alıntısı düğmesi, rustyfiles --snip ve rustyfiles Explorer'ın yerine çalışırken Win+Shift+S, rustyfiles'ın kendi alıntısı yerine hypersnip'i açar. Explorer çalışırken Win+Shift+S Windows'undur; hypersnip'in kendi ayarlarından başka bir kısayol seçebilirsiniz.",
-  "en": "The control centre's Screen snip button, rustyfiles --snip and, while rustyfiles runs in place of Explorer, Win+Shift+S open hypersnip instead of rustyfiles' own snip. Beside Explorer Win+Shift+S belongs to Windows; you can choose another shortcut in hypersnip's own settings."
+  "key": "Kontrol merkezindeki Ekran alıntısı düğmesi, rustydesk --snip ve rustydesk Explorer'ın yerine çalışırken Win+Shift+S, rustydesk'ın kendi alıntısı yerine hypersnip'i açar. Explorer çalışırken Win+Shift+S Windows'undur; hypersnip'in kendi ayarlarından başka bir kısayol seçebilirsiniz.",
+  "tr": "Kontrol merkezindeki Ekran alıntısı düğmesi, rustydesk --snip ve rustydesk Explorer'ın yerine çalışırken Win+Shift+S, rustydesk'ın kendi alıntısı yerine hypersnip'i açar. Explorer çalışırken Win+Shift+S Windows'undur; hypersnip'in kendi ayarlarından başka bir kısayol seçebilirsiniz.",
+  "en": "The control centre's Screen snip button, rustydesk --snip and, while rustydesk runs in place of Explorer, Win+Shift+S open hypersnip instead of rustydesk' own snip. Beside Explorer Win+Shift+S belongs to Windows; you can choose another shortcut in hypersnip's own settings."
  },
  {
   "id": "0e8706fe",
@@ -22054,9 +22054,9 @@
  },
  {
   "id": "b9c2ea7d",
-  "key": "Silinen öğeler Windows Geri Dönüşüm Kutusu'na taşınmaz. Bu işlem rustyfiles içinde geri alınamaz.",
-  "tr": "Silinen öğeler Windows Geri Dönüşüm Kutusu'na taşınmaz. Bu işlem rustyfiles içinde geri alınamaz.",
-  "en": "Deleted items won't go to the Windows Recycle Bin. You can't undo this action in rustyfiles."
+  "key": "Silinen öğeler Windows Geri Dönüşüm Kutusu'na taşınmaz. Bu işlem rustydesk içinde geri alınamaz.",
+  "tr": "Silinen öğeler Windows Geri Dönüşüm Kutusu'na taşınmaz. Bu işlem rustydesk içinde geri alınamaz.",
+  "en": "Deleted items won't go to the Windows Recycle Bin. You can't undo this action in rustydesk."
  },
  {
   "id": "51d1a6da",
@@ -22144,9 +22144,9 @@
  },
  {
   "id": "d340b758",
-  "key": "{name} hesabı rustyfiles'tan kaldırılır. Buluttaki dosya ve klasörler olduğu gibi kalır.",
-  "tr": "{name} hesabı rustyfiles'tan kaldırılır. Buluttaki dosya ve klasörler olduğu gibi kalır.",
-  "en": "The account {name} is removed from rustyfiles. The files and folders in the cloud stay as they are."
+  "key": "{name} hesabı rustydesk'tan kaldırılır. Buluttaki dosya ve klasörler olduğu gibi kalır.",
+  "tr": "{name} hesabı rustydesk'tan kaldırılır. Buluttaki dosya ve klasörler olduğu gibi kalır.",
+  "en": "The account {name} is removed from rustydesk. The files and folders in the cloud stay as they are."
  },
  {
   "id": "2f8b01b9",
@@ -22307,9 +22307,9 @@
  },
  {
   "id": "aab4ff08",
-  "key": "rustyfiles'ın ad dizini (hızlı)",
-  "tr": "rustyfiles'ın ad dizini (hızlı)",
-  "en": "rustyfiles' name index (fast)"
+  "key": "rustydesk'ın ad dizini (hızlı)",
+  "tr": "rustydesk'ın ad dizini (hızlı)",
+  "en": "rustydesk' name index (fast)"
  },
  {
   "id": "eac76e4c",
@@ -22332,9 +22332,9 @@
  },
  {
   "id": "85776c76",
-  "key": "rustyfiles Discord sunucusu",
-  "tr": "rustyfiles Discord sunucusu",
-  "en": "rustyfiles Discord server"
+  "key": "rustydesk Discord sunucusu",
+  "tr": "rustydesk Discord sunucusu",
+  "en": "rustydesk Discord server"
  },
  {
   "id": "d4dccb51",
@@ -22350,21 +22350,21 @@
  },
  {
   "id": "c96414ac",
-  "key": "rustyfiles'ı SourceForge'da değerlendir",
-  "tr": "rustyfiles'ı SourceForge'da değerlendir",
-  "en": "Review rustyfiles on SourceForge"
+  "key": "rustydesk'ı SourceForge'da değerlendir",
+  "tr": "rustydesk'ı SourceForge'da değerlendir",
+  "en": "Review rustydesk on SourceForge"
  },
  {
   "id": "547acf49",
-  "key": "rustyfiles'ı Microsoft Store'da değerlendir",
-  "tr": "rustyfiles'ı Microsoft Store'da değerlendir",
-  "en": "Review rustyfiles in the Microsoft Store"
+  "key": "rustydesk'ı Microsoft Store'da değerlendir",
+  "tr": "rustydesk'ı Microsoft Store'da değerlendir",
+  "en": "Review rustydesk in the Microsoft Store"
  },
  {
   "id": "324e77a5",
-  "key": "Deneyimini paylaşarak başkalarının da rustyfiles'ı keşfetmesine yardımcı olabilirsin.",
-  "tr": "Deneyimini paylaşarak başkalarının da rustyfiles'ı keşfetmesine yardımcı olabilirsin.",
-  "en": "Sharing your experience helps others discover rustyfiles."
+  "key": "Deneyimini paylaşarak başkalarının da rustydesk'ı keşfetmesine yardımcı olabilirsin.",
+  "tr": "Deneyimini paylaşarak başkalarının da rustydesk'ı keşfetmesine yardımcı olabilirsin.",
+  "en": "Sharing your experience helps others discover rustydesk."
  },
  {
   "id": "f53cf202",
@@ -22476,9 +22476,9 @@
  },
  {
   "id": "f99bd4e0",
-  "key": "rustyfiles açılınca",
-  "tr": "rustyfiles açılınca",
-  "en": "When rustyfiles opens"
+  "key": "rustydesk açılınca",
+  "tr": "rustydesk açılınca",
+  "en": "When rustydesk opens"
  },
  {
   "id": "d02b7006",
@@ -22488,9 +22488,9 @@
  },
  {
   "id": "2858f531",
-  "key": "İndirilenler rustyfiles sekmesinde açılsın",
-  "tr": "İndirilenler rustyfiles sekmesinde açılsın",
-  "en": "Show downloads in a rustyfiles tab"
+  "key": "İndirilenler rustydesk sekmesinde açılsın",
+  "tr": "İndirilenler rustydesk sekmesinde açılsın",
+  "en": "Show downloads in a rustydesk tab"
  },
  {
   "id": "f9dcc077",
@@ -22506,9 +22506,9 @@
  },
  {
   "id": "42c60141",
-  "key": "Kenar çubuğundaki hyperdownload satırı, hyperdownload'ın kendi penceresi yerine rustyfiles'ın sayfasını açar",
-  "tr": "Kenar çubuğundaki hyperdownload satırı, hyperdownload'ın kendi penceresi yerine rustyfiles'ın sayfasını açar",
-  "en": "The sidebar's hyperdownload row opens rustyfiles' page instead of hyperdownload's own window"
+  "key": "Kenar çubuğundaki hyperdownload satırı, hyperdownload'ın kendi penceresi yerine rustydesk'ın sayfasını açar",
+  "tr": "Kenar çubuğundaki hyperdownload satırı, hyperdownload'ın kendi penceresi yerine rustydesk'ın sayfasını açar",
+  "en": "The sidebar's hyperdownload row opens rustydesk' page instead of hyperdownload's own window"
  },
  {
   "id": "7941917a",
@@ -22644,9 +22644,9 @@
  },
  {
   "id": "356fa712",
-  "key": "Pencere başlığında \" - rustyfiles\" gizle",
-  "tr": "Pencere başlığında \" - rustyfiles\" gizle",
-  "en": "Hide \" - rustyfiles\" in window titles"
+  "key": "Pencere başlığında \" - rustydesk\" gizle",
+  "tr": "Pencere başlığında \" - rustydesk\" gizle",
+  "en": "Hide \" - rustydesk\" in window titles"
  },
  {
   "id": "966d22ed",
@@ -23070,15 +23070,15 @@
  },
  {
   "id": "82b1309e",
-  "key": "Klasörler, Win+E ve Dosya Gezgini rustyfiles'ta açılsın",
-  "tr": "Klasörler, Win+E ve Dosya Gezgini rustyfiles'ta açılsın",
-  "en": "Open folders, Win+E and File Explorer in rustyfiles"
+  "key": "Klasörler, Win+E ve Dosya Gezgini rustydesk'ta açılsın",
+  "tr": "Klasörler, Win+E ve Dosya Gezgini rustydesk'ta açılsın",
+  "en": "Open folders, Win+E and File Explorer in rustydesk"
  },
  {
   "id": "c27306e9",
-  "key": "Klasörler, Win+E ve Dosya Gezgini'nin kendisi rustyfiles'ta açılır, yalnızca bu Windows kullanıcısı için. Dosya Gezgini'ni geri almak için kapatın.",
-  "tr": "Klasörler, Win+E ve Dosya Gezgini'nin kendisi rustyfiles'ta açılır, yalnızca bu Windows kullanıcısı için. Dosya Gezgini'ni geri almak için kapatın.",
-  "en": "Folders, Win+E and File Explorer itself open in rustyfiles, for this Windows user only. Turn it off to get File Explorer back."
+  "key": "Klasörler, Win+E ve Dosya Gezgini'nin kendisi rustydesk'ta açılır, yalnızca bu Windows kullanıcısı için. Dosya Gezgini'ni geri almak için kapatın.",
+  "tr": "Klasörler, Win+E ve Dosya Gezgini'nin kendisi rustydesk'ta açılır, yalnızca bu Windows kullanıcısı için. Dosya Gezgini'ni geri almak için kapatın.",
+  "en": "Folders, Win+E and File Explorer itself open in rustydesk, for this Windows user only. Turn it off to get File Explorer back."
  },
  {
   "id": "0285ec8d",
@@ -23258,9 +23258,9 @@
  },
  {
   "id": "7d62dfb8",
-  "key": "Explorer pencereleri rustyfiles'a taşınsın",
-  "tr": "Explorer pencereleri rustyfiles'a taşınsın",
-  "en": "Move Explorer windows into rustyfiles"
+  "key": "Explorer pencereleri rustydesk'a taşınsın",
+  "tr": "Explorer pencereleri rustydesk'a taşınsın",
+  "en": "Move Explorer windows into rustydesk"
  },
  {
   "id": "0a62d5af",
@@ -23270,9 +23270,9 @@
  },
  {
   "id": "6e020ddb",
-  "key": "Görev çubuğunda rustyfiles",
-  "tr": "Görev çubuğunda rustyfiles",
-  "en": "rustyfiles on the taskbar"
+  "key": "Görev çubuğunda rustydesk",
+  "tr": "Görev çubuğunda rustydesk",
+  "en": "rustydesk on the taskbar"
  },
  {
   "id": "13131599",
@@ -23288,15 +23288,15 @@
  },
  {
   "id": "e1603886",
-  "key": "rustyfiles sabitlendi. Kaldırmak için görev çubuğundaki simgesine sağ tıklayın.",
-  "tr": "rustyfiles sabitlendi. Kaldırmak için görev çubuğundaki simgesine sağ tıklayın.",
-  "en": "rustyfiles is pinned. To unpin it, right-click its icon on the taskbar."
+  "key": "rustydesk sabitlendi. Kaldırmak için görev çubuğundaki simgesine sağ tıklayın.",
+  "tr": "rustydesk sabitlendi. Kaldırmak için görev çubuğundaki simgesine sağ tıklayın.",
+  "en": "rustydesk is pinned. To unpin it, right-click its icon on the taskbar."
  },
  {
   "id": "3017dfdd",
-  "key": "Windows'un bu sürümü bunu size bırakıyor: görev çubuğunda açık rustyfiles penceresinin simgesine sağ tıklayıp “Görev çubuğuna sabitle”yi seçin.",
-  "tr": "Windows'un bu sürümü bunu size bırakıyor: görev çubuğunda açık rustyfiles penceresinin simgesine sağ tıklayıp “Görev çubuğuna sabitle”yi seçin.",
-  "en": "This version of Windows leaves it to you: right-click the icon of the open rustyfiles window on the taskbar and choose “Pin to taskbar”."
+  "key": "Windows'un bu sürümü bunu size bırakıyor: görev çubuğunda açık rustydesk penceresinin simgesine sağ tıklayıp “Görev çubuğuna sabitle”yi seçin.",
+  "tr": "Windows'un bu sürümü bunu size bırakıyor: görev çubuğunda açık rustydesk penceresinin simgesine sağ tıklayıp “Görev çubuğuna sabitle”yi seçin.",
+  "en": "This version of Windows leaves it to you: right-click the icon of the open rustydesk window on the taskbar and choose “Pin to taskbar”."
  },
  {
   "id": "d955caa5",
@@ -23306,9 +23306,9 @@
  },
  {
   "id": "e98d40ac",
-  "key": "Windows şu anda buna izin vermiyor. Görev çubuğunda açık rustyfiles penceresinin simgesine sağ tıklayıp “Görev çubuğuna sabitle”yi seçin.",
-  "tr": "Windows şu anda buna izin vermiyor. Görev çubuğunda açık rustyfiles penceresinin simgesine sağ tıklayıp “Görev çubuğuna sabitle”yi seçin.",
-  "en": "Windows does not allow it at the moment. Right-click the icon of the open rustyfiles window on the taskbar and choose “Pin to taskbar”."
+  "key": "Windows şu anda buna izin vermiyor. Görev çubuğunda açık rustydesk penceresinin simgesine sağ tıklayıp “Görev çubuğuna sabitle”yi seçin.",
+  "tr": "Windows şu anda buna izin vermiyor. Görev çubuğunda açık rustydesk penceresinin simgesine sağ tıklayıp “Görev çubuğuna sabitle”yi seçin.",
+  "en": "Windows does not allow it at the moment. Right-click the icon of the open rustydesk window on the taskbar and choose “Pin to taskbar”."
  },
  {
   "id": "8090ea94",
@@ -23355,9 +23355,9 @@
  },
  {
   "id": "10c888df",
-  "key": "Bu tuşlar Windows'un araması yerine, ona tıklamak gibi Dock'un aramasını açar. Windows tuşu rustyfiles Başlat'ını açarken çalışır.",
-  "tr": "Bu tuşlar Windows'un araması yerine, ona tıklamak gibi Dock'un aramasını açar. Windows tuşu rustyfiles Başlat'ını açarken çalışır.",
-  "en": "The keys open the Dock's search, as a click on it does, instead of Windows' search. Works while the Windows key opens rustyfiles' Start."
+  "key": "Bu tuşlar Windows'un araması yerine, ona tıklamak gibi Dock'un aramasını açar. Windows tuşu rustydesk Başlat'ını açarken çalışır.",
+  "tr": "Bu tuşlar Windows'un araması yerine, ona tıklamak gibi Dock'un aramasını açar. Windows tuşu rustydesk Başlat'ını açarken çalışır.",
+  "en": "The keys open the Dock's search, as a click on it does, instead of Windows' search. Works while the Windows key opens rustydesk' Start."
  },
  {
   "id": "37e6cc6f",
@@ -23447,9 +23447,9 @@
  },
  {
   "id": "56bb2730",
-  "key": "Boşluk, Dosya Gezgini'nde ve masaüstünde de önizler. rustyfiles bunun için klavyeyi her yerde dinler ve Windows ile başlar.",
-  "tr": "Boşluk, Dosya Gezgini'nde ve masaüstünde de önizler. rustyfiles bunun için klavyeyi her yerde dinler ve Windows ile başlar.",
-  "en": "Space previews files in File Explorer and on the desktop too. rustyfiles then listens to the keyboard system-wide and starts with Windows."
+  "key": "Boşluk, Dosya Gezgini'nde ve masaüstünde de önizler. rustydesk bunun için klavyeyi her yerde dinler ve Windows ile başlar.",
+  "tr": "Boşluk, Dosya Gezgini'nde ve masaüstünde de önizler. rustydesk bunun için klavyeyi her yerde dinler ve Windows ile başlar.",
+  "en": "Space previews files in File Explorer and on the desktop too. rustydesk then listens to the keyboard system-wide and starts with Windows."
  },
  {
   "id": "fc8c8146",
@@ -23564,9 +23564,9 @@
  },
  {
   "id": "ac6f26e8",
-  "key": "Tek çubuk tarzında çubuk, adaları ve Dock'un panelleri rustyfiles'ın temasının renklerini alır: Açık, Koyu, OLED siyah, tema klasörü, vurgu rengi ve malzeme.",
-  "tr": "Tek çubuk tarzında çubuk, adaları ve Dock'un panelleri rustyfiles'ın temasının renklerini alır: Açık, Koyu, OLED siyah, tema klasörü, vurgu rengi ve malzeme.",
-  "en": "In the One bar style the bar, its islands and the Dock's panels take the colours of rustyfiles' theme: Light, Dark, OLED black, a theme folder, the accent colour and the material."
+  "key": "Tek çubuk tarzında çubuk, adaları ve Dock'un panelleri rustydesk'ın temasının renklerini alır: Açık, Koyu, OLED siyah, tema klasörü, vurgu rengi ve malzeme.",
+  "tr": "Tek çubuk tarzında çubuk, adaları ve Dock'un panelleri rustydesk'ın temasının renklerini alır: Açık, Koyu, OLED siyah, tema klasörü, vurgu rengi ve malzeme.",
+  "en": "In the One bar style the bar, its islands and the Dock's panels take the colours of rustydesk' theme: Light, Dark, OLED black, a theme folder, the accent colour and the material."
  },
  {
   "id": "0f7f3fd8",
@@ -23771,9 +23771,9 @@
  },
  {
   "id": "b6289421",
-  "key": "Windows'un fidye yazılımı koruması (Denetimli klasör erişimi) rustyfiles'ın bu klasörü değiştirmesini engelledi. İzin vermek için: Windows Güvenliği > Virüs ve tehdit koruması > Fidye yazılımı korumasını yönet > Denetimli klasör erişimi üzerinden bir uygulamaya izin ver.",
-  "tr": "Windows'un fidye yazılımı koruması (Denetimli klasör erişimi) rustyfiles'ın bu klasörü değiştirmesini engelledi. İzin vermek için: Windows Güvenliği > Virüs ve tehdit koruması > Fidye yazılımı korumasını yönet > Denetimli klasör erişimi üzerinden bir uygulamaya izin ver.",
-  "en": "Windows' ransomware protection (Controlled folder access) kept rustyfiles from changing this folder. To allow it: Windows Security > Virus & threat protection > Manage ransomware protection > Allow an app through Controlled folder access."
+  "key": "Windows'un fidye yazılımı koruması (Denetimli klasör erişimi) rustydesk'ın bu klasörü değiştirmesini engelledi. İzin vermek için: Windows Güvenliği > Virüs ve tehdit koruması > Fidye yazılımı korumasını yönet > Denetimli klasör erişimi üzerinden bir uygulamaya izin ver.",
+  "tr": "Windows'un fidye yazılımı koruması (Denetimli klasör erişimi) rustydesk'ın bu klasörü değiştirmesini engelledi. İzin vermek için: Windows Güvenliği > Virüs ve tehdit koruması > Fidye yazılımı korumasını yönet > Denetimli klasör erişimi üzerinden bir uygulamaya izin ver.",
+  "en": "Windows' ransomware protection (Controlled folder access) kept rustydesk from changing this folder. To allow it: Windows Security > Virus & threat protection > Manage ransomware protection > Allow an app through Controlled folder access."
  },
  {
   "id": "58453657",
@@ -23783,9 +23783,9 @@
  },
  {
   "id": "6f72562e",
-  "key": "Dock'taki saate tıklayınca Windows'un takvimi yerine rustyfiles'ın paneli açılır: ay, gün tablosu, saniyeli saat. Kapalıyken Windows'un bildirim merkezi ve takvimi açılır.",
-  "tr": "Dock'taki saate tıklayınca Windows'un takvimi yerine rustyfiles'ın paneli açılır: ay, gün tablosu, saniyeli saat. Kapalıyken Windows'un bildirim merkezi ve takvimi açılır.",
-  "en": "Clicking the clock in the dock opens rustyfiles' own panel instead of Windows' calendar: the month, a grid of days, the time with seconds. When off, Windows' notification centre and calendar open."
+  "key": "Dock'taki saate tıklayınca Windows'un takvimi yerine rustydesk'ın paneli açılır: ay, gün tablosu, saniyeli saat. Kapalıyken Windows'un bildirim merkezi ve takvimi açılır.",
+  "tr": "Dock'taki saate tıklayınca Windows'un takvimi yerine rustydesk'ın paneli açılır: ay, gün tablosu, saniyeli saat. Kapalıyken Windows'un bildirim merkezi ve takvimi açılır.",
+  "en": "Clicking the clock in the dock opens rustydesk' own panel instead of Windows' calendar: the month, a grid of days, the time with seconds. When off, Windows' notification centre and calendar open."
  },
  {
   "id": "fa00d340",
@@ -23819,9 +23819,9 @@
  },
  {
   "id": "35205ab2",
-  "key": "rustyfiles Explorer'ın yerine çalışırken Win+Shift+S ekran alıntısını başlatmaz; tuşu kullandığınız ekran görüntüsü programı alır. Alıntı, denetim merkezindeki düğmesinden açılmaya devam eder.",
-  "tr": "rustyfiles Explorer'ın yerine çalışırken Win+Shift+S ekran alıntısını başlatmaz; tuşu kullandığınız ekran görüntüsü programı alır. Alıntı, denetim merkezindeki düğmesinden açılmaya devam eder.",
-  "en": "While rustyfiles runs in place of Explorer, Win+Shift+S does not start the screen snip; the key goes to the screenshot program you use. The snip still opens from its button in the control centre."
+  "key": "rustydesk Explorer'ın yerine çalışırken Win+Shift+S ekran alıntısını başlatmaz; tuşu kullandığınız ekran görüntüsü programı alır. Alıntı, denetim merkezindeki düğmesinden açılmaya devam eder.",
+  "tr": "rustydesk Explorer'ın yerine çalışırken Win+Shift+S ekran alıntısını başlatmaz; tuşu kullandığınız ekran görüntüsü programı alır. Alıntı, denetim merkezindeki düğmesinden açılmaya devam eder.",
+  "en": "While rustydesk runs in place of Explorer, Win+Shift+S does not start the screen snip; the key goes to the screenshot program you use. The snip still opens from its button in the control centre."
  },
  {
   "id": "3f237e1b",
@@ -23831,9 +23831,9 @@
  },
  {
   "id": "8322a035",
-  "key": "rustyfiles Explorer'ın yerine çalışırken Win+V'yi kullandığınız pano programı alır. rustyfiles'ın kendi pano geçmişi açıksa tuş onun olmaya devam eder.",
-  "tr": "rustyfiles Explorer'ın yerine çalışırken Win+V'yi kullandığınız pano programı alır. rustyfiles'ın kendi pano geçmişi açıksa tuş onun olmaya devam eder.",
-  "en": "While rustyfiles runs in place of Explorer, Win+V goes to the clipboard program you use. If rustyfiles' own clipboard history is on, the key stays its own."
+  "key": "rustydesk Explorer'ın yerine çalışırken Win+V'yi kullandığınız pano programı alır. rustydesk'ın kendi pano geçmişi açıksa tuş onun olmaya devam eder.",
+  "tr": "rustydesk Explorer'ın yerine çalışırken Win+V'yi kullandığınız pano programı alır. rustydesk'ın kendi pano geçmişi açıksa tuş onun olmaya devam eder.",
+  "en": "While rustydesk runs in place of Explorer, Win+V goes to the clipboard program you use. If rustydesk' own clipboard history is on, the key stays its own."
  },
  {
   "id": "1ecef20b",
@@ -24329,9 +24329,9 @@
  },
  {
   "id": "5b91eef6",
-  "key": "Yalnızca masaüstü açık: Dock, bu anahtar açık olsa bile çalışmaz. Dock'u geri getirmek için Masaüstü sayfasındaki \"Yalnızca rustyfiles masaüstünü kullan\" anahtarını kapatın.",
-  "tr": "Yalnızca masaüstü açık: Dock, bu anahtar açık olsa bile çalışmaz. Dock'u geri getirmek için Masaüstü sayfasındaki \"Yalnızca rustyfiles masaüstünü kullan\" anahtarını kapatın.",
-  "en": "Desktop only is on: the Dock does not run, even with this switch on. To bring the Dock back, turn off \"Use only the rustyfiles desktop\" on the Desktop page."
+  "key": "Yalnızca masaüstü açık: Dock, bu anahtar açık olsa bile çalışmaz. Dock'u geri getirmek için Masaüstü sayfasındaki \"Yalnızca rustydesk masaüstünü kullan\" anahtarını kapatın.",
+  "tr": "Yalnızca masaüstü açık: Dock, bu anahtar açık olsa bile çalışmaz. Dock'u geri getirmek için Masaüstü sayfasındaki \"Yalnızca rustydesk masaüstünü kullan\" anahtarını kapatın.",
+  "en": "Desktop only is on: the Dock does not run, even with this switch on. To bring the Dock back, turn off \"Use only the rustydesk desktop\" on the Desktop page."
  },
  {
   "id": "63f99df3",
@@ -24390,9 +24390,9 @@
  },
  {
   "id": "b4efcd5b",
-  "key": "Win+Shift+S onu yalnızca rustyfiles Windows kabuğuyken başlatır; öbür durumda denetim merkezindeki düğmeyi ya da rustyfiles.exe --snip'i kullanın.",
-  "tr": "Win+Shift+S onu yalnızca rustyfiles Windows kabuğuyken başlatır; öbür durumda denetim merkezindeki düğmeyi ya da rustyfiles.exe --snip'i kullanın.",
-  "en": "Win+Shift+S starts it only when rustyfiles is the Windows shell; otherwise use the control centre's button or rustyfiles.exe --snip."
+  "key": "Win+Shift+S onu yalnızca rustydesk Windows kabuğuyken başlatır; öbür durumda denetim merkezindeki düğmeyi ya da rustydesk.exe --snip'i kullanın.",
+  "tr": "Win+Shift+S onu yalnızca rustydesk Windows kabuğuyken başlatır; öbür durumda denetim merkezindeki düğmeyi ya da rustydesk.exe --snip'i kullanın.",
+  "en": "Win+Shift+S starts it only when rustydesk is the Windows shell; otherwise use the control centre's button or rustydesk.exe --snip."
  },
  {
   "id": "3571b250",
@@ -24719,9 +24719,9 @@
  },
  {
   "id": "07c3ec63",
-  "key": "rustyfiles'ın kendi simgesi",
-  "tr": "rustyfiles'ın kendi simgesi",
-  "en": "rustyfiles' own icon"
+  "key": "rustydesk'ın kendi simgesi",
+  "tr": "rustydesk'ın kendi simgesi",
+  "en": "rustydesk' own icon"
  },
  {
   "id": "3b1e8f55",
@@ -24773,9 +24773,9 @@
  },
  {
   "id": "6f92a8b0",
-  "key": "rustyfiles masaüstü bir sonraki açılışında, simgelerin Windows masaüstündeki yerlerini yeniden alır; böylece simgeleriniz karışmaz. Windows'un masaüstü kullanılırken bu anahtarı ve \"rustyfiles masaüstü\"nü açın. Kopyalanınca kendiliğinden kapanır; rustyfiles masaüstündeki mevcut yerleşimin yerini alır.",
-  "tr": "rustyfiles masaüstü bir sonraki açılışında, simgelerin Windows masaüstündeki yerlerini yeniden alır; böylece simgeleriniz karışmaz. Windows'un masaüstü kullanılırken bu anahtarı ve \"rustyfiles masaüstü\"nü açın. Kopyalanınca kendiliğinden kapanır; rustyfiles masaüstündeki mevcut yerleşimin yerini alır.",
-  "en": "The next time the rustyfiles desktop starts, it takes the icon positions from the Windows desktop again, so your icons are not mixed up. While Windows' desktop is in use, turn this and \"rustyfiles desktop\" on. It turns itself off once copied, and replaces the layout the rustyfiles desktop has now."
+  "key": "rustydesk masaüstü bir sonraki açılışında, simgelerin Windows masaüstündeki yerlerini yeniden alır; böylece simgeleriniz karışmaz. Windows'un masaüstü kullanılırken bu anahtarı ve \"rustydesk masaüstü\"nü açın. Kopyalanınca kendiliğinden kapanır; rustydesk masaüstündeki mevcut yerleşimin yerini alır.",
+  "tr": "rustydesk masaüstü bir sonraki açılışında, simgelerin Windows masaüstündeki yerlerini yeniden alır; böylece simgeleriniz karışmaz. Windows'un masaüstü kullanılırken bu anahtarı ve \"rustydesk masaüstü\"nü açın. Kopyalanınca kendiliğinden kapanır; rustydesk masaüstündeki mevcut yerleşimin yerini alır.",
+  "en": "The next time the rustydesk desktop starts, it takes the icon positions from the Windows desktop again, so your icons are not mixed up. While Windows' desktop is in use, turn this and \"rustydesk desktop\" on. It turns itself off once copied, and replaces the layout the rustydesk desktop has now."
  },
  {
   "id": "018f1813",
@@ -24839,9 +24839,9 @@
  },
  {
   "id": "5520e281",
-  "key": "Windows Arama dizini, rustyfiles'ın ad dizini, dizine alınan diskler ve klasörler",
-  "tr": "Windows Arama dizini, rustyfiles'ın ad dizini, dizine alınan diskler ve klasörler",
-  "en": "The Windows Search index, rustyfiles' name index, the drives and folders it covers"
+  "key": "Windows Arama dizini, rustydesk'ın ad dizini, dizine alınan diskler ve klasörler",
+  "tr": "Windows Arama dizini, rustydesk'ın ad dizini, dizine alınan diskler ve klasörler",
+  "en": "The Windows Search index, rustydesk' name index, the drives and folders it covers"
  },
  {
   "id": "934cab5b",
@@ -24953,9 +24953,9 @@
  },
  {
   "id": "c4afda8c",
-  "key": "rustyfiles'ın kendisinin çizmediği türler için (STEP, USD gibi). Ücretsiz F3D programı (f3d.app) kurulu olmalıdır; açık olduğu sürece bir işlemci çekirdeğini meşgul eder.",
-  "tr": "rustyfiles'ın kendisinin çizmediği türler için (STEP, USD gibi). Ücretsiz F3D programı (f3d.app) kurulu olmalıdır; açık olduğu sürece bir işlemci çekirdeğini meşgul eder.",
-  "en": "For the types rustyfiles does not draw itself (such as STEP and USD). Needs the free program F3D (f3d.app), which keeps one processor core busy while it is open."
+  "key": "rustydesk'ın kendisinin çizmediği türler için (STEP, USD gibi). Ücretsiz F3D programı (f3d.app) kurulu olmalıdır; açık olduğu sürece bir işlemci çekirdeğini meşgul eder.",
+  "tr": "rustydesk'ın kendisinin çizmediği türler için (STEP, USD gibi). Ücretsiz F3D programı (f3d.app) kurulu olmalıdır; açık olduğu sürece bir işlemci çekirdeğini meşgul eder.",
+  "en": "For the types rustydesk does not draw itself (such as STEP and USD). Needs the free program F3D (f3d.app), which keeps one processor core busy while it is open."
  },
  {
   "id": "f04e0308",
@@ -25115,9 +25115,9 @@
  },
  {
   "id": "ad922c63",
-  "key": "The server asks for a sign-in. It is kept until rustyfiles closes and is not saved.",
-  "tr": "The server asks for a sign-in. It is kept until rustyfiles closes and is not saved.",
-  "en": "The server asks for a sign-in. It is kept until rustyfiles closes and is not saved."
+  "key": "The server asks for a sign-in. It is kept until rustydesk closes and is not saved.",
+  "tr": "The server asks for a sign-in. It is kept until rustydesk closes and is not saved.",
+  "en": "The server asks for a sign-in. It is kept until rustydesk closes and is not saved."
  },
  {
   "id": "67159a1c",
@@ -25218,9 +25218,9 @@
  },
  {
   "id": "60996ad2",
-  "key": "rustyfiles denetim merkezinin alt satırına Windows'un kendi hızlı ayarlarını açan bir düğme ekler. Win+A ve Dock'taki simgeler yine rustyfiles'ın panelini açar.",
-  "tr": "rustyfiles denetim merkezinin alt satırına Windows'un kendi hızlı ayarlarını açan bir düğme ekler. Win+A ve Dock'taki simgeler yine rustyfiles'ın panelini açar.",
-  "en": "Adds a button to the bottom row of the rustyfiles control centre that opens Windows' own quick settings. Win+A and the dock's symbols still open the rustyfiles panel."
+  "key": "rustydesk denetim merkezinin alt satırına Windows'un kendi hızlı ayarlarını açan bir düğme ekler. Win+A ve Dock'taki simgeler yine rustydesk'ın panelini açar.",
+  "tr": "rustydesk denetim merkezinin alt satırına Windows'un kendi hızlı ayarlarını açan bir düğme ekler. Win+A ve Dock'taki simgeler yine rustydesk'ın panelini açar.",
+  "en": "Adds a button to the bottom row of the rustydesk control centre that opens Windows' own quick settings. Win+A and the dock's symbols still open the rustydesk panel."
  },
  {
   "id": "ef7b64cb",
@@ -25305,9 +25305,9 @@
  },
  {
   "id": "16f0d92b",
-  "key": "Windows tuşuna tek başına basmak Başlat yerine HyperSearch'ü açar. Win+E gibi kısayollar aynı kalır. rustyfiles çalışırken geçerlidir; tam ekran bir oyun ya da video öndeyken tuş Windows'undur.",
-  "tr": "Windows tuşuna tek başına basmak Başlat yerine HyperSearch'ü açar. Win+E gibi kısayollar aynı kalır. rustyfiles çalışırken geçerlidir; tam ekran bir oyun ya da video öndeyken tuş Windows'undur.",
-  "en": "Pressing the Windows key on its own opens HyperSearch instead of Start. Shortcuts such as Win+E stay as they are. Works while rustyfiles is running; with a full-screen game or video in front, the key is left to Windows."
+  "key": "Windows tuşuna tek başına basmak Başlat yerine HyperSearch'ü açar. Win+E gibi kısayollar aynı kalır. rustydesk çalışırken geçerlidir; tam ekran bir oyun ya da video öndeyken tuş Windows'undur.",
+  "tr": "Windows tuşuna tek başına basmak Başlat yerine HyperSearch'ü açar. Win+E gibi kısayollar aynı kalır. rustydesk çalışırken geçerlidir; tam ekran bir oyun ya da video öndeyken tuş Windows'undur.",
+  "en": "Pressing the Windows key on its own opens HyperSearch instead of Start. Shortcuts such as Win+E stay as they are. Works while rustydesk is running; with a full-screen game or video in front, the key is left to Windows."
  },
  {
   "id": "02d43763",
@@ -25451,9 +25451,9 @@
  },
  {
   "id": "d2a576f4",
-  "key": "Klasörler ve Win+E rustyfiles'ta açılır.",
-  "tr": "Klasörler ve Win+E rustyfiles'ta açılır.",
-  "en": "Folders and Win+E open in rustyfiles."
+  "key": "Klasörler ve Win+E rustydesk'ta açılır.",
+  "tr": "Klasörler ve Win+E rustydesk'ta açılır.",
+  "en": "Folders and Win+E open in rustydesk."
  },
  {
   "id": "4e0104f5",
@@ -25463,9 +25463,9 @@
  },
  {
   "id": "c94760db",
-  "key": "“Windows başladığında rustyfiles'ı aç” ayarını kapatın.",
-  "tr": "“Windows başladığında rustyfiles'ı aç” ayarını kapatın.",
-  "en": "Turn off “Open rustyfiles when Windows starts”."
+  "key": "“Windows başladığında rustydesk'ı aç” ayarını kapatın.",
+  "tr": "“Windows başladığında rustydesk'ı aç” ayarını kapatın.",
+  "en": "Turn off “Open rustydesk when Windows starts”."
  },
  {
   "id": "79d2ba8e",
@@ -25499,9 +25499,9 @@
  },
  {
   "id": "26c6ff20",
-  "key": "Windows 11'in kendi menüsü sunulmaz: rustyfiles'ın menüsü ya da klasik menü açılır.",
-  "tr": "Windows 11'in kendi menüsü sunulmaz: rustyfiles'ın menüsü ya da klasik menü açılır.",
-  "en": "Windows 11's own menu is not offered: rustyfiles' menu or the classic one opens."
+  "key": "Windows 11'in kendi menüsü sunulmaz: rustydesk'ın menüsü ya da klasik menü açılır.",
+  "tr": "Windows 11'in kendi menüsü sunulmaz: rustydesk'ın menüsü ya da klasik menü açılır.",
+  "en": "Windows 11's own menu is not offered: rustydesk' menu or the classic one opens."
  },
  {
   "id": "074d5ea9",
@@ -25554,9 +25554,9 @@
  },
  {
   "id": "da98441b",
-  "key": "rustyfiles ve Windows",
-  "tr": "rustyfiles ve Windows",
-  "en": "rustyfiles and Windows"
+  "key": "rustydesk ve Windows",
+  "tr": "rustydesk ve Windows",
+  "en": "rustydesk and Windows"
  },
  {
   "id": "31d14510",
@@ -25566,9 +25566,9 @@
  },
  {
   "id": "09b99b7e",
-  "key": "Klasörler, Win+E ve Dosya Gezgini rustyfiles'ta açılsın ya da Explorer kalsın",
-  "tr": "Klasörler, Win+E ve Dosya Gezgini rustyfiles'ta açılsın ya da Explorer kalsın",
-  "en": "Open folders, Win+E and File Explorer in rustyfiles, or keep Explorer"
+  "key": "Klasörler, Win+E ve Dosya Gezgini rustydesk'ta açılsın ya da Explorer kalsın",
+  "tr": "Klasörler, Win+E ve Dosya Gezgini rustydesk'ta açılsın ya da Explorer kalsın",
+  "en": "Open folders, Win+E and File Explorer in rustydesk, or keep Explorer"
  },
  {
   "id": "76c93def",
@@ -25602,9 +25602,9 @@
  },
  {
   "id": "1a27d4a5",
-  "key": "Yalnızca rustyfiles çalışırken işe yarar. Pencere kapalıyken de işe yaraması için “{x}” ayarını açın.",
-  "tr": "Yalnızca rustyfiles çalışırken işe yarar. Pencere kapalıyken de işe yaraması için “{x}” ayarını açın.",
-  "en": "Works only while rustyfiles runs. To have it work with the window closed too, turn on “{x}”."
+  "key": "Yalnızca rustydesk çalışırken işe yarar. Pencere kapalıyken de işe yaraması için “{x}” ayarını açın.",
+  "tr": "Yalnızca rustydesk çalışırken işe yarar. Pencere kapalıyken de işe yaraması için “{x}” ayarını açın.",
+  "en": "Works only while rustydesk runs. To have it work with the window closed too, turn on “{x}”."
  },
  {
   "id": "375f831a",
@@ -25765,9 +25765,9 @@
  },
  {
   "id": "9add4ff6",
-  "key": "rustyfiles'ın pencere değiştiricisi ya da Windows'unki",
-  "tr": "rustyfiles'ın pencere değiştiricisi ya da Windows'unki",
-  "en": "rustyfiles' window switcher, or Windows' own"
+  "key": "rustydesk'ın pencere değiştiricisi ya da Windows'unki",
+  "tr": "rustydesk'ın pencere değiştiricisi ya da Windows'unki",
+  "en": "rustydesk' window switcher, or Windows' own"
  },
  {
   "id": "a82da758",
@@ -25916,9 +25916,9 @@
  },
  {
   "id": "e7a4a100",
-  "key": "rustyfiles'taki kısayollar",
-  "tr": "rustyfiles'taki kısayollar",
-  "en": "Shortcuts in rustyfiles"
+  "key": "rustydesk'taki kısayollar",
+  "tr": "rustydesk'taki kısayollar",
+  "en": "Shortcuts in rustydesk"
  },
  {
   "id": "487e22c3",
@@ -25934,9 +25934,9 @@
  },
  {
   "id": "a5466543",
-  "key": "Win+V, Win+., USB kısayolu, ekran alıntısı: rustyfiles'ın dışında da çalışan tuşlar",
-  "tr": "Win+V, Win+., USB kısayolu, ekran alıntısı: rustyfiles'ın dışında da çalışan tuşlar",
-  "en": "Win+V, Win+., the USB key, screen snip: keys that work outside rustyfiles too"
+  "key": "Win+V, Win+., USB kısayolu, ekran alıntısı: rustydesk'ın dışında da çalışan tuşlar",
+  "tr": "Win+V, Win+., USB kısayolu, ekran alıntısı: rustydesk'ın dışında da çalışan tuşlar",
+  "en": "Win+V, Win+., the USB key, screen snip: keys that work outside rustydesk too"
  },
  {
   "id": "6e435409",
@@ -26129,9 +26129,9 @@
  },
  {
   "id": "bc04b6d4",
-  "key": "rustyfiles telemetri ve çökme raporu göndermez. Bilgisayarın dışına bir şey gönderen ya da bir şey okuyan her ayar burada; birine tıklayınca kendi sayfası açılır.",
-  "tr": "rustyfiles telemetri ve çökme raporu göndermez. Bilgisayarın dışına bir şey gönderen ya da bir şey okuyan her ayar burada; birine tıklayınca kendi sayfası açılır.",
-  "en": "rustyfiles sends no telemetry and no crash reports. Every setting that sends something off this PC or reads something is here; click one to open its page."
+  "key": "rustydesk telemetri ve çökme raporu göndermez. Bilgisayarın dışına bir şey gönderen ya da bir şey okuyan her ayar burada; birine tıklayınca kendi sayfası açılır.",
+  "tr": "rustydesk telemetri ve çökme raporu göndermez. Bilgisayarın dışına bir şey gönderen ya da bir şey okuyan her ayar burada; birine tıklayınca kendi sayfası açılır.",
+  "en": "rustydesk sends no telemetry and no crash reports. Every setting that sends something off this PC or reads something is here; click one to open its page."
  },
  {
   "id": "417c840d",
@@ -26208,9 +26208,9 @@
  },
  {
   "id": "189a84e7",
-  "key": "rustyfiles'ın komutları",
-  "tr": "rustyfiles'ın komutları",
-  "en": "rustyfiles' commands"
+  "key": "rustydesk'ın komutları",
+  "tr": "rustydesk'ın komutları",
+  "en": "rustydesk' commands"
  },
  {
   "id": "34355d42",
@@ -26239,9 +26239,9 @@
  },
  {
   "id": "8806142a",
-  "key": "rustyfiles'ın terminali olarak inalterm",
-  "tr": "rustyfiles'ın terminali olarak inalterm",
-  "en": "inalterm as rustyfiles' terminal"
+  "key": "rustydesk'ın terminali olarak inalterm",
+  "tr": "rustydesk'ın terminali olarak inalterm",
+  "en": "inalterm as rustydesk' terminal"
  },
  {
   "id": "80fe4042",
@@ -26287,27 +26287,27 @@
  },
  {
   "id": "7f616289",
-  "key": "rustyfiles masaüstü (duvar kâğıdı ve simgeler)",
-  "tr": "rustyfiles masaüstü (duvar kâğıdı ve simgeler)",
-  "en": "rustyfiles desktop (wallpaper and icons)"
+  "key": "rustydesk masaüstü (duvar kâğıdı ve simgeler)",
+  "tr": "rustydesk masaüstü (duvar kâğıdı ve simgeler)",
+  "en": "rustydesk desktop (wallpaper and icons)"
  },
  {
   "id": "6f02f3ca",
-  "key": "Dock çalışırken rustyfiles kendi masaüstünü çizer. Kapalıyken Windows'un masaüstü, simgeleri ve masaüstünü düzenleyen başka programlar olduğu gibi kalır ve bu sayfadaki diğer seçimler bir şey yapmaz.",
-  "tr": "Dock çalışırken rustyfiles kendi masaüstünü çizer. Kapalıyken Windows'un masaüstü, simgeleri ve masaüstünü düzenleyen başka programlar olduğu gibi kalır ve bu sayfadaki diğer seçimler bir şey yapmaz.",
-  "en": "While the Dock runs, rustyfiles draws its own desktop. Off, Windows' desktop, its icons and other programs that arrange the desktop stay as they are, and the other choices on this page do nothing."
+  "key": "Dock çalışırken rustydesk kendi masaüstünü çizer. Kapalıyken Windows'un masaüstü, simgeleri ve masaüstünü düzenleyen başka programlar olduğu gibi kalır ve bu sayfadaki diğer seçimler bir şey yapmaz.",
+  "tr": "Dock çalışırken rustydesk kendi masaüstünü çizer. Kapalıyken Windows'un masaüstü, simgeleri ve masaüstünü düzenleyen başka programlar olduğu gibi kalır ve bu sayfadaki diğer seçimler bir şey yapmaz.",
+  "en": "While the Dock runs, rustydesk draws its own desktop. Off, Windows' desktop, its icons and other programs that arrange the desktop stay as they are, and the other choices on this page do nothing."
  },
  {
   "id": "3907c265",
-  "key": "Yalnızca rustyfiles masaüstünü kullan",
-  "tr": "Yalnızca rustyfiles masaüstünü kullan",
-  "en": "Use only the rustyfiles desktop"
+  "key": "Yalnızca rustydesk masaüstünü kullan",
+  "tr": "Yalnızca rustydesk masaüstünü kullan",
+  "en": "Use only the rustydesk desktop"
  },
  {
   "id": "770c0466",
-  "key": "Duvar kâğıdını ve simgeleri rustyfiles çizer, Dock çalışmaz. Görev çubuğu, Başlat, Windows tuşu ve Alt+Tab Windows'un kalır.",
-  "tr": "Duvar kâğıdını ve simgeleri rustyfiles çizer, Dock çalışmaz. Görev çubuğu, Başlat, Windows tuşu ve Alt+Tab Windows'un kalır.",
-  "en": "rustyfiles draws the wallpaper and the icons, and the Dock does not run. The taskbar, Start, the Windows key and Alt+Tab stay Windows' own."
+  "key": "Duvar kâğıdını ve simgeleri rustydesk çizer, Dock çalışmaz. Görev çubuğu, Başlat, Windows tuşu ve Alt+Tab Windows'un kalır.",
+  "tr": "Duvar kâğıdını ve simgeleri rustydesk çizer, Dock çalışmaz. Görev çubuğu, Başlat, Windows tuşu ve Alt+Tab Windows'un kalır.",
+  "en": "rustydesk draws the wallpaper and the icons, and the Dock does not run. The taskbar, Start, the Windows key and Alt+Tab stay Windows' own."
  },
  {
   "id": "3fa40a4a",
@@ -26379,9 +26379,9 @@
  },
  {
   "id": "65ca5673",
-  "key": "Ekran alıntısı (rustyfiles'ın kendi)",
-  "tr": "Ekran alıntısı (rustyfiles'ın kendi)",
-  "en": "Screen snip (rustyfiles' own)"
+  "key": "Ekran alıntısı (rustydesk'ın kendi)",
+  "tr": "Ekran alıntısı (rustydesk'ın kendi)",
+  "en": "Screen snip (rustydesk' own)"
  },
  {
   "id": "460542a5",
@@ -26546,15 +26546,15 @@
  },
  {
   "id": "4568e344",
-  "key": "Windows tuşu rustyfiles Başlat'ını açsın",
-  "tr": "Windows tuşu rustyfiles Başlat'ını açsın",
-  "en": "Windows key opens rustyfiles' Start"
+  "key": "Windows tuşu rustydesk Başlat'ını açsın",
+  "tr": "Windows tuşu rustydesk Başlat'ını açsın",
+  "en": "Windows key opens rustydesk' Start"
  },
  {
   "id": "50cc466e",
-  "key": "Windows tuşuna tek başına basınca Windows'unki yerine rustyfiles'ın Başlat'ı açılır; rustyfiles Windows kabuğuyken Win+E, Win+D ve Win+R de onundur. Kapalıyken tuş Windows'undur.",
-  "tr": "Windows tuşuna tek başına basınca Windows'unki yerine rustyfiles'ın Başlat'ı açılır; rustyfiles Windows kabuğuyken Win+E, Win+D ve Win+R de onundur. Kapalıyken tuş Windows'undur.",
-  "en": "A tap of the Windows key alone opens rustyfiles' Start instead of Windows'; while rustyfiles is the Windows shell, it also handles Win+E, Win+D and Win+R. With this off, the Windows key is left to Windows."
+  "key": "Windows tuşuna tek başına basınca Windows'unki yerine rustydesk'ın Başlat'ı açılır; rustydesk Windows kabuğuyken Win+E, Win+D ve Win+R de onundur. Kapalıyken tuş Windows'undur.",
+  "tr": "Windows tuşuna tek başına basınca Windows'unki yerine rustydesk'ın Başlat'ı açılır; rustydesk Windows kabuğuyken Win+E, Win+D ve Win+R de onundur. Kapalıyken tuş Windows'undur.",
+  "en": "A tap of the Windows key alone opens rustydesk' Start instead of Windows'; while rustydesk is the Windows shell, it also handles Win+E, Win+D and Win+R. With this off, the Windows key is left to Windows."
  },
  {
   "id": "9aced706",
@@ -26576,27 +26576,27 @@
  },
  {
   "id": "f243f694",
-  "key": "Explorer'ın yanında ses tuşlarını rustyfiles alır ve sesi kendisi değiştirir; Windows'un ses göstergesi çıkmaz. HyperIsland açıksa ses düzeyini o gösterir. Yönetici olarak çalışan bir program öndeyken gösterge yine çıkar.",
-  "tr": "Explorer'ın yanında ses tuşlarını rustyfiles alır ve sesi kendisi değiştirir; Windows'un ses göstergesi çıkmaz. HyperIsland açıksa ses düzeyini o gösterir. Yönetici olarak çalışan bir program öndeyken gösterge yine çıkar.",
-  "en": "Beside Explorer, rustyfiles takes the volume keys and changes the volume itself, so Windows' volume pop-up does not come up. HyperIsland shows the level when it is on. The pop-up still appears while a program running as administrator is in front."
+  "key": "Explorer'ın yanında ses tuşlarını rustydesk alır ve sesi kendisi değiştirir; Windows'un ses göstergesi çıkmaz. HyperIsland açıksa ses düzeyini o gösterir. Yönetici olarak çalışan bir program öndeyken gösterge yine çıkar.",
+  "tr": "Explorer'ın yanında ses tuşlarını rustydesk alır ve sesi kendisi değiştirir; Windows'un ses göstergesi çıkmaz. HyperIsland açıksa ses düzeyini o gösterir. Yönetici olarak çalışan bir program öndeyken gösterge yine çıkar.",
+  "en": "Beside Explorer, rustydesk takes the volume keys and changes the volume itself, so Windows' volume pop-up does not come up. HyperIsland shows the level when it is on. The pop-up still appears while a program running as administrator is in front."
  },
  {
   "id": "5f284d5e",
-  "key": "Ses ve medya tuşları rustyfiles'ın açılır penceresini göstersin",
-  "tr": "Ses ve medya tuşları rustyfiles'ın açılır penceresini göstersin",
-  "en": "Volume and media keys show rustyfiles' pop-up"
+  "key": "Ses ve medya tuşları rustydesk'ın açılır penceresini göstersin",
+  "tr": "Ses ve medya tuşları rustydesk'ın açılır penceresini göstersin",
+  "en": "Volume and media keys show rustydesk' pop-up"
  },
  {
   "id": "e6b87d70",
-  "key": "Kabuk modunda klavyenin ses ve medya tuşları rustyfiles'ın açılır penceresiyle çalışır; onsuz bu tuşlar hiçbir şey yapmaz. Explorer'ın yanında bir şey değiştirmez.",
-  "tr": "Kabuk modunda klavyenin ses ve medya tuşları rustyfiles'ın açılır penceresiyle çalışır; onsuz bu tuşlar hiçbir şey yapmaz. Explorer'ın yanında bir şey değiştirmez.",
-  "en": "In shell mode, the keyboard's volume and media keys work with rustyfiles' pop-up; without it these keys do nothing. Beside Explorer it changes nothing."
+  "key": "Kabuk modunda klavyenin ses ve medya tuşları rustydesk'ın açılır penceresiyle çalışır; onsuz bu tuşlar hiçbir şey yapmaz. Explorer'ın yanında bir şey değiştirmez.",
+  "tr": "Kabuk modunda klavyenin ses ve medya tuşları rustydesk'ın açılır penceresiyle çalışır; onsuz bu tuşlar hiçbir şey yapmaz. Explorer'ın yanında bir şey değiştirmez.",
+  "en": "In shell mode, the keyboard's volume and media keys work with rustydesk' pop-up; without it these keys do nothing. Beside Explorer it changes nothing."
  },
  {
   "id": "e103f92d",
-  "key": "Alt+Tab rustyfiles'ın pencere değiştiricisini açsın",
-  "tr": "Alt+Tab rustyfiles'ın pencere değiştiricisini açsın",
-  "en": "Alt+Tab opens rustyfiles' switcher"
+  "key": "Alt+Tab rustydesk'ın pencere değiştiricisini açsın",
+  "tr": "Alt+Tab rustydesk'ın pencere değiştiricisini açsın",
+  "en": "Alt+Tab opens rustydesk' switcher"
  },
  {
   "id": "32972fb2",
@@ -26618,15 +26618,15 @@
  },
  {
   "id": "54a5e4a0",
-  "key": "Windows'un Başlat menüsü seçili: bu ayar yalnızca “rustyfiles Başlat menüsünü kullan” açıkken işe yarar.",
-  "tr": "Windows'un Başlat menüsü seçili: bu ayar yalnızca “rustyfiles Başlat menüsünü kullan” açıkken işe yarar.",
-  "en": "Windows' Start menu is chosen: this setting only works while “Use the rustyfiles Start menu” is on."
+  "key": "Windows'un Başlat menüsü seçili: bu ayar yalnızca “rustydesk Başlat menüsünü kullan” açıkken işe yarar.",
+  "tr": "Windows'un Başlat menüsü seçili: bu ayar yalnızca “rustydesk Başlat menüsünü kullan” açıkken işe yarar.",
+  "en": "Windows' Start menu is chosen: this setting only works while “Use the rustydesk Start menu” is on."
  },
  {
   "id": "84c95010",
-  "key": "Alt+Tab Windows'unkini açıyor: bu ayar yalnızca “Alt+Tab rustyfiles'ın pencere değiştiricisini açsın” açıkken işe yarar.",
-  "tr": "Alt+Tab Windows'unkini açıyor: bu ayar yalnızca “Alt+Tab rustyfiles'ın pencere değiştiricisini açsın” açıkken işe yarar.",
-  "en": "Alt+Tab opens Windows' own: this setting only works while “Alt+Tab opens rustyfiles' switcher” is on."
+  "key": "Alt+Tab Windows'unkini açıyor: bu ayar yalnızca “Alt+Tab rustydesk'ın pencere değiştiricisini açsın” açıkken işe yarar.",
+  "tr": "Alt+Tab Windows'unkini açıyor: bu ayar yalnızca “Alt+Tab rustydesk'ın pencere değiştiricisini açsın” açıkken işe yarar.",
+  "en": "Alt+Tab opens Windows' own: this setting only works while “Alt+Tab opens rustydesk' switcher” is on."
  },
  {
   "id": "ea596982",
@@ -26734,15 +26734,15 @@
  },
  {
   "id": "34ef4568",
-  "key": "Yalnızca rustyfiles Windows kabuğuyken işe yarar.",
-  "tr": "Yalnızca rustyfiles Windows kabuğuyken işe yarar.",
-  "en": "Only when rustyfiles is the Windows shell."
+  "key": "Yalnızca rustydesk Windows kabuğuyken işe yarar.",
+  "tr": "Yalnızca rustydesk Windows kabuğuyken işe yarar.",
+  "en": "Only when rustydesk is the Windows shell."
  },
  {
   "id": "93a78c71",
-  "key": "rustyfiles pano geçmişi açıkken Win+V onundur.",
-  "tr": "rustyfiles pano geçmişi açıkken Win+V onundur.",
-  "en": "While rustyfiles' clipboard history is on, it takes Win+V."
+  "key": "rustydesk pano geçmişi açıkken Win+V onundur.",
+  "tr": "rustydesk pano geçmişi açıkken Win+V onundur.",
+  "en": "While rustydesk' clipboard history is on, it takes Win+V."
  },
  {
   "id": "fc38f2f8",
@@ -26764,15 +26764,15 @@
  },
  {
   "id": "2424778c",
-  "key": "Windows tuşu rustyfiles Başlat'ını açmıyor: bu ayar yalnızca “rustyfiles Başlat menüsünü kullan” ve “Windows tuşu rustyfiles Başlat'ını açsın” açıkken işe yarar.",
-  "tr": "Windows tuşu rustyfiles Başlat'ını açmıyor: bu ayar yalnızca “rustyfiles Başlat menüsünü kullan” ve “Windows tuşu rustyfiles Başlat'ını açsın” açıkken işe yarar.",
-  "en": "The Windows key does not open rustyfiles' Start: this setting works only while “Use the rustyfiles Start menu” and “Windows key opens rustyfiles' Start” are on."
+  "key": "Windows tuşu rustydesk Başlat'ını açmıyor: bu ayar yalnızca “rustydesk Başlat menüsünü kullan” ve “Windows tuşu rustydesk Başlat'ını açsın” açıkken işe yarar.",
+  "tr": "Windows tuşu rustydesk Başlat'ını açmıyor: bu ayar yalnızca “rustydesk Başlat menüsünü kullan” ve “Windows tuşu rustydesk Başlat'ını açsın” açıkken işe yarar.",
+  "en": "The Windows key does not open rustydesk' Start: this setting works only while “Use the rustydesk Start menu” and “Windows key opens rustydesk' Start” are on."
  },
  {
   "id": "d779df99",
-  "key": "Win+Shift+S yalnızca rustyfiles Windows kabuğuyken onundur; bu anahtar onu başka programlara bırakır.",
-  "tr": "Win+Shift+S yalnızca rustyfiles Windows kabuğuyken onundur; bu anahtar onu başka programlara bırakır.",
-  "en": "Win+Shift+S is rustyfiles' only as the Windows shell; this leaves it to other programs."
+  "key": "Win+Shift+S yalnızca rustydesk Windows kabuğuyken onundur; bu anahtar onu başka programlara bırakır.",
+  "tr": "Win+Shift+S yalnızca rustydesk Windows kabuğuyken onundur; bu anahtar onu başka programlara bırakır.",
+  "en": "Win+Shift+S is rustydesk' only as the Windows shell; this leaves it to other programs."
  },
  {
   "id": "809be5de",
@@ -26894,15 +26894,15 @@
  },
  {
   "id": "3ecb6f14",
-  "key": "Aç / Kaydet penceresi açık rustyfiles klasöründe başlasın",
-  "tr": "Aç / Kaydet penceresi açık rustyfiles klasöründe başlasın",
-  "en": "Start Open / Save dialogs in the active rustyfiles folder"
+  "key": "Aç / Kaydet penceresi açık rustydesk klasöründe başlasın",
+  "tr": "Aç / Kaydet penceresi açık rustydesk klasöründe başlasın",
+  "en": "Start Open / Save dialogs in the active rustydesk folder"
  },
  {
   "id": "47259f78",
-  "key": "Açıkken pencere, son etkin rustyfiles sekmesinin klasöründe açılır; program için sabitlenmiş bir klasör varsa o öne geçer. Kaydet pencerelerindeki dosya adı korunur.",
-  "tr": "Açıkken pencere, son etkin rustyfiles sekmesinin klasöründe açılır; program için sabitlenmiş bir klasör varsa o öne geçer. Kaydet pencerelerindeki dosya adı korunur.",
-  "en": "When on, dialogs open in the last active rustyfiles tab's folder unless a folder is pinned for the app. Pre-filled file names in Save dialogs are preserved."
+  "key": "Açıkken pencere, son etkin rustydesk sekmesinin klasöründe açılır; program için sabitlenmiş bir klasör varsa o öne geçer. Kaydet pencerelerindeki dosya adı korunur.",
+  "tr": "Açıkken pencere, son etkin rustydesk sekmesinin klasöründe açılır; program için sabitlenmiş bir klasör varsa o öne geçer. Kaydet pencerelerindeki dosya adı korunur.",
+  "en": "When on, dialogs open in the last active rustydesk tab's folder unless a folder is pinned for the app. Pre-filled file names in Save dialogs are preserved."
  },
  {
   "id": "5ca6e2a9",

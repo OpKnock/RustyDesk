@@ -62,7 +62,7 @@ fn left_out(place: &Path, count: u64) {
     }
 }
 
-/// Whether rustyfiles can open `path` as a folder (by its name).
+/// Whether rustydesk can open `path` as a folder (by its name).
 #[uniffi::export]
 pub fn is_archive(path: String) -> bool {
     rf_archive::is_supported(Path::new(&path))

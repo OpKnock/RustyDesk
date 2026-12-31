@@ -237,7 +237,7 @@ mod tests {
     /// Against Windows itself, in the list of an app that does not exist: the entry moves to Pinned, stays there once, and comes back.
     #[test]
     fn a_folder_of_the_apps_own_category_is_pinned_and_unpinned_in_windows_own_list() {
-        let app_id = format!("RustyFiles.PinTest.{}", std::process::id());
+        let app_id = format!("RustyDesk.PinTest.{}", std::process::id());
         let _cleanup = Cleanup(app_id.clone());
         let id = app_id.clone();
         if let Err(e) = crate::sta::call(BUDGET, move || write_list(&id, &["one", "two", "three"])).unwrap() {
@@ -298,6 +298,6 @@ mod tests {
 
     #[test]
     fn an_app_without_a_list_cannot_be_pinned_to() {
-        assert!(set_pinned(&AppKey::from_aumid("RustyFiles.NoSuchApp"), &JumpTarget::File(std::env::temp_dir()), true).is_err());
+        assert!(set_pinned(&AppKey::from_aumid("RustyDesk.NoSuchApp"), &JumpTarget::File(std::env::temp_dir()), true).is_err());
     }
 }

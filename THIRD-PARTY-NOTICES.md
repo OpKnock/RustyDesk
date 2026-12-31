@@ -1,6 +1,6 @@
 # Third-party notices
 
-## Inal Sans (embedded in `rustyfiles.exe`)
+## Inal Sans (embedded in `rustydesk.exe`)
 
 The interface font is Cal Sans UI 1.500 by Mark Davis (https://github.com/calcom/sans-ui), renamed to Inal Sans,
 converted to TrueType outlines and hinted with ttfautohint. As a Modified Version it stays under the SIL Open Font
@@ -112,3 +112,19 @@ cover Lucide (ISC) and the icons derived from Feather (MIT).
 
 The second set of interface icons comes from the free icons of Hugeicons, `@hugeicons/core-free-icons` 4.5.2
 ([MIT](crates/rf-ui/assets/LICENSE-HUGEICONS)).
+
+## RustyFiles (upstream of RustyDesk)
+
+RustyDesk is derived from RustyFiles 1.3.6 (https://github.com/gelenmedya/rustyfiles),
+Copyright (c) 2026 Özer Güzel (gelenmedya), licensed under the MIT License (see `LICENSE`).
+The original copyright notice is preserved in `LICENSE`; the interface, branding, logo and
+selected features have been adapted for RustyDesk.
+
+## WinRust (Shell Tools companion)
+
+`shell/winrust/` is a vendored copy of WinRust (https://github.com/HuhDept/WinRust),
+Copyright (c) 2026 Lemxy and WinRust contributors, dual-licensed under MIT OR Apache-2.0.
+The full license texts are in `shell/winrust/LICENSE-MIT` and `shell/winrust/LICENSE-APACHE`.
+RustyDesk builds it unchanged as the optional companion installer `RustyDesk-Shell-Tools.exe`
+(Task Manager, Topbar taskbar, Rust Explorer / ReShell, Debloat, Purge, WinTools, and the other
+WinRust plugins listed in `shell/winrust/payload.txt`). See `shell/winrust/RUSTYDESK-NOTICE.md`.

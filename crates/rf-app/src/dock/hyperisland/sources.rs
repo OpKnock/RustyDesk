@@ -93,7 +93,7 @@ fn last_change(now_ms: u64) -> Option<UserChange> {
     }
 }
 
-/// Whether HyperIsland should show this volume change; `keys_ours`: rustyfiles takes the volume keys, so the shell shows nothing for
+/// Whether HyperIsland should show this volume change; `keys_ours`: rustydesk takes the volume keys, so the shell shows nothing for
 /// them (`dock_hide_volume_popup`). Pure.
 pub fn volume_alert(change: Option<UserChange>, shell: Shell, keys_ours: bool) -> bool {
     match change {

@@ -26,8 +26,8 @@ icon = "keyboard"
 en = "More Windows key shortcuts work"
 tr = "Daha çok Windows tuşu kısayolu çalışıyor"
 [card.text]
-en = "With rustyfiles as the Windows shell, Win+H asks for voice typing, Win+Space reaches the window you type in, and Win+. and Win+V open even when another program holds the Windows key."
-tr = "rustyfiles Windows kabuğuyken Win+H sesle yazmayı istiyor, Win+Boşluk yazdığınız pencereye ulaşıyor; Win+. ve Win+V, Windows tuşunu başka bir program tutsa da açılıyor."
+en = "With rustydesk as the Windows shell, Win+H asks for voice typing, Win+Space reaches the window you type in, and Win+. and Win+V open even when another program holds the Windows key."
+tr = "rustydesk Windows kabuğuyken Win+H sesle yazmayı istiyor, Win+Boşluk yazdığınız pencereye ulaşıyor; Win+. ve Win+V, Windows tuşunu başka bir program tutsa da açılıyor."
 
 [[card]]
 icon = "sparkles"

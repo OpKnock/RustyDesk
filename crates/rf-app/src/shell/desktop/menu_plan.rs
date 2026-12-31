@@ -38,7 +38,7 @@ pub struct ItemCtx {
     pub bin_locked: bool,
     /// The Compress row is switched on in Settings (issue 2094: the desktop menu had none of its own).
     pub compress: bool,
-    /// Every selected item has the name of an archive rustyfiles can read.
+    /// Every selected item has the name of an archive rustydesk can read.
     pub archives: bool,
     /// The single selected item has the name of a picture Windows can show as the background.
     pub image: bool,
@@ -232,7 +232,7 @@ pub enum BgCmd {
     NextBackground,
     OpenTerminal,
     /// Ours, but NOT at the top level: the first entry inside "more options" (see [`more_prefix`]).
-    OpenInRustyfiles,
+    OpenInRustyDesk,
 }
 
 /// The menu of the empty desktop, as Windows 11's own is (a picture of it was the model):
@@ -254,7 +254,7 @@ pub enum BgCmd {
 /// Daha fazla seçenek göster >
 /// ```
 ///
-/// Nothing else is at the top level: size, arrangement and the icons' switch are in Görünüm, "open in rustyfiles" is the first entry of
+/// Nothing else is at the top level: size, arrangement and the icons' switch are in Görünüm, "open in rustydesk" is the first entry of
 /// "more options".
 pub fn background_menu(ctx: &BgCtx) -> Vec<Row<BgCmd>> {
     use BgCmd::*;
@@ -292,7 +292,7 @@ pub fn background_menu(ctx: &BgCtx) -> Vec<Row<BgCmd>> {
 
 /// Ours, put at the head of "more options" so that the top level stays Windows 11's: empty without a folder to open.
 pub fn more_prefix(ctx: &BgCtx) -> Vec<BgCmd> {
-    if ctx.has_folder { vec![BgCmd::OpenInRustyfiles] } else { Vec::new() }
+    if ctx.has_folder { vec![BgCmd::OpenInRustyDesk] } else { Vec::new() }
 }
 
 /// Whether the paste rows are offered (Windows 11's desktop menu has no paste button above it; ours are rows, [`BgCmd::Paste`]).
@@ -709,14 +709,14 @@ mod tests {
     }
 
     #[test]
-    fn open_in_rustyfiles_is_the_first_of_more_options_and_only_with_a_folder() {
+    fn open_in_rustydesk_is_the_first_of_more_options_and_only_with_a_folder() {
         let off = bg_cmds(&background_menu(&BgCtx { has_folder: true, hide_refresh: true, hide_terminal: true, ..Default::default() }));
         assert!(!off.iter().any(|(c, _)| matches!(c, BgCmd::Refresh | BgCmd::OpenTerminal)));
         let with = BgCtx { has_folder: true, ..Default::default() };
         let without = BgCtx { has_folder: false, ..Default::default() };
-        assert_eq!(more_prefix(&with), [BgCmd::OpenInRustyfiles]);
+        assert_eq!(more_prefix(&with), [BgCmd::OpenInRustyDesk]);
         assert!(more_prefix(&without).is_empty());
-        assert!(!bg_cmds(&background_menu(&with)).iter().any(|(c, _)| *c == BgCmd::OpenInRustyfiles));
+        assert!(!bg_cmds(&background_menu(&with)).iter().any(|(c, _)| *c == BgCmd::OpenInRustyDesk));
     }
 
     #[test]

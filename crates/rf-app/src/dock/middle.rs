@@ -1669,7 +1669,7 @@ impl MiddleIsland {
         }
     }
 
-    /// Only the click borrows the window. Its previews and its menu still belong to rustyfiles' own icon (6700).
+    /// Only the click borrows the window. Its previews and its menu still belong to rustydesk' own icon (6700).
     pub(super) fn target_for_click(&self, app: &mut rf_win::dock::DockApp, cx: &gpui::App) {
         let default_fm = crate::DEFAULT_FM.load(std::sync::atomic::Ordering::Relaxed);
         // Catching Explorer also sends the pin to Home, even when Windows still opens folders (6392, 6700).
@@ -3798,10 +3798,10 @@ mod tests {
             launch: Launch::Link("File Explorer.lnk".into()), icon: IconSource::File("explorer.exe".into()),
         };
         let id = crate::installer::window_app_id();
-        let mut browser = task(7, "Home", "rustyfiles.exe");
+        let mut browser = task(7, "Home", "rustydesk.exe");
         browser.app_id = Some(id.into());
         // The last snapshot still shows it up. The picker belongs to the same program and is not a restore target.
-        let groups = vec![(id.to_string(), vec![task(6, "Open", "rustyfiles.exe"), browser])];
+        let groups = vec![(id.to_string(), vec![task(6, "Open", "rustydesk.exe"), browser])];
         let items = model::merge(std::slice::from_ref(&pin), groups.clone(), 0);
         let DockItem::App(app) = &items[0] else { panic!() };
         assert_eq!(model::click_action(&app.windows, 0, false, false), ClickAction::Start);
@@ -3814,7 +3814,7 @@ mod tests {
         assert_eq!(restore(app, false, &pin), None);
         assert_eq!(super::explorer_restore(app, false, true, || Some(pin.clone()), &groups, |h| h == 7), Some(7));
         assert_eq!(super::explorer_restore(app, true, true, || Some(pin.clone()), &groups, |_| false), None);
-        let mut store = vec![("files_publisher!rustyfiles".into(), vec![task(7, "Home", "other/rustyfiles.exe")])];
+        let mut store = vec![("files_publisher!rustydesk".into(), vec![task(7, "Home", "other/rustydesk.exe")])];
         assert_eq!(super::explorer_restore(app, true, false, || Some(pin.clone()), &store, |_| true), None);
         store[0].1[0].exe = Some(std::env::current_exe().unwrap());
         assert_eq!(super::explorer_restore(app, true, false, || Some(pin.clone()), &store, |_| true), Some(7));

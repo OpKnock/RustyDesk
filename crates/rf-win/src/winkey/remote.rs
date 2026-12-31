@@ -257,7 +257,7 @@ mod tests {
     fn other_programs_and_empty_names_are_not_remote_clients() {
         assert!(!is_remote_client("", "Chrome Remote Desktop", false));
         assert!(!is_remote_client(r"C:\Windows\explorer.exe", "", false));
-        assert!(!is_remote_client("rustyfiles.exe", "Remote Desktop", false));
+        assert!(!is_remote_client("rustydesk.exe", "Remote Desktop", false));
     }
 
     #[test]

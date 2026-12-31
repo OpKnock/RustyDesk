@@ -10,7 +10,7 @@ use std::process::{Command, Stdio};
 use std::sync::{LazyLock, Mutex, PoisonError};
 use std::time::Duration;
 
-/// An address's scheme as rustyfiles takes it, and as KIO names it.
+/// An address's scheme as rustydesk takes it, and as KIO names it.
 const SCHEMES: [(&str, &str); 4] = [("smb", "smb"), ("nfs", "nfs"), ("dav", "webdav"), ("davs", "webdavs")];
 
 /// The start of the name of KIOFuse's mount folder in `$XDG_RUNTIME_DIR`.
@@ -105,7 +105,7 @@ pub(crate) fn first_read(dir: PathBuf) -> std::io::Result<()> {
     result
 }
 
-/// Mounts `uri` signed in, over D-Bus by rustyfiles' own client: on a command line the password would show in the process
+/// Mounts `uri` signed in, over D-Bus by rustydesk' own client: on a command line the password would show in the process
 /// list. KDE keeps the connection for the session; nothing is saved. Blocking: off the UI thread.
 pub fn mount_with_login(uri: &str, user: &str, password: &str) -> anyhow::Result<PathBuf> {
     let url = login_url(uri, user, password).ok_or_else(|| anyhow::anyhow!("{uri}: not a KDE network address"))?;
@@ -197,7 +197,7 @@ pub fn mount_label(p: &Path) -> Option<String> {
     label_under(&runtime_dir()?, p)
 }
 
-/// The server's folder, its scheme as rustyfiles takes it, and the folders below it.
+/// The server's folder, its scheme as rustydesk takes it, and the folders below it.
 fn split(runtime: &Path, p: &Path) -> Option<(PathBuf, &'static str, Vec<String>)> {
     if !is_under(runtime, p) {
         return None;

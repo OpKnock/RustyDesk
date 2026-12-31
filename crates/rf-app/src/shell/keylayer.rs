@@ -18,12 +18,12 @@
 //! open over one, and choosing a window in it takes the game out of focus.
 //!
 //! WIN+E, WIN+D AND WIN+SHIFT+S (same switch as the Windows key, `shell_win_key`): Explorer answers these chords, and without it they are
-//! dead. While the shell host runs with NO Explorer owning the shell window (`live::current()` is `Shell`), Win+E opens a rustyfiles
+//! dead. While the shell host runs with NO Explorer owning the shell window (`live::current()` is `Shell`), Win+E opens a rustydesk
 //! window (This PC / Home), Win+D shows the desktop (our Show Desktop, `rf_win::desktop::showdesktop`) and Win+Shift+S starts our own
 //! screen snip (`crate::snip`). Win+. and Win+V fall back to the Windows input panel (issue 1097).
 //! Beside Explorer the two input shortcuts have independent switches and one owner across both processes.
 //!
-//! LOGGING. Lines say what was DECIDED ("start: toggled", "switcher: opened"), never a key code. `RUSTYFILES_KEYS_LOG_ONLY=1` makes
+//! LOGGING. Lines say what was DECIDED ("start: toggled", "switcher: opened"), never a key code. `RUSTYDESK_KEYS_LOG_ONLY=1` makes
 //! the layer decide and log but swallow nothing, send nothing and open nothing: the first thing to try (the log says "would ...").
 //!
 //! The decision of what to do with a post is [`handle`], over the [`Actions`] trait; the tests drive it with a fake and with the real
@@ -45,8 +45,8 @@ use super::switcher::{self, Closing, OpenRequest};
 use crate::dock::parts::Part;
 use crate::settings::Settings;
 
-/// `RUSTYFILES_KEYS_LOG_ONLY=1`: decide and log, swallow nothing, send nothing, open nothing.
-pub const ENV_LOG_ONLY: &str = "RUSTYFILES_KEYS_LOG_ONLY";
+/// `RUSTYDESK_KEYS_LOG_ONLY=1`: decide and log, swallow nothing, send nothing, open nothing.
+pub const ENV_LOG_ONLY: &str = "RUSTYDESK_KEYS_LOG_ONLY";
 
 /// Whether the value of [`ENV_LOG_ONLY`] switches log-only mode on: exactly "1".
 pub fn log_only_from(value: Option<&str>) -> bool {
@@ -79,7 +79,7 @@ enum Tap {
 }
 
 /// HyperSearch when the tap is set to open it (`search`), but not over a full-screen program (issue 4248). The tap went back to
-/// Windows there, whose own Start then came up over the game, also for those who use ours (`own_start`) and with rustyfiles as the
+/// Windows there, whose own Start then came up over the game, also for those who use ours (`own_start`) and with rustydesk as the
 /// shell (issues 7541 and 7569): it opens our Start, and the next tap closes that one again.
 fn tap_target(search: bool, own_start: bool, full_screen: impl FnOnce() -> bool, start_open: impl FnOnce() -> bool) -> Tap {
     if !search || (own_start && start_open()) {
@@ -104,10 +104,10 @@ pub fn combos_wanted(win_key: bool, mode: Option<ShellMode>) -> bool {
     win_key && mode == Some(ShellMode::Shell)
 }
 
-/// The mode the registered hotkeys go by: with no Explorer they are ours only in a session where rustyfiles is the shell (`ours`: the
+/// The mode the registered hotkeys go by: with no Explorer they are ours only in a session where rustydesk is the shell (`ours`: the
 /// guard started this host as one). WHY (issue 8455): beside Explorer the mode is `Shell` too for the moment Explorer takes to start
 /// again. The chords were registered in that moment, Explorer could not register its own when it came back, and they were given up a
-/// moment later: Win+D, Win+Shift+S and the like then answered nowhere until Explorer was started once more with rustyfiles closed.
+/// moment later: Win+D, Win+Shift+S and the like then answered nowhere until Explorer was started once more with rustydesk closed.
 fn hotkeys_mode(mode: Option<ShellMode>, ours: bool) -> Option<ShellMode> {
     mode.filter(|m| ours || *m != ShellMode::Shell)
 }
@@ -240,7 +240,7 @@ pub trait Actions {
     fn windows_start_in_front(&mut self) -> bool;
     /// Opens the switcher for the opening numbered `seq`. False when it could not be opened.
     fn open_switcher(&mut self, scope: Scope, backwards: bool, seq: u16) -> bool;
-    /// Win+E: a rustyfiles file window.
+    /// Win+E: a rustydesk file window.
     fn open_files_window(&mut self);
     /// Win+D: our Show Desktop (minimizes the windows, or brings them back).
     fn show_desktop(&mut self);
@@ -562,7 +562,7 @@ impl Actions for GpuiActions<'_> {
 
     fn open_files_window(&mut self) {
         // in the file manager's own process: a window of its own, at the start place; in the dock: the program itself, as the dock's
-        // places do (the running rustyfiles takes it, none running starts one; "This PC" is a place we show ourselves, so this never
+        // places do (the running rustydesk takes it, none running starts one; "This PC" is a place we show ourselves, so this never
         // goes to Explorer)
         if ROLE.get() == Some(&Role::Main) {
             // With Settings › "Open folders from other programs in a new window" off, a window that is open takes it as a tab, as it
@@ -579,7 +579,7 @@ impl Actions for GpuiActions<'_> {
             }
             return;
         }
-        crate::dock::actions::run_rustyfiles(vec![crate::workspace::WIN_E_ARG.to_string()]);
+        crate::dock::actions::run_rustydesk(vec![crate::workspace::WIN_E_ARG.to_string()]);
     }
 
     fn show_desktop(&mut self) {
@@ -596,7 +596,7 @@ impl Actions for GpuiActions<'_> {
             crate::quick_search::toggle(self.cx);
             return;
         }
-        crate::dock::actions::run_rustyfiles(vec![crate::quick_search::LAUNCH_ARG.to_string()]);
+        crate::dock::actions::run_rustydesk(vec![crate::quick_search::LAUNCH_ARG.to_string()]);
     }
 
     fn open_system_menu(&mut self) -> bool {
@@ -776,11 +776,11 @@ pub enum Role {
 
 static ROLE: std::sync::OnceLock<Role> = std::sync::OnceLock::new();
 
-/// Whether this process takes Win+E alone: rustyfiles is the default file manager, and (in the file manager's process) no dock runs.
+/// Whether this process takes Win+E alone: rustydesk is the default file manager, and (in the file manager's process) no dock runs.
 ///
 /// WHY (issue 44): Windows 11 26H2 and 25H2 are given a new Win+E path that starts File Explorer directly,
 /// without the registry key the default-file-manager setting writes (Directory Opus has the same trouble; their forum names a feature
-/// flag, 63202390). Catching the chord with the keyboard layer is what still works, as long as a rustyfiles process runs.
+/// flag, 63202390). Catching the chord with the keyboard layer is what still works, as long as a rustydesk process runs.
 pub fn win_e_wanted(role: Role, default_fm: bool, dock_enabled: bool) -> bool {
     default_fm && (role == Role::Dock || !dock_enabled)
 }
@@ -913,8 +913,8 @@ pub fn watch(cx: &mut App, role: Role) {
             let now = cx.background_executor().spawn(async move {
                 let default_fm = rf_win::default_fm::is_enabled(rf_win::default_fm::CLASSES);
                 // (Win+E's twin on the taskbar, which an Explorer that was started again takes back: issue 7365. Not from a test copy)
-                if default_fm && std::env::var_os("RUSTYFILES_CONFIG_DIR").is_none() && rf_win::default_fm::take_taskbar_icon() {
-                    log::info!("default file manager: the File Explorer icon on Windows' taskbar opens rustyfiles");
+                if default_fm && std::env::var_os("RUSTYDESK_CONFIG_DIR").is_none() && rf_win::default_fm::take_taskbar_icon() {
+                    log::info!("default file manager: the File Explorer icon on Windows' taskbar opens rustydesk");
                 }
                 let hypertask = should_probe_hypertask(flags.hypertask_key) && crate::addons::program("hypertask").is_some();
                 let dock_answers = !should_probe_dock(
@@ -1067,7 +1067,7 @@ fn apply(cx: &mut App, role: Role) {
         if win_e && !combos {
             // (with Win+E taken for the default file manager, only the other three chords are left to Explorer)
             line = line.replace("Win+E, Win+D", "Win+D");
-            line = if win || alt { format!("{line}; Win+E opens rustyfiles (the default file manager)") } else { "keys: ready - Win+E opens rustyfiles (the default file manager)".to_string() };
+            line = if win || alt { format!("{line}; Win+E opens rustydesk (the default file manager)") } else { "keys: ready - Win+E opens rustydesk (the default file manager)".to_string() };
         }
         if system_menu {
             let what = "Win+X opens the dock's system tools menu";
@@ -1569,7 +1569,7 @@ mod tests {
     fn windows_own_start_is_told_from_any_other_window_in_front() {
         assert!(is_windows_start("0x1a2b StartMenuExperienceHost.exe[4120] Windows.UI.Core.CoreWindow 'Başlat'"));
         assert!(is_windows_start("0x77 SearchHost.exe[991] Windows.UI.Core.CoreWindow 'Ara'"));
-        assert!(!is_windows_start("0x5 rustyfiles.exe[10] Zed::Window ''"));
+        assert!(!is_windows_start("0x5 rustydesk.exe[10] Zed::Window ''"));
         assert!(!is_windows_start("0x9 chrome.exe[7] Chrome_WidgetWin_1 'start menu experience host - Google'"), "a title does not make it Start");
         assert!(!is_windows_start("none"));
     }

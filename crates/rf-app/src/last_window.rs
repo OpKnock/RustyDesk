@@ -3,12 +3,12 @@
 
 use gpui::App;
 
-/// `RUSTYFILES_GPU_LOG=1`: a line every five seconds with this process's dedicated and shared GPU memory, so the tray
+/// `RUSTYDESK_GPU_LOG=1`: a line every five seconds with this process's dedicated and shared GPU memory, so the tray
 /// process's figure (about 590 MB dedicated with no window open, measured 2026-12-19) can be watched across opening a folder
 /// of pictures and closing to the tray, and compared with a run where caches are cleared. Off unless asked: no thread, no
 /// DXGI factory, nothing in the log.
 pub(crate) fn start_gpu_log() {
-    if std::env::var_os("RUSTYFILES_GPU_LOG").is_none() {
+    if std::env::var_os("RUSTYDESK_GPU_LOG").is_none() {
         return;
     }
     let _ = std::thread::Builder::new().name("gpu-log".into()).spawn(|| {
@@ -21,7 +21,7 @@ pub(crate) fn start_gpu_log() {
 }
 
 fn log_gpu(when: &str) {
-    if std::env::var_os("RUSTYFILES_GPU_LOG").is_none() {
+    if std::env::var_os("RUSTYDESK_GPU_LOG").is_none() {
         return;
     }
     match rf_win::memory::gpu_memory() {
@@ -61,7 +61,7 @@ pub(crate) fn next(main_window_open: bool, desktop_preview_open: bool, run_in_ba
 pub(crate) fn settle(cx: &mut App, switcher_preview: bool) {
     // HyperSearch can be the only window. Replacing or dismissing its menu
     // closes a popup, not the last window of the app.
-    // The same for a screen snip taken here for `rustyfiles --snip` (issue 2810): its notice comes after its overlay has closed.
+    // The same for a screen snip taken here for `rustydesk --snip` (issue 2810): its notice comes after its overlay has closed.
     // And on Linux for a Properties window another program asked for over FileManager1 (issue 5412).
     #[cfg(target_os = "linux")]
     let properties = crate::properties_view::window_open(cx);

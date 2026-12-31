@@ -1,4 +1,4 @@
-//! Linux platform layer for rustyfiles.
+//! Linux platform layer for rustydesk.
 //!
 //! This crate is compiled as an empty stub on non-Linux targets so that
 //! `cargo test --workspace` on Windows and macOS pays zero cost and pulls no
@@ -69,7 +69,7 @@ pub fn explorer_age_ms() -> Option<u64> {
     None
 }
 
-/// Milliseconds since process start (used by `RUSTYFILES_TRACE_START`).
+/// Milliseconds since process start (used by `RUSTYDESK_TRACE_START`).
 pub fn process_age_ms() -> u64 {
     static START: std::sync::OnceLock<std::time::Instant> = std::sync::OnceLock::new();
     START.get_or_init(std::time::Instant::now).elapsed().as_millis() as u64
@@ -133,22 +133,22 @@ mod tests {
 
     #[test]
     fn default_fm_off_removes_only_our_name() {
-        let ours = "[Default Applications]\ninode/directory=com.rustyfiles.linux.desktop\ntext/plain=nvim.desktop\n";
+        let ours = "[Default Applications]\ninode/directory=com.rustydesk.linux.desktop\ntext/plain=nvim.desktop\n";
         assert_eq!(default_fm::without_us(ours), "[Default Applications]\ntext/plain=nvim.desktop\n");
-        let shared = "[Default Applications]\ninode/directory=com.rustyfiles.linux.desktop;thunar.desktop;\n";
+        let shared = "[Default Applications]\ninode/directory=com.rustydesk.linux.desktop;thunar.desktop;\n";
         assert_eq!(default_fm::without_us(shared), "[Default Applications]\ninode/directory=thunar.desktop;\n");
         let other = "[Default Applications]\ninode/directory=thunar.desktop\n";
         assert_eq!(default_fm::without_us(other), other);
-        let entry = default_fm::entry_text("/usr/bin/rustyfiles");
-        assert!(entry.contains("MimeType=inode/directory;") && entry.contains("\nExec=/usr/bin/rustyfiles %U\n"));
+        let entry = default_fm::entry_text("/usr/bin/rustydesk");
+        assert!(entry.contains("MimeType=inode/directory;") && entry.contains("\nExec=/usr/bin/rustydesk %U\n"));
         assert!(!entry.contains("StartupWMClass"), "the package's entry is the one the window belongs to");
     }
 
     #[test]
     fn an_older_default_fm_entry_gives_the_window_back_to_the_package_entry() {
         let file = std::env::temp_dir().join(format!("rf-entry-test-{}.desktop", std::process::id()));
-        let now = default_fm::entry_text("/opt/rf/rustyfiles");
-        std::fs::write(&file, format!("{now}StartupWMClass=com.rustyfiles.linux\n")).unwrap();
+        let now = default_fm::entry_text("/opt/rf/rustydesk");
+        std::fs::write(&file, format!("{now}StartupWMClass=com.rustydesk.linux\n")).unwrap();
         assert!(default_fm::drop_window_class(&file));
         assert_eq!(std::fs::read_to_string(&file).unwrap(), now);
         assert!(!default_fm::drop_window_class(&file), "nothing left to change");
@@ -158,14 +158,14 @@ mod tests {
 
     #[test]
     fn a_default_fm_entry_has_quotes_only_when_the_path_needs_them() {
-        assert!(default_fm::entry_text("/home/josé/rustyfiles-1.3_x.AppImage").contains("\nExec=/home/josé/rustyfiles-1.3_x.AppImage %U\n"));
-        let spaced = default_fm::entry_text("/opt/My Apps/rustyfiles");
-        assert!(spaced.contains("\nExec=\"/opt/My Apps/rustyfiles\" %U\n"));
+        assert!(default_fm::entry_text("/home/josé/rustydesk-1.3_x.AppImage").contains("\nExec=/home/josé/rustydesk-1.3_x.AppImage %U\n"));
+        let spaced = default_fm::entry_text("/opt/My Apps/rustydesk");
+        assert!(spaced.contains("\nExec=\"/opt/My Apps/rustydesk\" %U\n"));
 
         // an entry an older version wrote, with the quotes always there
         let file = std::env::temp_dir().join(format!("rf-entry-quotes-test-{}.desktop", std::process::id()));
-        let now = default_fm::entry_text("/opt/rf/rustyfiles");
-        std::fs::write(&file, now.replace("/opt/rf/rustyfiles", "\"/opt/rf/rustyfiles\"")).unwrap();
+        let now = default_fm::entry_text("/opt/rf/rustydesk");
+        std::fs::write(&file, now.replace("/opt/rf/rustydesk", "\"/opt/rf/rustydesk\"")).unwrap();
         assert!(default_fm::drop_exec_quotes(&file));
         assert_eq!(std::fs::read_to_string(&file).unwrap(), now);
         assert!(!default_fm::drop_exec_quotes(&file), "nothing left to change");

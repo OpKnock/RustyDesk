@@ -368,13 +368,13 @@ mod tests {
 
     #[test]
     fn latin_words_in_an_arabic_line_keep_their_order() {
-        assert_eq!(read(&["القائمة", "من", "Downloads", "اختر", "ثم", "RustyFiles", "برنامج", "افتح"]), "افتح برنامج RustyFiles ثم اختر Downloads من القائمة");
+        assert_eq!(read(&["القائمة", "من", "Downloads", "اختر", "ثم", "RustyDesk", "برنامج", "افتح"]), "افتح برنامج RustyDesk ثم اختر Downloads من القائمة");
         assert_eq!(read(&["الآن", "Visual", "Studio", "Code", "افتح"]), "افتح Visual Studio Code الآن");
         assert_eq!(read(&["جديد", "Windows", "11", "نظام"]), "نظام Windows 11 جديد");
         assert_eq!(read(&["0501234567", "والهاتف", "2026/12/30", "والتاريخ", "ريال", "125", "السعر"]), "السعر 125 ريال والتاريخ 2026/12/30 والهاتف 0501234567");
         // it begins or ends with a Latin word
-        assert_eq!(read(&["RustyFiles", "برنامج", "افتح"]), "افتح برنامج RustyFiles");
-        assert_eq!(read(&["ممتاز", "برنامج", "RustyFiles"]), "RustyFiles برنامج ممتاز");
+        assert_eq!(read(&["RustyDesk", "برنامج", "افتح"]), "افتح برنامج RustyDesk");
+        assert_eq!(read(&["ممتاز", "برنامج", "RustyDesk"]), "RustyDesk برنامج ممتاز");
     }
 
     #[test]
@@ -397,7 +397,7 @@ mod tests {
     fn the_reading_that_looks_like_words_is_taken() {
         // (what the two engines made of the same pictures)
         let ar = ["الملف", "لتحميل", "هنا", "اضغط", "الجديد.", "الملفات"];
-        for en in [&["EXO"][..], &[".-u-i*Jl", "N", "-k.0"], &["Downloads", "Sisl", "pj", "RustyFiles", "&oLiE"], &["0501234567", "GOJIS"]] {
+        for en in [&["EXO"][..], &[".-u-i*Jl", "N", "-k.0"], &["Downloads", "Sisl", "pj", "RustyDesk", "&oLiE"], &["0501234567", "GOJIS"]] {
             for both in [vec![(text(en), true), (text(&ar), false)], vec![(text(&ar), false), (text(en), true)]] {
                 assert_eq!(best(both).unwrap(), text(&ar), "{en:?}");
             }

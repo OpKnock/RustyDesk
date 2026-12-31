@@ -1,4 +1,4 @@
-// From macos: swiftc Sources/RustyFiles/GoogleDriveLink.swift Tests/GoogleDriveLinkTests.swift -o drive-test && ./drive-test
+// From macos: swiftc Sources/RustyDesk/GoogleDriveLink.swift Tests/GoogleDriveLinkTests.swift -o drive-test && ./drive-test
 import Foundation
 
 @main

@@ -30,16 +30,16 @@ impl Names {
     pub fn real() -> Names {
         Names {
             shell_ready: "ShellReadyEvent".into(),
-            escape: "Local\\rustyfiles-shellguard-escape".into(),
-            guard_mutex: "Local\\rustyfiles-shellguard-instance".into(),
+            escape: "Local\\rustydesk-shellguard-escape".into(),
+            guard_mutex: "Local\\rustydesk-shellguard-instance".into(),
         }
     }
 
     pub fn test() -> Names {
         Names {
-            shell_ready: "Local\\rustyfiles-test-ShellReadyEvent".into(),
-            escape: "Local\\rustyfiles-test-shellguard-escape".into(),
-            guard_mutex: "Local\\rustyfiles-test-shellguard-instance".into(),
+            shell_ready: "Local\\rustydesk-test-ShellReadyEvent".into(),
+            escape: "Local\\rustydesk-test-shellguard-escape".into(),
+            guard_mutex: "Local\\rustydesk-test-shellguard-instance".into(),
         }
     }
 }
@@ -241,9 +241,9 @@ mod tests {
     #[test]
     fn guard_instance_mutex_allows_one_owner_and_releases_on_drop() {
         let names = Names {
-            shell_ready: format!("Local\\rustyfiles-test-ready-{}", std::process::id()),
-            escape: format!("Local\\rustyfiles-test-escape-{}", std::process::id()),
-            guard_mutex: format!("Local\\rustyfiles-test-guard-mutex-{}", std::process::id()),
+            shell_ready: format!("Local\\rustydesk-test-ready-{}", std::process::id()),
+            escape: format!("Local\\rustydesk-test-escape-{}", std::process::id()),
+            guard_mutex: format!("Local\\rustydesk-test-guard-mutex-{}", std::process::id()),
         };
         let mut first = RealSession::new(names.clone());
         let mut second = RealSession::new(names.clone());

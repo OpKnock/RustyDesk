@@ -61,13 +61,13 @@ $root = Join-Path $env:TEMP "rf-test-$tag"
 $cfg = Join-Path $root 'settings'
 $files = Join-Path $root 'files'
 New-Item -ItemType Directory -Path $cfg,$files -Force | Out-Null
-$env:RUSTYFILES_CONFIG_DIR = $cfg
-$env:RUSTYFILES_MULTI_INSTANCE = '1'
-$env:RUSTYFILES_LOOK_INSTANCE = $tag
-$env:RUSTYFILES_NO_DOCK = '1'
-$env:RUSTYFILES_MUTE = '1'
+$env:RUSTYDESK_CONFIG_DIR = $cfg
+$env:RUSTYDESK_MULTI_INSTANCE = '1'
+$env:RUSTYDESK_LOOK_INSTANCE = $tag
+$env:RUSTYDESK_NO_DOCK = '1'
+$env:RUSTYDESK_MUTE = '1'
 $files
-.\scripts\cargo-guard.cmd run -p rf-app --bin rustyfiles -- "$files"
+.\scripts\cargo-guard.cmd run -p rf-app --bin rustydesk -- "$files"
 ```
 
 For release measurements use `run --release` in the last line. To open the add-on store instead, replace `"$files"` after `--` with `--settings=addons`. Close the test copy and use a fresh shell for normal work.
@@ -80,39 +80,39 @@ Set only the controls needed for the run. Many flags check presence, so a value 
 
 | Variable | What changes |
 |---|---|
-| `RUSTYFILES_CONFIG_DIR` | A nonempty folder redirects [settings and local data](../../crates/rf-settings/src/lib.rs). Ordinary app update checks are skipped. Installed test add-ons still have their own checks. |
-| `RUSTYFILES_MULTI_INSTANCE=1` | Skips normal forwarding and automatic DirectLook startup. Extra instances normally skip indexing. |
-| `RUSTYFILES_INSTANCE` | A unique suffix gives launches their own [single-instance group](../../crates/rf-win/src/single_instance.rs). For handover tests omit `RUSTYFILES_MULTI_INSTANCE` and reuse the same suffix and configuration in both launches. |
-| `RUSTYFILES_LOOK_INSTANCE` | Separate suffix for [DirectLook](../../crates/rf-app/src/look/ipc.rs). `RUSTYFILES_MUTE=1` mutes playback for tests. |
-| `RUSTYFILES_NO_DOCK=1` | Keeps this file manager from starting or stopping a Dock. |
-| `RUSTYFILES_INDEX=1`, `RUSTYFILES_INDEX_ROOTS`, `RUSTYFILES_NO_INDEX=1` | Allow the indexer in an extra instance, restrict it to semicolon-separated scratch roots, or suppress it. The [normal settings](../../crates/rf-app/src/settings.rs) still apply. |
-| `RUSTYFILES_ADDONS_MANIFEST`, `RUSTYFILES_THEMES_MANIFEST` | Supply a local catalogue path. Referenced pictures and downloads may still use the network. |
-| `RUSTYFILES_FAKE_UPDATE=1` or `important`, `RUSTYFILES_WHATS_NEW_VERSION` | Simulate an [update](../../crates/rf-app/src/installer.rs) or select a version for [What's new](../../crates/rf-app/src/whats_new.rs) in a test configuration. |
-| `RUSTYFILES_RENDERER` | Compare `auto`, `gpu` and `cpu`. `RUSTYFILES_FAST_START` accepts `1` or `0` to pin the startup choice. |
-| `RUSTYFILES_GLASS=1`, `RUSTYFILES_NO_BACKDROP=1` | Request glass for a run or simulate missing system backdrops. Try them separately. |
-| `RUST_LOG`, `RUSTYFILES_TRACE_START`, `RUSTYFILES_TRACE_LIVE`, `RUSTYFILES_TRACE_STALL`, `RUSTYFILES_GPU_LOG`, `RUSTYFILES_GLASS_STATS` | [Time startup, lists and stalls or sample GPU use](performance-and-memory.md). |
-| `RUSTYFILES_TRACE_HANDOVER=1`, `RUSTYFILES_TRACE_OPEN=1` | Trace [handover](../../crates/rf-win/src/handover.rs) or [desktop open](../../crates/rf-app/src/shell/desktop/open.rs) in both processes. |
-| `RUSTYFILES_PREVIEW_TRACE=1`, `RUSTYFILES_LOOK_TRACE=1`, `RUSTYFILES_NO_PREFETCH=1` | Write `preview-trace.log` in the test config, time DirectLook on stderr or disable JPEG preview prefetch. |
-| `RUSTYFILES_RUSTDECODER=1`, `RUSTYFILES_VIDEO_TRACE=1` | Try the DirectLook decoder route or log completed video thumbnails to stderr. |
-| `RUSTYFILES_VIDEO_HELPERS`, `RUSTYFILES_VIDEO_PRIORITY`, `RUSTYFILES_VIDEO_GPU` | Compare 1–4 [thumbnail helpers](../../crates/rf-app/src/video_thumb.rs), CPU priority `normal` or `background`, or GPU priority `normal`. |
-| `RUSTYFILES_GLASS_BG_FPS`, `RUSTYFILES_GLASS_MAX_FPS` | Compare [background glass rates](../../crates/rf-glass/src/rest.rs) or override the [capture session rate](../../crates/rf-glass/src/wgc.rs). Zero disables the background rate rules for the first option. |
+| `RUSTYDESK_CONFIG_DIR` | A nonempty folder redirects [settings and local data](../../crates/rf-settings/src/lib.rs). Ordinary app update checks are skipped. Installed test add-ons still have their own checks. |
+| `RUSTYDESK_MULTI_INSTANCE=1` | Skips normal forwarding and automatic DirectLook startup. Extra instances normally skip indexing. |
+| `RUSTYDESK_INSTANCE` | A unique suffix gives launches their own [single-instance group](../../crates/rf-win/src/single_instance.rs). For handover tests omit `RUSTYDESK_MULTI_INSTANCE` and reuse the same suffix and configuration in both launches. |
+| `RUSTYDESK_LOOK_INSTANCE` | Separate suffix for [DirectLook](../../crates/rf-app/src/look/ipc.rs). `RUSTYDESK_MUTE=1` mutes playback for tests. |
+| `RUSTYDESK_NO_DOCK=1` | Keeps this file manager from starting or stopping a Dock. |
+| `RUSTYDESK_INDEX=1`, `RUSTYDESK_INDEX_ROOTS`, `RUSTYDESK_NO_INDEX=1` | Allow the indexer in an extra instance, restrict it to semicolon-separated scratch roots, or suppress it. The [normal settings](../../crates/rf-app/src/settings.rs) still apply. |
+| `RUSTYDESK_ADDONS_MANIFEST`, `RUSTYDESK_THEMES_MANIFEST` | Supply a local catalogue path. Referenced pictures and downloads may still use the network. |
+| `RUSTYDESK_FAKE_UPDATE=1` or `important`, `RUSTYDESK_WHATS_NEW_VERSION` | Simulate an [update](../../crates/rf-app/src/installer.rs) or select a version for [What's new](../../crates/rf-app/src/whats_new.rs) in a test configuration. |
+| `RUSTYDESK_RENDERER` | Compare `auto`, `gpu` and `cpu`. `RUSTYDESK_FAST_START` accepts `1` or `0` to pin the startup choice. |
+| `RUSTYDESK_GLASS=1`, `RUSTYDESK_NO_BACKDROP=1` | Request glass for a run or simulate missing system backdrops. Try them separately. |
+| `RUST_LOG`, `RUSTYDESK_TRACE_START`, `RUSTYDESK_TRACE_LIVE`, `RUSTYDESK_TRACE_STALL`, `RUSTYDESK_GPU_LOG`, `RUSTYDESK_GLASS_STATS` | [Time startup, lists and stalls or sample GPU use](performance-and-memory.md). |
+| `RUSTYDESK_TRACE_HANDOVER=1`, `RUSTYDESK_TRACE_OPEN=1` | Trace [handover](../../crates/rf-win/src/handover.rs) or [desktop open](../../crates/rf-app/src/shell/desktop/open.rs) in both processes. |
+| `RUSTYDESK_PREVIEW_TRACE=1`, `RUSTYDESK_LOOK_TRACE=1`, `RUSTYDESK_NO_PREFETCH=1` | Write `preview-trace.log` in the test config, time DirectLook on stderr or disable JPEG preview prefetch. |
+| `RUSTYDESK_RUSTDECODER=1`, `RUSTYDESK_VIDEO_TRACE=1` | Try the DirectLook decoder route or log completed video thumbnails to stderr. |
+| `RUSTYDESK_VIDEO_HELPERS`, `RUSTYDESK_VIDEO_PRIORITY`, `RUSTYDESK_VIDEO_GPU` | Compare 1–4 [thumbnail helpers](../../crates/rf-app/src/video_thumb.rs), CPU priority `normal` or `background`, or GPU priority `normal`. |
+| `RUSTYDESK_GLASS_BG_FPS`, `RUSTYDESK_GLASS_MAX_FPS` | Compare [background glass rates](../../crates/rf-glass/src/rest.rs) or override the [capture session rate](../../crates/rf-glass/src/wgc.rs). Zero disables the background rate rules for the first option. |
 
 ### Specialised controls
 
 Use fakes first. These controls affect individual parts. A fake tray does not make the rest of a live shell safe.
 
-- [Desktop cover](../../crates/rf-app/src/shell/cover.rs) uses `RUSTYFILES_DESKTOP_DIR` for a scratch desktop. Leave `RUSTYFILES_COVER_REAL_DESKTOP` unset. `RUSTYFILES_SWITCHER_DRY_CLOSE=1` suppresses real close requests in the switcher.
-- [Tray source](../../crates/rf-app/src/dock/tray_source.rs) takes `RUSTYFILES_TRAY_FAKE=1` and `RUSTYFILES_TRAY_FAKE_FOCUS_MS` for a delayed focus request. [Notifications](../../crates/rf-win/src/toasts/mod.rs) take `RUSTYFILES_TOASTS_FAKE` with `many`, `arriving`, `empty`, `denied` or `notasked`. `RUSTYFILES_TOASTS_REMOVE=0` disables removal.
-- `RUSTYFILES_EJECT_FAKE=1` exercises simulated eject paths. `RUSTYFILES_DOCK_LANG=ENG` substitutes a keyboard label. `RUSTYFILES_CC_WITHOUT` takes comma-separated `media`, `sound`, `brightness`, `wifi`, `bluetooth` or `network` for missing [control centre](../../crates/rf-app/src/dock/control_centre.rs) parts.
-- `RUSTYFILES_DOCK_SHADOW=1`, `RUSTYFILES_PREVIEW_RIM` (1–44) and `RUSTYFILES_PREVIEW_THUMB_ORIGIN=0` compare island shadows and [preview geometry](../../crates/rf-app/src/dock/hover_preview.rs).
-- `RUSTYFILES_KEYS_LOG_ONLY=1` logs decisions without swallowing keys. [Tray host](../../crates/rf-app/src/shell/trayhost.rs) probes include `RUSTYFILES_TRAY_LOG_ONLY`, `RUSTYFILES_TRAY_NO_START_BROADCAST`, `RUSTYFILES_TRAY_RECT_PACKING`, `RUSTYFILES_TRAY_VISIBLE` and `RUSTYFILES_TRAY_ANSWER_AS_EXPLORER`. Log-only mode can still create a window or hook. [Shell controls](../../crates/rf-app/src/shell/live.rs) `RUSTYFILES_SET_WORKAREA=0` and `RUSTYFILES_KEEP_MINIMIZED=1` leave those behaviours alone.
-- `RUSTYFILES_QUICK_SEARCH_NOACTIVATE` shows search without taking foreground. Leave integration overrides `RUSTYFILES_QUICK_HOTKEY`, `RUSTYFILES_STATE_API` and Linux `RUSTYFILES_DBUS_FILEMANAGER1` unset for ordinary tests. `RUSTYFILES_WINDOWS_DIALOG` and `RUSTYFILES_DIALOG_OFF` are read by the [dialog DLL](../../crates/rf-dialog/src/lib.rs). `RUSTYFILES_TRY_PART` is a debug preview input for [hyperdownload](../../crates/rf-app/src/hyperdownload.rs).
+- [Desktop cover](../../crates/rf-app/src/shell/cover.rs) uses `RUSTYDESK_DESKTOP_DIR` for a scratch desktop. Leave `RUSTYDESK_COVER_REAL_DESKTOP` unset. `RUSTYDESK_SWITCHER_DRY_CLOSE=1` suppresses real close requests in the switcher.
+- [Tray source](../../crates/rf-app/src/dock/tray_source.rs) takes `RUSTYDESK_TRAY_FAKE=1` and `RUSTYDESK_TRAY_FAKE_FOCUS_MS` for a delayed focus request. [Notifications](../../crates/rf-win/src/toasts/mod.rs) take `RUSTYDESK_TOASTS_FAKE` with `many`, `arriving`, `empty`, `denied` or `notasked`. `RUSTYDESK_TOASTS_REMOVE=0` disables removal.
+- `RUSTYDESK_EJECT_FAKE=1` exercises simulated eject paths. `RUSTYDESK_DOCK_LANG=ENG` substitutes a keyboard label. `RUSTYDESK_CC_WITHOUT` takes comma-separated `media`, `sound`, `brightness`, `wifi`, `bluetooth` or `network` for missing [control centre](../../crates/rf-app/src/dock/control_centre.rs) parts.
+- `RUSTYDESK_DOCK_SHADOW=1`, `RUSTYDESK_PREVIEW_RIM` (1–44) and `RUSTYDESK_PREVIEW_THUMB_ORIGIN=0` compare island shadows and [preview geometry](../../crates/rf-app/src/dock/hover_preview.rs).
+- `RUSTYDESK_KEYS_LOG_ONLY=1` logs decisions without swallowing keys. [Tray host](../../crates/rf-app/src/shell/trayhost.rs) probes include `RUSTYDESK_TRAY_LOG_ONLY`, `RUSTYDESK_TRAY_NO_START_BROADCAST`, `RUSTYDESK_TRAY_RECT_PACKING`, `RUSTYDESK_TRAY_VISIBLE` and `RUSTYDESK_TRAY_ANSWER_AS_EXPLORER`. Log-only mode can still create a window or hook. [Shell controls](../../crates/rf-app/src/shell/live.rs) `RUSTYDESK_SET_WORKAREA=0` and `RUSTYDESK_KEEP_MINIMIZED=1` leave those behaviours alone.
+- `RUSTYDESK_QUICK_SEARCH_NOACTIVATE` shows search without taking foreground. Leave integration overrides `RUSTYDESK_QUICK_HOTKEY`, `RUSTYDESK_STATE_API` and Linux `RUSTYDESK_DBUS_FILEMANAGER1` unset for ordinary tests. `RUSTYDESK_WINDOWS_DIALOG` and `RUSTYDESK_DIALOG_OFF` are read by the [dialog DLL](../../crates/rf-dialog/src/lib.rs). `RUSTYDESK_TRY_PART` is a debug preview input for [hyperdownload](../../crates/rf-app/src/hyperdownload.rs).
 
 ### Names to leave alone
 
-The app supplies `RUSTYFILES_LOOK` to [add-ons](../addons/look.md). `RUSTYFILES_AFTER_EXIT`, `RUSTYFILES_ISLAND_SELECT` and `RUSTYFILES_SHELL_READY_EVENT` carry restart, selection and shell readiness messages. Leave these to the caller.
+The app supplies `RUSTYDESK_LOOK` to [add-ons](../addons/look.md). `RUSTYDESK_AFTER_EXIT`, `RUSTYDESK_ISLAND_SELECT` and `RUSTYDESK_SHELL_READY_EVENT` carry restart, selection and shell readiness messages. Leave these to the caller.
 
-The PDF and internet shortcut tests set `RUSTYFILES_PDF_END_TEST` and `RUSTYFILES_URL_TEST_READER` for their own children. `RUSTYFILES_BUILT`, `RUSTYFILES_COMMIT` and `RUSTYFILES_STAMP_BUILD` belong to the build. None of these selects a test configuration.
+The PDF and internet shortcut tests set `RUSTYDESK_PDF_END_TEST` and `RUSTYDESK_URL_TEST_READER` for their own children. `RUSTYDESK_BUILT`, `RUSTYDESK_COMMIT` and `RUSTYDESK_STAMP_BUILD` belong to the build. None of these selects a test configuration.
 
 ## Try the real window
 

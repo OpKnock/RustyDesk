@@ -2,7 +2,7 @@
 
 A theme folder can change the interface font, text size, colours and icons of folders and files. Pick one in
 Settings › Appearance › Theme and colours › Installed theme; "Open the themes folder" there shows where they live
-(`%APPDATA%\rustyfiles\themes\`, or the portable copy's own folder).
+(`%APPDATA%\rustydesk\themes\`, or the portable copy's own folder).
 
 ```
 themes\
@@ -33,9 +33,9 @@ the built-in Inal Sans take precedence. For a family that is not installed, put 
 `.ttf` or `.otf` files directly in `fonts/` next to `theme.toml`. Include the weights
 you need, such as Regular and Bold. Only share fonts you have permission to redistribute.
 
-rustyfiles reads the files in the background and loads matching faces into this process
+rustydesk reads the files in the background and loads matching faces into this process
 only. It does not install them in Windows or add them to the personal font picker.
-The first loaded version of a family stays in memory until exit. Restart rustyfiles
+The first loaded version of a family stays in memory until exit. Restart rustydesk
 after replacing its files or to use another version of the same family.
 Subfolders, links, font collections and unreadable files are skipped. The scan stops
 after 256 directory entries, 64 MiB of font data or 32 matching faces.
@@ -49,9 +49,9 @@ to use both personal settings again.
 
 ## Colours: `theme.toml`
 
-Two tables, `[dark]` and `[light]`, for rustyfiles' dark and light theme (one of them is enough).
+Two tables, `[dark]` and `[light]`, for rustydesk' dark and light theme (one of them is enough).
 Each key is one of the palette's colours, each value `#RRGGBB` or `#RRGGBBAA`. A colour you leave
-out keeps rustyfiles' own.
+out keeps rustydesk' own.
 
 ```toml
 [dark]
@@ -152,7 +152,7 @@ For a thumbnail before installation, the catalogue entry can carry an optional
 `preview` string containing `thumbnail:` followed by the hexadecimal bytes of a
 small JPEG (up to 64 KiB before encoding). Otherwise the store shows the colour
 strip. Keep the entire catalogue below 8 MiB. Use a [test copy](contributing/testing.md#start-a-test-copy) with its own empty
-`RUSTYFILES_CONFIG_DIR` and `RUSTYFILES_MULTI_INSTANCE=1`. Set `RUSTYFILES_THEMES_MANIFEST`
+`RUSTYDESK_CONFIG_DIR` and `RUSTYDESK_MULTI_INSTANCE=1`. Set `RUSTYDESK_THEMES_MANIFEST`
 to the local list path before launching with `--settings=addons`.
 
 ## Icons: `icons\`
@@ -169,13 +169,13 @@ its extension (`exe.svg`, `lnk.svg`). Pictures and videos keep their previews. I
 Papirus come as SVG files that can be copied in and renamed this way.
 
 Freedesktop icon packs (Papirus, Tela ...) are a separate setting, `Settings › Appearance › Theme and colours › File and folder icons`.
-rustyfiles brings none, so its list is empty at first: download a pack and put its unpacked folder, the one with `index.theme` in it, in
-`%APPDATA%\rustyfiles\icon-themes`. When both are set, this theme folder's pictures win and the pack fills what this folder does not
+rustydesk brings none, so its list is empty at first: download a pack and put its unpacked folder, the one with `index.theme` in it, in
+`%APPDATA%\rustydesk\icon-themes`. When both are set, this theme folder's pictures win and the pack fills what this folder does not
 define.
 
 ## Themes from the community
 
-People share their themes in the theme-sharing channel of the [rustyfiles Discord](https://discord.gg/rustyfiles).
+People share their themes in the theme-sharing channel of the [rustydesk Discord](https://github.com/OpKnock/RustyDesk/discussions).
 Put each theme in its own folder under `themes\`. Pick it in Settings › Appearance › Theme and colours › Installed theme.
 
 - [Catppuccin](https://discord.com/channels/1568794266015244319/1579612608552636537/1579626855357612043)

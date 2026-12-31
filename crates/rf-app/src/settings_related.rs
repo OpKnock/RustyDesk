@@ -9,7 +9,7 @@ use crate::settings_nav::Sub;
 
 /// The start-at-sign-in switch's title, as `settings_view` draws it on this system.
 const START_WITH_SYSTEM: &str =
-    if cfg!(target_os = "linux") { "Oturum açıldığında rustyfiles'ı aç" } else { "Windows başladığında rustyfiles'ı aç" };
+    if cfg!(target_os = "linux") { "Oturum açıldığında rustydesk'ı aç" } else { "Windows başladığında rustydesk'ı aç" };
 
 /// The related settings of a sub-page: (the sub-page it is on, its title).
 pub fn related(sub: Sub) -> &'static [(Sub, &'static str)] {
@@ -22,7 +22,7 @@ pub fn related(sub: Sub) -> &'static [(Sub, &'static str)] {
         Sub::FilesPreview => &[(Sub::LookWindow, "DirectLook: Boşlukla önizleme"), (Sub::FilesSizes, "Klasör boyutu yalnızca istenince")],
         Sub::FilesBehaviour => &[(Sub::FilesSizes, "Üzerine gelince klasör boyutlarını hesapla")],
         Sub::FileSearch => &[(Sub::HyperSearch, "Web araması"), (Sub::FilesSizes, "Klasör boyutlarını Everything'den al")],
-        Sub::FilesSizes => &[(Sub::FileSearch, "rustyfiles'ın ad dizini (hızlı)")],
+        Sub::FilesSizes => &[(Sub::FileSearch, "rustydesk'ın ad dizini (hızlı)")],
         Sub::AppearanceWindow => &[(Sub::AppearanceGlass, "Düz Dock (camsız)")],
         // (design 1.13: the other two of the five "compact" places, and the Dock's tray, whose homes are their own pages)
         Sub::AppearanceText => &[(Sub::FilesView, "Sıkışık öğeler"), (Sub::AppearanceWindow, "Kompakt menüler"), (Sub::DockRight, "Tepsi simgeleri sık dursun")],
@@ -43,8 +43,8 @@ pub fn related(sub: Sub) -> &'static [(Sub, &'static str)] {
         // (HyperTask's key is on its add-on's page, M23: the link shows only while HyperTask is installed, `related_rows`)
         Sub::ShortcutsGlobal => &[
             (Sub::HyperSearch, "HyperSearch kısayolu"),
-            (Sub::DockLeft, "Windows tuşu rustyfiles Başlat'ını açsın"),
-            (Sub::DockAltTab, "Alt+Tab rustyfiles'ın pencere değiştiricisini açsın"),
+            (Sub::DockLeft, "Windows tuşu rustydesk Başlat'ını açsın"),
+            (Sub::DockAltTab, "Alt+Tab rustydesk'ın pencere değiştiricisini açsın"),
             (Sub::AddonHyperTask, "Ctrl+Shift+Esc HyperTask'i açsın"),
             (Sub::LookContent, "Metinde satır numaraları"),
             (Sub::LookContent, "Metinde sözcük kaydırma"),

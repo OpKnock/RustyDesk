@@ -670,7 +670,7 @@ pub mod clipboard {
         Text(String),
     }
 
-    // The files copied or cut are kept in this process, so Copy, Cut and Paste work between rustyfiles' own folders, tabs and
+    // The files copied or cut are kept in this process, so Copy, Cut and Paste work between rustydesk' own folders, tabs and
     // windows. They are not on the desktop's clipboard yet: rf-gpui's Linux clipboard holds text and pictures only (no
     // text/uri-list), so another program does not see them, nor do they see its files.
     static FILES: std::sync::Mutex<Option<(Vec<PathBuf>, Transfer)>> = std::sync::Mutex::new(None);
@@ -1029,7 +1029,7 @@ pub mod dialogs {
     // Starting at sign-in: an XDG autostart entry in ~/.config/autostart ("Desktop Application Autostart Specification"), which
     // GNOME, KDE Plasma, Xfce, Cinnamon, MATE and LXQt read at sign-in. It opens a window: with no tray icon on Linux yet, a start
     // in the background (`--background`, Windows') would leave nothing to see.
-    const AUTOSTART_FILE: &str = "com.rustyfiles.linux.desktop";
+    const AUTOSTART_FILE: &str = "com.rustydesk.linux.desktop";
 
     fn autostart_path() -> Option<PathBuf> {
         dirs::config_dir().map(|d| d.join("autostart").join(AUTOSTART_FILE))
@@ -1064,7 +1064,7 @@ pub mod dialogs {
     fn autostart_entry(exe: &Path) -> anyhow::Result<String> {
         let exec = exec_arg(exe).ok_or_else(|| anyhow::anyhow!("the program's path cannot go in an autostart entry: {}", exe.display()))?;
         Ok(format!(
-            "[Desktop Entry]\nType=Application\nName=rustyfiles\nExec={exec}\nIcon=rustyfiles\nTerminal=false\nX-GNOME-Autostart-enabled=true\n"
+            "[Desktop Entry]\nType=Application\nName=rustydesk\nExec={exec}\nIcon=rustydesk\nTerminal=false\nX-GNOME-Autostart-enabled=true\n"
         ))
     }
 
@@ -1097,7 +1097,7 @@ pub mod dialogs {
 
         #[test]
         fn a_path_goes_in_exec_quoted_and_escaped() {
-            assert_eq!(exec_arg(Path::new("/usr/bin/rustyfiles")).unwrap(), "\"/usr/bin/rustyfiles\"");
+            assert_eq!(exec_arg(Path::new("/usr/bin/rustydesk")).unwrap(), "\"/usr/bin/rustydesk\"");
             assert_eq!(exec_arg(Path::new("/home/u/My Apps/rusty files.AppImage")).unwrap(), "\"/home/u/My Apps/rusty files.AppImage\"");
             // `"`, `$` and `\` take a backslash, which is doubled again; `%` is doubled
             assert_eq!(exec_arg(Path::new("/a\"b$c\\d%e")).unwrap(), "\"/a\\\\\"b\\\\$c\\\\\\\\d%%e\"");
@@ -1106,8 +1106,8 @@ pub mod dialogs {
 
         #[test]
         fn the_entry_says_whether_it_starts_the_app() {
-            let entry = autostart_entry(Path::new("/opt/rustyfiles/rustyfiles")).unwrap();
-            assert!(entry.starts_with("[Desktop Entry]\n") && entry.contains("\nExec=\"/opt/rustyfiles/rustyfiles\"\n"));
+            let entry = autostart_entry(Path::new("/opt/rustydesk/rustydesk")).unwrap();
+            assert!(entry.starts_with("[Desktop Entry]\n") && entry.contains("\nExec=\"/opt/rustydesk/rustydesk\"\n"));
             assert!(autostart_is_on(&entry));
             assert!(!autostart_is_on(&entry.replace("X-GNOME-Autostart-enabled=true", "X-GNOME-Autostart-enabled=false")));
             assert!(!autostart_is_on(&format!("{entry}Hidden=true\n")));
@@ -3413,7 +3413,7 @@ pub mod git {
             CheckoutMode::Stash => {
                 let dirty = !git_text(root, &["status", "--porcelain"], "git status failed")?.trim().is_empty();
                 if dirty {
-                    git_text(root, &["stash", "push", "--include-untracked", "-m", "rustyfiles checkout"], "changes could not be stashed")?;
+                    git_text(root, &["stash", "push", "--include-untracked", "-m", "rustydesk checkout"], "changes could not be stashed")?;
                 }
                 if let Err(e) = switch_to(root, &target, false) {
                     if dirty {
@@ -4140,15 +4140,15 @@ pub mod handover {
     /// For the sockets of programs that never leave half-way (DirectLook, the dock's search): always admits.
     pub static OPEN: Gate = Gate::new();
 
-    /// Whether `RUSTYFILES_TRACE_HANDOVER` is on, as on Windows; the steps then go to the log.
-    pub fn tracing() -> bool { std::env::var_os("RUSTYFILES_TRACE_HANDOVER").is_some() }
+    /// Whether `RUSTYDESK_TRACE_HANDOVER` is on, as on Windows; the steps then go to the log.
+    pub fn tracing() -> bool { std::env::var_os("RUSTYDESK_TRACE_HANDOVER").is_some() }
     pub fn trace(step: &str) {
         if tracing() {
             log::info!("handover: {step}");
         }
     }
 
-    // One running rustyfiles per user: a second launch hands its folder to the first through a Unix socket in
+    // One running rustydesk per user: a second launch hands its folder to the first through a Unix socket in
     // $XDG_RUNTIME_DIR and ends (the Windows side does this with a named pipe). A line goes over, a line ("ok" or
     // "no") comes back. Issue 2: without it every folder opened from another program was a new process.
     use std::io::{BufRead, BufReader, Write};
@@ -4215,7 +4215,7 @@ pub mod handover {
         fn drop(&mut self) { let _ = self.answer("ok\n"); }
     }
 
-    pub fn serve(on_message: impl Fn(String, Ack) + Send + Sync + 'static) { serve_with("rustyfiles", &GATE, on_message) }
+    pub fn serve(on_message: impl Fn(String, Ack) + Send + Sync + 'static) { serve_with("rustydesk", &GATE, on_message) }
     pub fn serve_with(app: &str, gate: &'static Gate, on_message: impl Fn(String, Ack) + Send + Sync + 'static) {
         // (a program that took no socket in `acquire_in`, such as the dock's search, makes it here)
         let Some(listener) = take_listener(app).or_else(|| listen(app)) else { return };
@@ -4268,15 +4268,15 @@ pub mod handover {
     /// Brings the running window forward: Wayland gives no program that right, Hyprland's own command does.
     fn raise_running() {
         if std::env::var_os("HYPRLAND_INSTANCE_SIGNATURE").is_some() {
-            let _ = std::process::Command::new("hyprctl").args(["dispatch", "focuswindow", "class:com.rustyfiles.linux"]).stdout(std::process::Stdio::null()).stderr(std::process::Stdio::null()).status();
+            let _ = std::process::Command::new("hyprctl").args(["dispatch", "focuswindow", "class:com.rustydesk.linux"]).stdout(std::process::Stdio::null()).stderr(std::process::Stdio::null()).status();
         }
     }
 
-    pub fn acquire(message: &str) -> Role { acquire_in("rustyfiles", message, &LIMITS) }
-    pub fn send_followup(message: &str) -> bool { send("rustyfiles", message, &LIMITS).unwrap_or(false) }
+    pub fn acquire(message: &str) -> Role { acquire_in("rustydesk", message, &LIMITS) }
+    pub fn send_followup(message: &str) -> bool { send("rustydesk", message, &LIMITS).unwrap_or(false) }
     pub fn acquire_in(app: &str, message: &str, lim: &Limits) -> Role {
         // A "no" is asked again for a moment: the running one may be between two states (a window closing, one being made). Going on
-        // at once made a second rustyfiles with a window of its own, which then lived on in the background (issue 2).
+        // at once made a second rustydesk with a window of its own, which then lived on in the background (issue 2).
         let mut answer = request(app, message, lim);
         let mut tries = 0;
         while matches!(answer, Ok(Some(false))) && tries < 6 {
@@ -4343,7 +4343,7 @@ pub mod handover {
             let dir = std::env::temp_dir().join(format!("rf-test-replaced-{}", std::process::id()));
             std::fs::create_dir_all(&dir).unwrap();
             // (what /proc/self/exe says before and after the file is replaced)
-            let (exe, gone) = (dir.join("rustyfiles"), dir.join("rustyfiles (deleted)"));
+            let (exe, gone) = (dir.join("rustydesk"), dir.join("rustydesk (deleted)"));
             assert!(!replaced(&gone), "uninstalled: nothing newer to leave to");
             std::fs::write(&exe, "new").unwrap();
             assert!(!replaced(&exe), "the same file is still there");
@@ -4762,7 +4762,7 @@ pub mod listing {
             let name = de.file_name();
             let link = de.file_type().map_or(false, |ft| ft.is_symlink());
             // On Unix `DirEntry::metadata()` calls `lstat` and never follows symlinks, so a symlink to a folder
-            // had `is_dir() == false` and opened via `xdg-open` instead of navigating inside rustyfiles. Follow
+            // had `is_dir() == false` and opened via `xdg-open` instead of navigating inside rustydesk. Follow
             // symlinks via `fs::metadata` (matching `stat_entry`) and fall back to `de.metadata()` for broken links.
             let Ok(meta) = (if link { std::fs::metadata(de.path()).or_else(|_| de.metadata()) } else { de.metadata() }) else { continue };
             batch.push(entry_from(&name, &meta, link));
@@ -5283,7 +5283,7 @@ pub mod openrules {
         #[test]
         fn a_program_that_is_not_there_is_reported() {
             // a program that does not exist is reported, not silently ignored (the caller then falls back to the default)
-            assert!(open_in("/nonexistent/rustyfiles-test-program", Path::new("/tmp/a.md")).is_err());
+            assert!(open_in("/nonexistent/rustydesk-test-program", Path::new("/tmp/a.md")).is_err());
         }
 
         #[test]
@@ -6291,7 +6291,7 @@ pub mod shell {
     }
 
     /// Starts `program` with `args` and answers at once. The child gets a process group of its own, so a Ctrl+C in the terminal
-    /// rustyfiles was started from does not close what it opened, and no handle to our terminal; a thread waits for it, so an
+    /// rustydesk was started from does not close what it opened, and no handle to our terminal; a thread waits for it, so an
     /// ended program is no zombie, and logs an exit that says it failed.
     pub(crate) fn spawn_detached<I, S>(program: &Path, args: I, dir: Option<&Path>) -> anyhow::Result<()>
     where
@@ -6794,13 +6794,13 @@ pub mod single_instance {
     pub struct Presence;
 
     pub fn session_id() -> u32 { 0 }
-    pub fn instance_name() -> String { "rustyfiles".into() }
+    pub fn instance_name() -> String { "rustydesk".into() }
     pub fn announce(_what: &str) -> Option<Presence> { Some(Presence) }
     pub fn is_announced(_what: &str) -> bool { false }
     pub fn wait_until_gone(_what: &str) -> bool { true }
     pub fn acquire(_message: &str) -> Role { Role::Primary(InstanceGuard) }
     // The other programs (DirectLook, the dock's search) talk over the same kind of socket as the file manager's own launches
-    // (`handover`): one per program and user in $XDG_RUNTIME_DIR, a line over and "ok" back. Issue 2: as stubs, Space in rustyfiles
+    // (`handover`): one per program and user in $XDG_RUNTIME_DIR, a line over and "ok" back. Issue 2: as stubs, Space in rustydesk
     // never reached DirectLook, and a second DirectLook started for every file.
 
     /// The first copy of `app` takes its socket; a later one hands `message` to it and is told to end.
@@ -6860,9 +6860,9 @@ pub mod single_instance {
     }
 
     /// Blocks until the process `pid` has ended. `false` at once when it cannot be watched (already gone, or not ours to wait for).
-    /// DirectLook waits here for the rustyfiles that started it (`look::app::watch_parent`). As a stub that returned `false` at
-    /// once, DirectLook took every start as "rustyfiles has ended": the one started in the background left right away, so the
-    /// first Space never found it ready, and it stayed behind as a zombie of rustyfiles.
+    /// DirectLook waits here for the rustydesk that started it (`look::app::watch_parent`). As a stub that returned `false` at
+    /// once, DirectLook took every start as "rustydesk has ended": the one started in the background left right away, so the
+    /// first Space never found it ready, and it stayed behind as a zombie of rustydesk.
     pub fn wait_for_process(pid: u32) -> bool {
         let Ok(pid) = libc::pid_t::try_from(pid) else { return false };
         // A pidfd (Linux 5.3) becomes readable when the process ends, with no polling and no risk of a reused pid.
@@ -7120,7 +7120,7 @@ pub mod toast_post {
 
     pub fn show(_app_id: &str, toast: &Toast<'_>, on_activate: impl Fn(String) + Send + Sync + 'static) -> anyhow::Result<()> {
         let mut cmd = Command::new("notify-send");
-        cmd.args(["--app-name=rustyfiles", "--icon=rustyfiles", "--print-id"]);
+        cmd.args(["--app-name=rustydesk", "--icon=rustydesk", "--print-id"]);
         // (one that asks stays until answered, as the Windows toast with scenario "reminder" does)
         cmd.arg(if toast.stays { "--expire-time=0" } else { "--expire-time=8000" });
         if let Some(id) = id_of(toast.tag) {

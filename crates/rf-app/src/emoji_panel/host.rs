@@ -583,7 +583,7 @@ pub(super) fn settings(generation: u64, cx: &mut App) {
     if current(generation, cx) && cx.global::<Session>().tab == Tab::Clipboard {
         let page = if clip_panel::status(cx) == clip_panel::Status::Unavailable { "dock/start" } else { "input/shortcuts" };
         cancel(cx);
-        crate::dock::actions::run_rustyfiles(vec![format!("--settings={page}")]);
+        crate::dock::actions::run_rustydesk(vec![format!("--settings={page}")]);
     }
 }
 

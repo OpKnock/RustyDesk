@@ -14,7 +14,7 @@ For the Microsoft Store edition, check for updates in the Store.
 
 Please report security problems **privately**, not in a public issue:
 
-- **GitHub:** [Report a vulnerability](https://github.com/gelenmedya/rustyfiles/security/advisories/new)
+- **GitHub:** [Report a vulnerability](https://github.com/OpKnock/RustyDesk/security/advisories/new)
   (the repository's private security advisories). This is the preferred way.
 
 Tell us what an attacker can do, on which version, and how to reproduce it (a proof of concept
@@ -32,7 +32,7 @@ connections on the local network. Reports about any of them are welcome.
 
 ## Scope
 
-In scope: the rustyfiles app for Windows and macOS, its Open / Save dialog component, the Dock and
+In scope: the rustydesk app for Windows and macOS, its Open / Save dialog component, the Dock and
 desktop, DirectLook, Ferry, the archive and copy engines, the updater, and the hyperdownload
 add-on. Out of scope: problems that need an attacker who already runs code as your user or as an
 administrator, and bugs in Windows or macOS themselves (report those to Microsoft or Apple).

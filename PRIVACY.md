@@ -1,6 +1,6 @@
 # Privacy policy
 
-rustyfiles has no telemetry, analytics, crash reporting or accounts. It keeps settings and local data on your PC.
+rustydesk has no telemetry, analytics, crash reporting or accounts. It keeps settings and local data on your PC.
 This can include logs and a cache of events from calendars you add. Some features make requests in the background.
 HyperSearch and Start's search read the bookmarks of Chrome and Edge to show them as results. They stay on your PC, and
 "Search Chrome and Edge bookmarks too" in Settings turns it off.
@@ -17,7 +17,7 @@ installing or operating it. The connections it can make are listed here, each wi
 | **Calendars in the Dock** | At startup and every 30 minutes when calendar addresses are configured | A request to each address you entered | Remove the addresses. Enter one per line to subscribe. |
 | **Web search** in HyperSearch | Only when you pick "Search the web" | Your search text, to the search engine you chose, in your browser | Do not pick a web result |
 | **Ferry** (files to your other computers) | Only when you turn Ferry on (off by default) | Device discovery and the files you send, on your local network only, directly between your devices | Leave Ferry off |
-| **Sharing a speed test result** (`rustyfiles.com`) | Only when you press Share or copy its link | Results, timestamp, versions and machine details such as processor, memory and disk for a short link. If that fails, the link itself carries the data. | Do not share it |
+| **Sharing a speed test result** (`RustyDesk`) | Only when you press Share or copy its link | Results, timestamp, versions and machine details such as processor, memory and disk for a short link. If that fails, the link itself carries the data. | Do not share it |
 | **Git** (fetch, pull, push) | Only when you press it | What Git itself sends to your repository's server | Do not press it |
 | **Links** (GitHub, the website, Discord, donations) | Only when you click them | Your browser opens the page | Do not click them |
 
@@ -33,8 +33,8 @@ When one of the connections above is used, that service's own privacy policy app
 
 ## Uninstalling
 
-rustyfiles is removed with Windows Settings › Apps › Installed apps › rustyfiles › Uninstall (or `scoop uninstall rustyfiles` for the
-Scoop copy). Your settings stay in `%APPDATA%\rustyfiles` until you delete that folder. Anything rustyfiles changed in
+rustydesk is removed with Windows Settings › Apps › Installed apps › rustydesk › Uninstall (or `scoop uninstall rustydesk` for the
+Scoop copy). Your settings stay in `%APPDATA%\rustydesk` until you delete that folder. Anything rustydesk changed in
 Windows on your request (default file manager, Open / Save dialogs, the Dock) is given back when you turn it off in Settings.
 
-Questions: open an issue at https://github.com/gelenmedya/rustyfiles/issues.
+Questions: open an issue at https://github.com/OpKnock/RustyDesk/issues.

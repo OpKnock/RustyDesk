@@ -1,4 +1,4 @@
-//! A theme chosen while rustyfiles is the Windows shell gets its wallpaper (issue 905). Windows' theme engine writes `CurrentTheme`
+//! A theme chosen while rustydesk is the Windows shell gets its wallpaper (issue 905). Windows' theme engine writes `CurrentTheme`
 //! and then asks Explorer for the picture; with no Explorer the picture never changed. Here `CurrentTheme` and
 //! `Explorer\Wallpapers\BackgroundType` are watched (registry notifications, no polling) and the theme's wallpaper is put on the
 //! desktop with `rf_win::desktop::themewall`. Its `[Slideshow]` list is rotated only while Windows reports slideshow mode (issue 5427).
@@ -170,7 +170,7 @@ fn random_seed() -> u64 {
     SystemTime::now().duration_since(UNIX_EPOCH).map(|d| d.as_nanos() as u64).unwrap_or(0)
 }
 
-/// Advances a theme slideshow while RustyFiles owns the shell (issue 5384).
+/// Advances a theme slideshow while RustyDesk owns the shell (issue 5384).
 /// `false` means the current theme has no slideshow definition.
 pub fn advance_slideshow() -> anyhow::Result<bool> {
     if super::live::current() != Some(ShellMode::Shell) {

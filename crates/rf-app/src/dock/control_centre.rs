@@ -148,10 +148,10 @@ fn mixer_slider_width(panel_width: f32) -> f32 {
 }
 
 /// A developer's switch, for a look at the panel of a machine that lacks something on a machine that has everything: the parts
-/// named in `RUSTYFILES_CC_WITHOUT` (a comma list of media, sound, brightness, wifi, bluetooth, network) are treated as not there.
+/// named in `RUSTYDESK_CC_WITHOUT` (a comma list of media, sound, brightness, wifi, bluetooth, network) are treated as not there.
 fn without(part: &str) -> bool {
     static NAMES: std::sync::OnceLock<Vec<String>> = std::sync::OnceLock::new();
-    NAMES.get_or_init(|| std::env::var("RUSTYFILES_CC_WITHOUT").map(|v| v.split(',').map(|s| s.trim().to_lowercase()).collect()).unwrap_or_default()).iter().any(|p| p == part)
+    NAMES.get_or_init(|| std::env::var("RUSTYDESK_CC_WITHOUT").map(|v| v.split(',').map(|s| s.trim().to_lowercase()).collect()).unwrap_or_default()).iter().any(|p| p == part)
 }
 
 /// Whether a part of the panel is hidden: by the user (Settings > Dock: `dock_cc_hidden`, the names of `cc_model::PARTS` and of the
@@ -1288,7 +1288,7 @@ impl CcView {
         }
         self.closing = true;
         // The card that chooses what this panel shows stands on the right island page (issue 3067). The general Dock page does not hold it.
-        super::actions::run_rustyfiles(vec!["--settings=dock/tray".to_string()]);
+        super::actions::run_rustydesk(vec!["--settings=dock/tray".to_string()]);
         cx.defer(|cx| super::panel::close(CloseCause::Chosen, cx));
     }
 
@@ -2631,7 +2631,7 @@ impl CcView {
         cx: &mut Context<Self>,
     ) -> AnyElement {
         let (state, quick) = (self.quick_state(), self.quick_now(cx));
-        // (where rustyfiles is the shell there is no Explorer, and nothing that would answer Win+A)
+        // (where rustydesk is the shell there is no Explorer, and nothing that would answer Win+A)
         let windows = self.windows_shell && cx.try_global::<crate::settings::Settings>().is_some_and(|s| s.dock_cc_windows_button);
         let (size, gap) = cc_model::bottom_buttons(quick.len() + 3 + usize::from(windows), (panel_width - 2.0 * cc_model::PAD).max(0.0));
         let mut left = h_flex().gap(px(gap)).items_center();

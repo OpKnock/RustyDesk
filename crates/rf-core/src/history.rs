@@ -25,6 +25,10 @@ pub enum Location {
     DiskUsage(PathBuf),
     /// HyperDownload's page: what is downloading and what was downloaded.
     Downloads,
+    /// RustyDesk AI: the chat assistant page (see `crates/rf-app/src/ai_view.rs`).
+    Ai,
+    /// Shell Tools: the WinRust companion page (see `crates/rf-app/src/shell_tools_view.rs`).
+    Tools,
     /// The "What's new" page a window shows once after an update (not saved in a session: it is only ever shown once).
     WhatsNew,
 }
@@ -62,9 +66,13 @@ impl Location {
                 Some(Location::RecycleBin)
             }
             // (HyperDownload's page, as a saved session names it)
-            "rustyfiles:downloads" => Some(Location::Downloads),
+            "rustydesk:downloads" => Some(Location::Downloads),
+            // RustyDesk AI's page
+            "rustydesk:ai" => Some(Location::Ai),
+            // Shell Tools' page
+            "rustydesk:tools" => Some(Location::Tools),
             // (the Settings page, as a saved session names it)
-            "rustyfiles:settings" => Some(Location::Settings),
+            "rustydesk:settings" => Some(Location::Settings),
             _ => None,
         }
     }
@@ -164,7 +172,7 @@ impl Location {
             },
             Location::Search { root, .. } => Some(Self::searched(root.clone())),
             Location::DiskUsage(p) => Some(Location::Path(p.clone())),
-            Location::RecycleBin | Location::Settings | Location::Tag(_) | Location::Library { .. } | Location::Downloads | Location::WhatsNew => {
+            Location::RecycleBin | Location::Settings | Location::Tag(_) | Location::Library { .. } | Location::Downloads | Location::Ai | Location::Tools | Location::WhatsNew => {
                 Some(Location::Home)
             }
             Location::Shell { parsing, .. } if Self::from_saved_search_file(Path::new(parsing)).is_some() => {
@@ -190,6 +198,8 @@ impl Location {
             Location::Shell { name, .. } => name.clone(),
             Location::DiskUsage(p) => crate::tr::tr("Disk kullanımı — {name}").replace("{name}", &display_name(p)),
             Location::Downloads => "HyperDownload".into(),
+            Location::Ai => "RustyDesk AI".into(),
+            Location::Tools => "Shell Tools".into(),
             Location::WhatsNew => "Yenilikler".into(),
             Location::Path(p) => display_name(p),
         }

@@ -1,4 +1,4 @@
-//! Settings > Eklentiler, the store: the add-ons rustyfiles can install (`addons.rs`), each with its version, licence and source, and Install,
+//! Settings > Eklentiler, the store: the add-ons rustydesk can install (`addons.rs`), each with its version, licence and source, and Install,
 //! Update and Remove. The list is read when the page is first shown (and with "Yeniden dene" after a failure); an install runs on a
 //! thread of its own and says how far it is.
 //!
@@ -630,7 +630,7 @@ fn details(info: &AddonInfo) -> Option<String> {
 fn details_for(info: &AddonInfo, lang: &str) -> Option<String> {
     let own = match info.id.as_str() {
         "hyperdrive" => Some(t!("hyperdrive, rclone kullanır. Bulut klasörlerini sekmelerde açabilir, aktarımları Durum Merkezi'nde izleyebilirsiniz. hyperdrive'ı kaldırsanız da hesaplarınız rclone yapılandırmasında kalır.")),
-        "hyperdownload" => Some(t!("Tarayıcının indirmelerini devralan indirme yöneticisi. Bir dosyayı birçok bağlantıya bölerek indirir; duraklatılan ya da kesilen indirme kaldığı yerden sürer. Torrent dosyalarını ve magnet bağlantılarını da indirir. İndirilenler rustyfiles'ın içinde, kendi sayfasında listelenir.")),
+        "hyperdownload" => Some(t!("Tarayıcının indirmelerini devralan indirme yöneticisi. Bir dosyayı birçok bağlantıya bölerek indirir; duraklatılan ya da kesilen indirme kaldığı yerden sürer. Torrent dosyalarını ve magnet bağlantılarını da indirir. İndirilenler rustydesk'ın içinde, kendi sayfasında listelenir.")),
         "hypertask" => Some(t!("Windows Görev Yöneticisi'nin yerine geçebilen görev yöneticisi: çalışan işlemleri ve hizmetleri listeler; işlemci, bellek, disk, ağ ve ekran kartı kullanımını gösterir.")),
         "inalterm" => Some(t!("Bir terminal: panelleri bölünebilir, yanında bir dosya ağacı vardır; HyperGlass zeminini ve Zed temalarını kullanır.")),
         _ => None,
@@ -651,7 +651,7 @@ fn usage_for(info: &AddonInfo, lang: &str) -> Option<String> {
         "hyperdrive" => Some(t!("Kurulumdan sonra aşağıdaki “hyperdrive hesaplarını göster” seçeneğini açın. Bir hesap ekleyip kenar çubuğundan seçin.")),
         "hyperdownload" => Some(t!("Kurulunca kenar çubuğuna hyperdownload satırı gelir; indirmeler orada görünür. Tarayıcıdan indirme alması için aşağıdaki tarayıcı uzantısını tarayıcınıza yükleyin. İndirme klasörünü ve sayfanın sekmede mi ayrı pencerede mi açılacağını aşağıdaki ayarlardan seçersiniz.")),
         "hypertask" => Some(t!("Aç düğmesiyle ya da Başlat menüsünden başlatılır; isterseniz masaüstüne kısayolu konur. Aşağıdaki ayar açıkken Dock'un sağ tık menüsündeki ve Başlat'taki Görev Yöneticisi de HyperTask'ı açar.")),
-        "inalterm" => Some(t!("Aç düğmesiyle ya da Başlat menüsünden başlatılır. Kuruluyken rustyfiles'ın terminal seçiminde de yer alır: \"Terminalde aç\" komutu klasörü inalterm'de açabilir.")),
+        "inalterm" => Some(t!("Aç düğmesiyle ya da Başlat menüsünden başlatılır. Kuruluyken rustydesk'ın terminal seçiminde de yer alır: \"Terminalde aç\" komutu klasörü inalterm'de açabilir.")),
         _ => None,
     };
     own.map(str::to_string).or_else(|| info.usage_for(lang).map(str::to_string)).filter(|t| !t.trim().is_empty())
@@ -851,8 +851,8 @@ pub fn update_waiting() -> Option<String> {
     WAITING.lock().ok()?.first().map(|i| format!("{} {}", i.name, i.version))
 }
 
-/// Starts the background checks for add-on updates. (A test copy with its own `RUSTYFILES_CONFIG_DIR` has its own add-ons there,
-/// so it checks and updates only those; `RUSTYFILES_ADDONS_MANIFEST` gives it a list of its own.)
+/// Starts the background checks for add-on updates. (A test copy with its own `RUSTYDESK_CONFIG_DIR` has its own add-ons there,
+/// so it checks and updates only those; `RUSTYDESK_ADDONS_MANIFEST` gives it a list of its own.)
 pub fn start_checks(cx: &mut App) {
     cx.spawn(async move |cx| {
         cx.background_executor().timer(std::time::Duration::from_secs(30)).await;
@@ -1054,13 +1054,13 @@ fn remove(id: String, cx: &mut App) {
     .detach();
 }
 
-/// Starts an add-on's program with rustyfiles' theme and language (it takes them for its first frame: HyperTask's README) and
+/// Starts an add-on's program with rustydesk' theme and language (it takes them for its first frame: HyperTask's README) and
 /// `extra`, off the interface thread.
 fn start_program(exe: std::path::PathBuf, extra: Option<&'static str>, cx: &mut App) {
     start_program_with(exe, extra.map(str::to_string).into_iter().collect(), cx)
 }
 
-/// An add-on's program with rustyfiles' theme, language and look, and `extra` arguments after them.
+/// An add-on's program with rustydesk' theme, language and look, and `extra` arguments after them.
 pub(crate) fn start_program_with(exe: std::path::PathBuf, extra: Vec<impl Into<std::ffi::OsString>>, cx: &mut App) {
     let s = cx.global::<crate::settings::Settings>();
     let theme = match s.theme {
@@ -1078,7 +1078,7 @@ pub(crate) fn start_program_with(exe: std::path::PathBuf, extra: Vec<impl Into<s
         let mut cmd = std::process::Command::new(&exe);
         cmd.args(&args);
         if let Some(look) = look {
-            cmd.env("RUSTYFILES_LOOK", look);
+            cmd.env("RUSTYDESK_LOOK", look);
         }
         if let Err(e) = cmd.spawn() {
             log::warn!("add-on: could not start {}: {e}", exe.display());
@@ -1373,7 +1373,7 @@ fn open_addon_page(id: &str, cx: &mut App) {
     }
 }
 
-/// Whether an add-on has settings of its own in rustyfiles (its card gets a "Settings" button).
+/// Whether an add-on has settings of its own in rustydesk (its card gets a "Settings" button).
 fn has_settings(id: &str) -> bool {
     id == crate::hyperdownload::ID || id == "hypertask" || id == crate::ctx_menu::INALTERM || id == "hypersnip" || (cfg!(windows) && id == "hyperdrive")
 }
@@ -1422,7 +1422,7 @@ fn set_hypersnip_tools(on: bool, cx: &mut App) {
     .detach();
 }
 
-/// The terminal rustyfiles should use once the add-on `id` is installed, when that changes it: inalterm becomes the terminal
+/// The terminal rustydesk should use once the add-on `id` is installed, when that changes it: inalterm becomes the terminal
 /// (the user, 2026-12-18: "let it be the default") unless another terminal was chosen by hand (`current` is not empty).
 fn terminal_after_install(id: &str, current: &str) -> Option<String> {
     (id == crate::ctx_menu::INALTERM && current.trim().is_empty()).then(|| crate::ctx_menu::INALTERM.to_string())
@@ -1505,8 +1505,8 @@ fn addon_settings(id: &str, info: Option<&AddonInfo>, p: &Palette, cx: &mut App)
                 out.push(card(
                     p,
                     L::PanelTop,
-                    t!("İndirilenler rustyfiles sekmesinde açılsın"),
-                    Some(t!("Kenar çubuğundaki hyperdownload satırı, hyperdownload'ın kendi penceresi yerine rustyfiles'ın sayfasını açar")),
+                    t!("İndirilenler rustydesk sekmesinde açılsın"),
+                    Some(t!("Kenar çubuğundaki hyperdownload satırı, hyperdownload'ın kendi penceresi yerine rustydesk'ın sayfasını açar")),
                     crate::settings_view::switch("hd-in-tab", p, in_tab, move |_, cx| crate::settings::update(cx, |s| s.hd_downloads_in_tab = !in_tab)),
                 ));
             }
@@ -1527,7 +1527,7 @@ fn addon_settings(id: &str, info: Option<&AddonInfo>, p: &Palette, cx: &mut App)
             out.push(card(
                 p,
                 L::SquareTerminal,
-                t!("rustyfiles'ın terminali inalterm olsun"),
+                t!("rustydesk'ın terminali inalterm olsun"),
                 Some(t!("Sağ tık menüsündeki \"Terminalde aç\" ve \"Terminalde yönetici olarak aç\" satırları, araç çubuğundaki terminal düğmesi ve kısayolu inalterm'i açar. Kapalıyken terminal kendiliğinden seçilir; başka bir terminali Ayarlar'daki terminal seçiminden belirleyebilirsiniz.")),
                 crate::settings_view::switch("addon-inalterm-default", p, on, move |_, cx| {
                     crate::settings::update(cx, |s| s.choose_terminal(if on { String::new() } else { crate::ctx_menu::INALTERM.to_string() }))
@@ -1540,7 +1540,7 @@ fn addon_settings(id: &str, info: Option<&AddonInfo>, p: &Palette, cx: &mut App)
                 p,
                 L::Scissors,
                 t!("Ekran alıntısını hypersnip alsın"),
-                Some(t!("Kontrol merkezindeki Ekran alıntısı düğmesi, rustyfiles --snip ve rustyfiles Explorer'ın yerine çalışırken Win+Shift+S, rustyfiles'ın kendi alıntısı yerine hypersnip'i açar. Explorer çalışırken Win+Shift+S Windows'undur; hypersnip'in kendi ayarlarından başka bir kısayol seçebilirsiniz.")),
+                Some(t!("Kontrol merkezindeki Ekran alıntısı düğmesi, rustydesk --snip ve rustydesk Explorer'ın yerine çalışırken Win+Shift+S, rustydesk'ın kendi alıntısı yerine hypersnip'i açar. Explorer çalışırken Win+Shift+S Windows'undur; hypersnip'in kendi ayarlarından başka bir kısayol seçebilirsiniz.")),
                 crate::settings_view::switch("addon-hypersnip-snip", p, snip, move |_, cx| crate::settings::update(cx, |s| s.hypersnip_snip = !snip)),
             ));
             // (the same switch as the pen button on hypersnip's toolbar: its setting "Copy as soon as a region is drawn", turned around)
@@ -1581,13 +1581,13 @@ fn addon_settings(id: &str, info: Option<&AddonInfo>, p: &Palette, cx: &mut App)
                     crate::settings_view::switch("addon-hypertask-dock", p, on, move |_, cx| crate::settings::update(cx, |s| s.dock_hypertask = !on)),
                 ));
             }
-            // (no administrator right and no registry change: rustyfiles' own keyboard layer catches the keys, so it works while rustyfiles runs)
+            // (no administrator right and no registry change: rustydesk' own keyboard layer catches the keys, so it works while rustydesk runs)
             let key_on = cx.global::<crate::settings::Settings>().hypertask_key;
             out.push(card(
                 p,
                 L::Keyboard,
                 t!("Ctrl+Shift+Esc HyperTask'i açsın"),
-                Some(t!("Ctrl+Shift+Esc tuşlarına basınca Windows'un Görev Yöneticisi yerine HyperTask açılır. Yönetici izni ya da kayıt defteri değişikliği gerekmez; rustyfiles çalışırken geçerlidir. HyperTask kurulu değilse ya da açılamazsa Windows'un Görev Yöneticisi açılır.")),
+                Some(t!("Ctrl+Shift+Esc tuşlarına basınca Windows'un Görev Yöneticisi yerine HyperTask açılır. Yönetici izni ya da kayıt defteri değişikliği gerekmez; rustydesk çalışırken geçerlidir. HyperTask kurulu değilse ya da açılamazsa Windows'un Görev Yöneticisi açılır.")),
                 crate::settings_view::switch("addon-hypertask-key", p, key_on, move |_, cx| crate::settings::update(cx, |s| s.hypertask_key = !key_on)),
             ));
         }
@@ -1656,10 +1656,10 @@ pub(crate) fn pill(p: &Palette, icon: Option<L>, text: impl Into<SharedString>, 
         .into_any_element()
 }
 
-/// The maker's badge: "rustyfiles" (accent) or "Community · author" (neutral).
+/// The maker's badge: "rustydesk" (accent) or "Community · author" (neutral).
 pub(crate) fn maker_badge(p: &Palette, maker: addons::Maker, author: Option<&str>) -> AnyElement {
     match maker {
-        addons::Maker::Rustyfiles => pill(p, Some(L::BadgeCheck), "rustyfiles", true),
+        addons::Maker::RustyDesk => pill(p, Some(L::BadgeCheck), "rustydesk", true),
         addons::Maker::Community => {
             let who = author.map(str::trim).filter(|a| !a.is_empty());
             let text = match who {
@@ -2076,7 +2076,7 @@ fn addon_row(info: &AddonInfo, p: &Palette, cx: &mut App) -> AnyElement {
                 .text_xs()
                 .text_color(p.text_secondary)
                 .child(Icon::new(L::ShieldAlert).size(px(13.)).text_color(p.text_tertiary))
-                .child(div().flex_1().min_w_0().child(t!("Bu eklentiyi rustyfiles değil, yazarı yapıyor. İndirilen dosya listedeki sürümle karşılaştırılır; ama eklenti her program gibi sizin yetkilerinizle çalışır. Yalnızca yazarına güveniyorsanız kurun."))),
+                .child(div().flex_1().min_w_0().child(t!("Bu eklentiyi rustydesk değil, yazarı yapıyor. İndirilen dosya listedeki sürümle karşılaştırılır; ama eklenti her program gibi sizin yetkilerinizle çalışır. Yalnızca yazarına güveniyorsanız kurun."))),
         );
     }
     body = body.child(meta).child(div().pt_1().child(footer));
@@ -2405,7 +2405,7 @@ fn start_menu_card(p: &Palette, cx: &mut App) -> AnyElement {
         p,
         L::Menu,
         t!("Eklentiler Başlat menüsünde"),
-        Some(t!("Kendi penceresi olan eklentilerin Başlat menüsünde bir kısayolu olur ve güncellemeden sonra yeni sürümü açar. Kapatınca rustyfiles'ın oraya koyduğu kısayollar kaldırılır; kendi yaptıkların kalır.")),
+        Some(t!("Kendi penceresi olan eklentilerin Başlat menüsünde bir kısayolu olur ve güncellemeden sonra yeni sürümü açar. Kapatınca rustydesk'ın oraya koyduğu kısayollar kaldırılır; kendi yaptıkların kalır.")),
         crate::settings_view::switch("addons-in-start", p, on, move |_, cx| {
             crate::settings::update(cx, |s| s.addons_in_start = !on);
             cx.background_spawn(async move { addons::sync_start_entries_with(!on) }).detach();
@@ -2439,7 +2439,7 @@ fn store(p: &Palette, cx: &mut App) -> Vec<AnyElement> {
         v_flex()
             .pb_1()
             // (the page's title, "Eklenti mağazası", is the Settings shell's own)
-            .child(div().max_w(px(640.)).text_sm().text_color(p.text_secondary).child(t!("Eklentiler rustyfiles'a ayrı programlar olarak eklenir: yalnızca siz kurunca indirilir, rustyfiles'ın listesindeki parmak iziyle (SHA-256) denetlenir ve istediğiniz zaman kaldırılır.")))
+            .child(div().max_w(px(640.)).text_sm().text_color(p.text_secondary).child(t!("Eklentiler rustydesk'a ayrı programlar olarak eklenir: yalnızca siz kurunca indirilir, rustydesk'ın listesindeki parmak iziyle (SHA-256) denetlenir ve istediğiniz zaman kaldırılır.")))
             .into_any_element(),
         auto_update_card(p, cx),
         start_menu_card(p, cx),
@@ -2625,8 +2625,8 @@ mod tests {
         let info = list.addons.iter().find(|i| i.id == "hyperdrive").unwrap();
         assert_eq!(info.name, "hyperdrive");
         assert_eq!(info.license, "MIT");
-        // (rustyfiles' own add-on: rclone is the program it downloads and runs)
-        assert_eq!(info.maker(), crate::addons::Maker::Rustyfiles);
+        // (rustydesk' own add-on: rclone is the program it downloads and runs)
+        assert_eq!(info.maker(), crate::addons::Maker::RustyDesk);
         assert!(info.file().is_some());
         // (rclone.org's own zip: 1.3.4-beta.2 reads this list too and knows only that layout, see addons::package_layout)
         for (arch, cpu) in [("x64", "amd64"), ("arm64", "arm64")] {

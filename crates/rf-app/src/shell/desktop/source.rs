@@ -284,7 +284,7 @@ pub fn load(args: &PreviewArgs, visibility: Visibility, config_dir: Option<PathB
         Mode::Scratch(d) => Some(d.as_path()),
         Mode::Real => None,
     };
-    let layout_path = config_dir.unwrap_or_else(|| std::env::temp_dir().join("rustyfiles")).join(layout_file_name(scratch_dir));
+    let layout_path = config_dir.unwrap_or_else(|| std::env::temp_dir().join("rustydesk")).join(layout_file_name(scratch_dir));
     let (mut store, outcome) = Store::load(&layout_path);
     with_windows_grid(&mut store);
     store.name_monitors(&mut specs);

@@ -11,7 +11,7 @@ set -euo pipefail
 : "${CARGO_PROFILE_TEST_DEBUG:=0}"
 export CARGO_BUILD_JOBS CARGO_INCREMENTAL CARGO_PROFILE_DEV_DEBUG CARGO_PROFILE_TEST_DEBUG
 
-lock="${TMPDIR:-/tmp}/rustyfiles-cargo-guard.lock"
+lock="${TMPDIR:-/tmp}/rustydesk-cargo-guard.lock"
 if command -v flock >/dev/null 2>&1; then
     exec flock "$lock" nice -n 10 cargo "$@"
 fi

@@ -3,7 +3,7 @@
 //! WHY. Every program's `SHAddToRecentDocs` posts the file to the shell's desktop window, and Explorer writes the shortcut. In shell mode
 //! that window belongs to Windows' ShellAppRuntime, which writes nothing, so a file saved from a program with Windows' dialog never
 //! reached Home's Recent. The dialog also keeps a list of its own, `ComDlg32\OpenSavePidlMRU` (one key per file type), and it writes that
-//! one inside the program, with or without Explorer. That list is watched here. Programs that get rustyfiles' dialog are not in it: the
+//! one inside the program, with or without Explorer. That list is watched here. Programs that get rustydesk' dialog are not in it: the
 //! picker notes their files itself.
 //!
 //! COST. One thread that waits on the registry; nothing is read until a dialog is answered. Only the newest entry of a file type is read,

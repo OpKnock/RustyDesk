@@ -464,7 +464,7 @@ impl MenuView {
             None if on_disk => rf_win::dock::winmove::targets(&rf_win::dock::winmove::screens(), None),
             None => Vec::new(),
         };
-        // rustyfiles' Start: the app's pin there too, when Start is ours and the app is in its "All apps" (issue 174)
+        // rustydesk' Start: the app's pin there too, when Start is ours and the app is in its "All apps" (issue 174)
         let fixed = model::with_start_row(fixed, super::start::dock_pin_state(&app, cx));
         let is_recent = !app.pinned && windows.is_empty() && super::recent_apps::contains(&app.key);
         let fixed = model::with_recent_row(fixed, is_recent);
@@ -639,7 +639,7 @@ impl MenuView {
             RowId::Fixed(Fixed::OpenLocation) => {
                 if let Some(file) = a.app.launch.as_ref().and_then(|l| l.file()).map(|p| p.to_path_buf()) {
                     // (reading a shortcut asks the shell: not on the UI thread)
-                    std::thread::spawn(move || super::actions::run_rustyfiles(super::actions::show_in_folder_args(&location_of(&file))));
+                    std::thread::spawn(move || super::actions::run_rustydesk(super::actions::show_in_folder_args(&location_of(&file))));
                 }
             }
             RowId::Fixed(Fixed::Properties) => {

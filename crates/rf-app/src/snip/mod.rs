@@ -5,7 +5,7 @@
 //! HOW TO START IT
 //! * Win+Shift+S, through the key layer (`shell/keylayer.rs`), only while Explorer is not the shell;
 //! * the "Ekran alıntısı" button of the dock's control centre;
-//! * `rustyfiles.exe --snip`: the running dock, or the running rustyfiles without a dock, is asked for the snip and the new process
+//! * `rustydesk.exe --snip`: the running dock, or the running rustydesk without a dock, is asked for the snip and the new process
 //!   ends at once ([`hand_over`], issue 2810).
 //!   With none running it is a process of its own that does only this and ends when it is over ([`run_standalone`]); it needs neither
 //!   the dock nor the key layer.
@@ -61,7 +61,7 @@ use notice::NoticeView;
 use overlay::OverlayView;
 use toolbar::ToolbarView;
 
-/// `rustyfiles.exe --snip`.
+/// `rustydesk.exe --snip`.
 pub const ARG: &str = "--snip";
 
 /// Whether the first command-line argument asks for the standalone snip.
@@ -131,13 +131,13 @@ fn work_end(cx: &mut App) {
     ended(cx);
 }
 
-/// `--snip` while rustyfiles runs (issue 2810): the running one is asked for the snip over its pipe and this process ends, so a snip
+/// `--snip` while rustydesk runs (issue 2810): the running one is asked for the snip over its pipe and this process ends, so a snip
 /// from a hotkey tool comes as fast as from the dock's own button (a new process has the program, its settings and the graphics
 /// devices to load first). False when nobody answers (none runs, or it runs as administrator and this one does not): this process
 /// takes the snip itself, as before. Called before anything else of the start-up.
 pub fn hand_over() -> bool {
     // (a copy started for a test never hands over)
-    if std::env::var_os("RUSTYFILES_MULTI_INSTANCE").is_some() {
+    if std::env::var_os("RUSTYDESK_MULTI_INSTANCE").is_some() {
         return false;
     }
     // the dock first: its own panels stay open while a snip of its own is up, so they can be in the picture (see `active`); then the
@@ -244,7 +244,7 @@ pub fn start(cx: &mut App) {
 fn hand_to_hypersnip() -> bool {
     let Some(exe) = crate::addons::program(HYPERSNIP_ADDON) else {
         // (a warning, not a note: the switch is on, so the user expects HyperSnip, and the log must say why the built-in came)
-        log::warn!("snip: HyperSnip is not installed where rustyfiles looks ({:?}), the built-in snip runs", crate::addons::root());
+        log::warn!("snip: HyperSnip is not installed where rustydesk looks ({:?}), the built-in snip runs", crate::addons::root());
         return false;
     };
     match std::process::Command::new(&exe).arg("--snip").spawn() {
@@ -628,10 +628,10 @@ fn close_notice(cx: &mut App) {
 pub fn settings_cards(p: &crate::theme::Palette, s: &Settings) -> Vec<AnyElement> {
     use rf_ui::IconName as L;
     vec![
-        crate::settings_view::section(p, t!("Ekran alıntısı (rustyfiles'ın kendi)")),
+        crate::settings_view::section(p, t!("Ekran alıntısı (rustydesk'ın kendi)")),
         // (when the key starts it, once for the group, not inside the first card's line: keylayer.rs `combos_wanted` takes
         // Win+Shift+S only in shell mode, design 2.4, F8)
-        crate::settings_spec::note_line(p, t!("Win+Shift+S onu yalnızca rustyfiles Windows kabuğuyken başlatır; öbür durumda denetim merkezindeki düğmeyi ya da rustyfiles.exe --snip'i kullanın."), false).into_any_element(),
+        crate::settings_spec::note_line(p, t!("Win+Shift+S onu yalnızca rustydesk Windows kabuğuyken başlatır; öbür durumda denetim merkezindeki düğmeyi ya da rustydesk.exe --snip'i kullanın."), false).into_any_element(),
         crate::settings_view::card(
             p,
             L::Scissors,

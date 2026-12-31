@@ -306,7 +306,7 @@ fn hover_media_cache() -> &'static parking_lot::Mutex<HoverMediaMap> {
 /// WHY (issue 3413, 1.2.2: five PNGs of 16 to 512 px exported again from Illustrator under the same names showed each other's
 /// sizes in the hover card, with the right names). The details were kept by the path alone and never read again, so a file
 /// replaced under its name showed the picture size, the duration or the page count of the file that had been there before,
-/// until rustyfiles was restarted.
+/// until rustydesk was restarted.
 fn hover_media_kept(map: &HoverMediaMap, path: &Path, stamp: HoverStamp) -> Option<Arc<HoverMedia>> {
     map.get(path).filter(|(read_for, _)| *read_for == stamp).map(|(_, media)| media.clone())
 }
@@ -1920,7 +1920,7 @@ enum Msg {
 /// The step a search is on.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub(crate) enum SearchStage {
-    /// rustyfiles' own name index.
+    /// rustydesk' own name index.
     Index,
     /// Windows Search (names and contents) is asked.
     Windows,
@@ -2457,7 +2457,7 @@ pub struct FolderView {
     /// Tagged paths → (order, name) of their first tag, as of the last grouping by tag.
     tag_snap: Arc<std::collections::HashMap<PathBuf, (u32, String)>>,
     /// The folders of this listing that have Windows tags (from their `desktop.ini`), with the first of them: what Group by Tag uses
-    /// for a folder without a tag of rustyfiles' own (issue 655). Read off the UI thread when grouping by tag.
+    /// for a folder without a tag of rustydesk' own (issue 655). Read off the UI thread when grouping by tag.
     win_tags: Arc<std::collections::HashMap<PathBuf, String>>,
     /// Details rows (headers + items) when grouping; empty = identity with `visible`.
     rows: Vec<Row>,
@@ -2708,6 +2708,12 @@ pub struct FolderView {
     disk_usage: Option<Entity<crate::disk_usage::DiskUsageView>>,
     /// HyperDownload's page, while this view shows it.
     pub(crate) downloads: Option<Entity<crate::downloads_view::DownloadsView>>,
+    /// RustyDesk AI's page, while this view shows it.
+    pub(crate) ai: Option<Entity<crate::ai_view::AiView>>,
+    /// The folder RustyDesk AI works on (the folder the tab showed before opening the page).
+    ai_folder: Option<PathBuf>,
+    /// Shell Tools' page, while this view shows it.
+    tools: Option<Entity<crate::shell_tools_view::ShellToolsView>>,
     /// Git status of the repository containing this folder (if any).
     pub git: Option<Arc<rf_win::git::GitStatus>>,
     /// Last commit per child of the current folder (commit columns), keyed by name.
@@ -3268,6 +3274,9 @@ impl FolderView {
             _bin_sub: None,
             disk_usage: None,
             downloads: None,
+            ai: None,
+            ai_folder: None,
+            tools: None,
             git: None,
             git_commits: None,
             column_cache: Default::default(),
@@ -3370,6 +3379,8 @@ impl FolderView {
             Location::Shell { .. } => L::Usb,
             Location::DiskUsage(_) => L::ChartPie,
             Location::Downloads => L::ArrowDownToLine,
+            Location::Ai => L::Sparkles,
+            Location::Tools => L::Cog,
             Location::WhatsNew => L::Sparkles,
             Location::Path(p) if rf_core::hyperdrive::is_cloud(p) => L::Cloud,
             Location::Path(p) if rf_win::network::server_root(p).is_some() => L::Server,
@@ -3484,13 +3495,21 @@ impl FolderView {
                 let _ = other.update(cx, |v, cx| v.navigate(there, cx));
             });
         }
+        // The AI page works on the folder the tab was showing when it was opened.
+        if matches!(to, Location::Ai) {
+            self.ai_folder = match self.location() {
+                Location::Path(p) => Some(p.clone()),
+                _ => None,
+            };
+            self.ai = None;
+        }
         let anim_kind = crate::nav_anim::classify_navigation(self.location(), &to);
         self.remember_scroll();
         if to == Location::RecycleBin {
             self.recycle = None; // fresh listing each visit
             self._bin_sub = None;
         }
-        // an archive browsed here: Windows' default app for archives can be rustyfiles too (a tip, once; suggest.rs)
+        // an archive browsed here: Windows' default app for archives can be rustydesk too (a tip, once; suggest.rs)
         if let Location::Path(path) = &to {
             if !rf_core::hyperdrive::is_cloud(path) && crate::archive_view::may_be_archive_name(path) {
                 crate::suggest::wanted(crate::suggest::Tip::Archives, cx);
@@ -4623,7 +4642,7 @@ impl FolderView {
             return None;
         }
         let e = self.entries.get(ei as usize)?;
-        // links are left out: rustyfiles draws their arrow itself
+        // links are left out: rustydesk draws their arrow itself
         if !e.link && !self.overlay_asked.contains(&e.name) {
             let name = e.name.clone();
             self.overlay_again.asking(e, Instant::now(), now_ms());
@@ -5110,7 +5129,7 @@ impl FolderView {
     }
 
     pub(crate) fn selected_is_single_dir(&self) -> bool {
-        // (Home's recent item, with rustyfiles' menu on it; and a selection left over where the rows are gone is read with `get`,
+        // (Home's recent item, with rustydesk' menu on it; and a selection left over where the rows are gone is read with `get`,
         // not by index)
         if let Some(p) = self.home_target() {
             return p.is_dir();
@@ -5192,7 +5211,7 @@ impl FolderView {
         self.soft_reload(cx);
     }
 
-    /// Settings › "rustyfiles' menu on Recent items" (issue 594): on Home, the recent item a click or a right click selected stands
+    /// Settings › "rustydesk' menu on Recent items" (issue 594): on Home, the recent item a click or a right click selected stands
     /// for the selection, so that the menu's commands (open, delete, copy, cut, properties, Windows' own) act on it. (Not "only with
     /// nothing selected": Home has no rows of its own, so a selection there is one left over from the folder before.)
     pub(crate) fn home_target(&self) -> Option<PathBuf> {
@@ -10313,7 +10332,7 @@ impl FolderView {
         // Settings → "tc_keys", Total Commander's keys: Space marks or unmarks the item under the cursor (it stays), * marks all or
         // none, F3 is the preview (Space's, upstream). The list has the keyboard here, so a text box never gets these; a name being
         // typed ahead keeps its Space.
-        let tc_list = self.tc_on && !matches!(self.location(), Location::Home | Location::Settings | Location::DiskUsage(_) | Location::Downloads | Location::WhatsNew);
+        let tc_list = self.tc_on && !matches!(self.location(), Location::Home | Location::Settings | Location::DiskUsage(_) | Location::Downloads | Location::Ai | Location::Tools | Location::WhatsNew);
         if tc_list && self.renaming.is_none() && !m.control && !m.alt && !m.platform {
             let typing = !self.typeahead.0.is_empty() && now.duration_since(self.typeahead.1) <= std::time::Duration::from_millis(900);
             let star = ev.keystroke.key_char.as_deref() == Some("*");
@@ -11110,7 +11129,7 @@ impl FolderView {
             }
             LocationWay::NewTab => cx.emit(FolderEvent::OpenInNewTabSelecting(loc, name)),
             // (a window of its own with the file selected: what a second launch with Explorer's `/select,` gives)
-            LocationWay::NewWindow => crate::dock::actions::run_rustyfiles(crate::dock::actions::show_in_folder_args(target)),
+            LocationWay::NewWindow => crate::dock::actions::run_rustydesk(crate::dock::actions::show_in_folder_args(target)),
         }
     }
 
@@ -11279,7 +11298,7 @@ impl FolderView {
         let handle = match self.location() {
             // (the What's new page scrolls with the same handle: only the shown page's tab draws it)
             Location::Settings | Location::WhatsNew => self.settings_scroll.clone(),
-            Location::Home | Location::DiskUsage(_) | Location::Downloads | Location::RecycleBin => return,
+            Location::Home | Location::DiskUsage(_) | Location::Downloads | Location::Ai | Location::Tools | Location::RecycleBin => return,
             _ if self.view_mode == ViewMode::Columns => return,
             _ => self.scroll.0.borrow().base_handle.clone(),
         };
@@ -11981,7 +12000,7 @@ impl FolderView {
     pub fn open_selected(&mut self, cx: &mut Context<Self>) {
         // (Enter: the file may be the one that plays under the pointer)
         crate::sound_tiles::stop(cx);
-        // Home's recent item, from rustyfiles' menu on it
+        // Home's recent item, from rustydesk' menu on it
         if let Some(path) = self.home_target() {
             // (a pinned network address is no path to look at: `navigate` connects its share, issue 6358)
             if crate::workspace::network_pin::opens_as_folder(&path) {
@@ -14864,7 +14883,7 @@ impl FolderView {
                             this.home_selected = Some(target.clone());
                             this.home_tile = None;
                             cx.notify();
-                            // Settings › "rustyfiles' menu on Recent items" (issue 594): its own menu, as on any item of a folder
+                            // Settings › "rustydesk' menu on Recent items" (issue 594): its own menu, as on any item of a folder
                             if crate::settings::home_recent_own_menu() {
                                 this.show_context_menu(false, window, cx);
                                 return;
@@ -15087,7 +15106,7 @@ impl FolderView {
                     .p_6()
                     .gap_4()
                     .when(!self.picking, |d| d.children(crate::suggest::invitation(p, now_ms, cx)))
-                    // what makes the most of rustyfiles, until closed (suggest.rs)
+                    // what makes the most of rustydesk, until closed (suggest.rs)
                     .when(crate::suggest::quick_setup_shown(cx), |d| d.child(crate::suggest::quick_setup(p, avail, cx)).child(div().h_2()))
                     .when(shown("quick"), |d| d.child(section(t!("Hızlı Erişim"))).child(pinned_grid).child(div().h_2()))
                     .children(drive_sections)
@@ -17226,7 +17245,7 @@ mod opens_as_folder_tests {
 }
 
 /// [`open_in_background`] for a file that may be a saved search or shortcut to a folder: that place is handed to `folder`
-/// (to open it in rustyfiles, as a folder would be), anything else goes to the shell as before. The link is read off the UI thread.
+/// (to open it in rustydesk, as a folder would be), anything else goes to the shell as before. The link is read off the UI thread.
 pub(crate) fn open_file_or_link(path: PathBuf, cx: &mut App, folder: impl FnOnce(Location, &mut App) + 'static) {
     if let Some(loc) = Location::from_saved_search_file(&path) {
         return folder(loc, cx);
@@ -17252,7 +17271,7 @@ fn remote_open_dir(url: &std::path::Path) -> PathBuf {
     let folder = url.parent().map(|p| p.to_string_lossy().replace('\\', "/")).unwrap_or_default();
     // FNV-1a: the same folder gets the same name in every run, and the address (which can hold an FTP password) is not written out
     let hash = folder.bytes().fold(0xcbf2_9ce4_8422_2325u64, |h, b| (h ^ u64::from(b)).wrapping_mul(0x0100_0000_01b3));
-    std::env::temp_dir().join("rustyfiles-ftp").join(format!("{hash:016x}"))
+    std::env::temp_dir().join("rustydesk-ftp").join(format!("{hash:016x}"))
 }
 
 pub(crate) fn open_in_background(path: PathBuf, cx: &mut App) {
@@ -17422,6 +17441,29 @@ impl Render for FolderView {
                     }
                 };
                 self.wrap_nav_anim(div().size_full().child(dv).into_any_element(), true)
+            }
+            Location::Ai => {
+                let av = match &self.ai {
+                    Some(av) => av.clone(),
+                    None => {
+                        let folder = self.ai_folder.clone();
+                        let av = cx.new(|cx| crate::ai_view::AiView::new(folder, window, cx));
+                        self.ai = Some(av.clone());
+                        av
+                    }
+                };
+                self.wrap_nav_anim(div().size_full().child(av).into_any_element(), true)
+            }
+            Location::Tools => {
+                let tv = match &self.tools {
+                    Some(tv) => tv.clone(),
+                    None => {
+                        let tv = cx.new(crate::shell_tools_view::ShellToolsView::new);
+                        self.tools = Some(tv.clone());
+                        tv
+                    }
+                };
+                self.wrap_nav_anim(div().size_full().child(tv).into_any_element(), true)
             }
             Location::WhatsNew => {
                 // (no slide of the tab's content on top: the page enters by itself, a stagger of its parts)
@@ -17916,10 +17958,10 @@ fn autoscroll_layer(anchor: Point<Pixels>, p: &Palette, cx: &mut Context<FolderV
         .into_any_element()
 }
 
-/// `RUSTYFILES_TRACE_LIVE=1`: log listing and live-update timings (benchmarks).
+/// `RUSTYDESK_TRACE_LIVE=1`: log listing and live-update timings (benchmarks).
 fn trace_live() -> bool {
     static ON: std::sync::OnceLock<bool> = std::sync::OnceLock::new();
-    *ON.get_or_init(|| std::env::var_os("RUSTYFILES_TRACE_LIVE").is_some())
+    *ON.get_or_init(|| std::env::var_os("RUSTYDESK_TRACE_LIVE").is_some())
 }
 
 /// What the first click of a possible double click was made on: the listing it was made in (`FolderView::load_serial`) and the
@@ -20577,7 +20619,7 @@ mod remote_open_dir_tests {
         assert_ne!(a, remote_open_dir(Path::new("sftp://me@h/srv/b/notes.txt")), "another folder");
         assert_ne!(a, remote_open_dir(Path::new("sftp://me@other/srv/a/notes.txt")), "another server");
         assert_ne!(remote_open_dir(Path::new("sftp://me@h/x.txt")), remote_open_dir(Path::new("sftp://me@g/x.txt")), "two servers' roots");
-        assert!(a.starts_with(std::env::temp_dir().join("rustyfiles-ftp")));
+        assert!(a.starts_with(std::env::temp_dir().join("rustydesk-ftp")));
         let ftp = remote_open_dir(Path::new("ftp://user:secret@h/a/notes.txt"));
         assert!(!ftp.to_string_lossy().contains("secret"), "a password in the address is not written out");
     }

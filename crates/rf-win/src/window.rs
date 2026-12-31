@@ -98,7 +98,7 @@ pub fn is_minimized(hwnd: isize) -> bool {
 
 // The Dock is another process. The program name alone would let a File Explorer click restore
 // an Open/Save dialog or a download window. This property goes away with the window (6700).
-const FILE_MANAGER: windows::core::PCWSTR = windows::core::w!("rustyfiles.FileManager");
+const FILE_MANAGER: windows::core::PCWSTR = windows::core::w!("rustydesk.FileManager");
 
 pub fn mark_file_manager(hwnd: isize) {
     use windows::Win32::Foundation::HANDLE;
@@ -132,7 +132,7 @@ pub fn set_min_size(hwnd: isize, size: Option<(u16, u16)>) {
     use windows::Win32::Foundation::HANDLE;
     use windows::Win32::UI::WindowsAndMessaging::{RemovePropW, SetPropW};
     let h = HWND(hwnd as *mut _);
-    let name = windows::core::w!("rustyfiles.MinSize");
+    let name = windows::core::w!("rustydesk.MinSize");
     unsafe {
         match size {
             Some((w, hh)) => {
@@ -963,7 +963,7 @@ mod hide_tests {
     #[test]
     fn hide_takes_a_window_off_screen_without_sending_move_or_size() {
         let inst = unsafe { GetModuleHandleW(None) }.unwrap();
-        let class = w!("rustyfiles-hide-test-win");
+        let class = w!("rustydesk-hide-test-win");
         let wc = WNDCLASSW { lpfnWndProc: Some(wndproc), hInstance: inst.into(), lpszClassName: class, ..Default::default() };
         unsafe { RegisterClassW(&wc) };
 
@@ -1030,7 +1030,7 @@ mod draw_cloaked_tests {
     #[test]
     fn a_click_through_panel_is_drawn_at_once_while_the_window_under_it_waits() {
         let inst = unsafe { GetModuleHandleW(None) }.unwrap();
-        let class = w!("rustyfiles-draw-cloaked-test");
+        let class = w!("rustydesk-draw-cloaked-test");
         let wc = WNDCLASSW { lpfnWndProc: Some(wndproc), hInstance: inst.into(), lpszClassName: class, ..Default::default() };
         // (off every screen: nobody sees them)
         let window = |more: WINDOW_EX_STYLE| unsafe {
@@ -1075,7 +1075,7 @@ mod window_at_point_tests {
     /// A tiny window on top of all, `seen` or fully see-through.
     fn small_window(seen: bool) -> HWND {
         let inst = unsafe { GetModuleHandleW(None) }.unwrap();
-        let class = w!("rustyfiles-window-at-point-test");
+        let class = w!("rustydesk-window-at-point-test");
         let wc = WNDCLASSW { lpfnWndProc: Some(wndproc), hInstance: inst.into(), lpszClassName: class, ..Default::default() };
         unsafe {
             RegisterClassW(&wc);

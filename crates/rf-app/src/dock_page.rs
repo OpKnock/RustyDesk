@@ -39,7 +39,7 @@ pub(crate) enum Section {
     Start,
     /// Running and pinned apps, previews, HyperIsland (was "Dock: middle island").
     Apps,
-    /// rustyfiles' window switcher (design 1.3.6: about twenty people looked through every page for it, FAQ #7).
+    /// rustydesk' window switcher (design 1.3.6: about twenty people looked through every page for it, FAQ #7).
     AltTab,
     /// The HyperTask add-on's row of this table, drawn on its add-on page (`rows_of`), not on the Dock's.
     HyperTask,
@@ -86,7 +86,7 @@ impl Section {
     }
 }
 
-/// "rustyfiles as the Windows shell" was turned on: the Dock is the shell from the next sign-in, so its switch goes on too (issue 1085:
+/// "rustydesk as the Windows shell" was turned on: the Dock is the shell from the next sign-in, so its switch goes on too (issue 1085:
 /// the shell's host ran with the switch off, its parts off). The shell's own dock holds it on whatever the file says
 /// (`dock::parts::hold_on_as_shell`); this keeps the page saying the same.
 pub fn switch_on_for_shell(cx: &mut App) {
@@ -501,7 +501,7 @@ fn look_rows() -> Vec<Entry> {
             dock,
             L::Palette,
             t!("Tek çubuk uygulamanın temasını izlesin"),
-            Some(t!("Tek çubuk tarzında çubuk, adaları ve Dock'un panelleri rustyfiles'ın temasının renklerini alır: Açık, Koyu, OLED siyah, tema klasörü, vurgu rengi ve malzeme.")),
+            Some(t!("Tek çubuk tarzında çubuk, adaları ve Dock'un panelleri rustydesk'ın temasının renklerini alır: Açık, Koyu, OLED siyah, tema klasörü, vurgu rengi ve malzeme.")),
             Control::Switch(|s| s.dock_bar_app_theme, |s, v| s.dock_bar_app_theme = v),
         ),
         e(
@@ -763,8 +763,8 @@ fn start_rows() -> Vec<Entry> {
             Start,
             dock,
             L::Search,
-            t!("rustyfiles Başlat menüsünü kullan"),
-            Some(t!("Dock'taki logo ve arama alanı Windows'un Başlat menüsü yerine rustyfiles'ın kendi panelini açar. Kapalıyken Windows'un Başlat menüsü ve hızlı arama açılır.")),
+            t!("rustydesk Başlat menüsünü kullan"),
+            Some(t!("Dock'taki logo ve arama alanı Windows'un Başlat menüsü yerine rustydesk'ın kendi panelini açar. Kapalıyken Windows'un Başlat menüsü ve hızlı arama açılır.")),
             Control::Switch(|s| s.dock_own_start, |s, v| s.dock_own_start = v),
         ),
         e(
@@ -836,8 +836,8 @@ fn start_rows() -> Vec<Entry> {
             Start,
             Needs::OwnStart,
             L::Command,
-            t!("Windows tuşu rustyfiles Başlat'ını açsın"),
-            Some(t!("Windows tuşuna tek başına basınca Windows'unki yerine rustyfiles'ın Başlat'ı açılır; rustyfiles Windows kabuğuyken Win+E, Win+D ve Win+R de onundur. Kapalıyken tuş Windows'undur.")),
+            t!("Windows tuşu rustydesk Başlat'ını açsın"),
+            Some(t!("Windows tuşuna tek başına basınca Windows'unki yerine rustydesk'ın Başlat'ı açılır; rustydesk Windows kabuğuyken Win+E, Win+D ve Win+R de onundur. Kapalıyken tuş Windows'undur.")),
             Control::Switch(|s| s.shell_win_key, |s, v| s.shell_win_key = v),
         ),
         e(
@@ -847,7 +847,7 @@ fn start_rows() -> Vec<Entry> {
             Needs::WinKey,
             L::Search,
             t!("Win+S ve Win+Q Dock'un aramasını açsın"),
-            Some(t!("Bu tuşlar Windows'un araması yerine, ona tıklamak gibi Dock'un aramasını açar. Windows tuşu rustyfiles Başlat'ını açarken çalışır.")),
+            Some(t!("Bu tuşlar Windows'un araması yerine, ona tıklamak gibi Dock'un aramasını açar. Windows tuşu rustydesk Başlat'ını açarken çalışır.")),
             Control::Switch(|s| s.dock_win_search, |s, v| s.dock_win_search = v),
         ),
         e(
@@ -1055,7 +1055,7 @@ fn apps_rows() -> Vec<Entry> {
             dock,
             L::Pin,
             t!("Simge sağ tık menüsü"),
-            Some(t!("Dock'taki bir uygulamanın simgesine sağ tıklayınca rustyfiles'ın kendi menüsü açılır: uygulamanın adı, Dock'a sabitle / Dock'tan kaldır ve pencereleri kapat. Dock'un sabitleme listesi kendisinindir; Windows'un görev çubuğu sabitlerine yazılmaz.")),
+            Some(t!("Dock'taki bir uygulamanın simgesine sağ tıklayınca rustydesk'ın kendi menüsü açılır: uygulamanın adı, Dock'a sabitle / Dock'tan kaldır ve pencereleri kapat. Dock'un sabitleme listesi kendisinindir; Windows'un görev çubuğu sabitlerine yazılmaz.")),
             Control::Switch(|s| s.dock_app_menu, |s, v| s.dock_app_menu = v),
         ),
         e(
@@ -1289,8 +1289,8 @@ fn tray_rows() -> Vec<Entry> {
             Tray,
             dock,
             L::Volume2,
-            t!("rustyfiles denetim merkezini kullan"),
-            Some(t!("Dock'taki ağ ve ses simgeleri Windows'un hızlı ayarları yerine rustyfiles'ın panelini açar: ses, ağ, Bluetooth, şimdi çalan, parlaklık. Kapalıyken Windows'un hızlı ayarları açılır.")),
+            t!("rustydesk denetim merkezini kullan"),
+            Some(t!("Dock'taki ağ ve ses simgeleri Windows'un hızlı ayarları yerine rustydesk'ın panelini açar: ses, ağ, Bluetooth, şimdi çalan, parlaklık. Kapalıyken Windows'un hızlı ayarları açılır.")),
             Control::Switch(|s| s.dock_own_control_centre, |s, v| s.dock_own_control_centre = v),
         ),
         e(
@@ -1320,7 +1320,7 @@ fn tray_rows() -> Vec<Entry> {
             dock,
             L::AppWindow,
             t!("Ses simgesi uygulama seslerini açsın"),
-            Some(t!("Dock'taki ses simgesine tıklayınca denetim merkezi uygulama sesleri açık gelir: her çıkış aygıtı kendi ses düzeyiyle, altında o aygıtta çalan uygulamalar simgeleri ve kendi düzeyleriyle. Simgenin üstünde fare tekerleği yine sistemin sesini değiştirir. Yalnızca rustyfiles denetim merkezi kullanılırken.")),
+            Some(t!("Dock'taki ses simgesine tıklayınca denetim merkezi uygulama sesleri açık gelir: her çıkış aygıtı kendi ses düzeyiyle, altında o aygıtta çalan uygulamalar simgeleri ve kendi düzeyleriyle. Simgenin üstünde fare tekerleği yine sistemin sesini değiştirir. Yalnızca rustydesk denetim merkezi kullanılırken.")),
             Control::Switch(|s| s.dock_volume_mixer, |s, v| s.dock_volume_mixer = v),
         ),
         e(
@@ -1340,7 +1340,7 @@ fn tray_rows() -> Vec<Entry> {
             dock,
             L::PanelRight,
             t!("Windows'un hızlı ayarları için düğme"),
-            Some(t!("rustyfiles denetim merkezinin alt satırına Windows'un kendi hızlı ayarlarını açan bir düğme ekler. Win+A ve Dock'taki simgeler yine rustyfiles'ın panelini açar.")),
+            Some(t!("rustydesk denetim merkezinin alt satırına Windows'un kendi hızlı ayarlarını açan bir düğme ekler. Win+A ve Dock'taki simgeler yine rustydesk'ın panelini açar.")),
             Control::Switch(|s| s.dock_cc_windows_button, |s, v| s.dock_cc_windows_button = v),
         ),
         // (a part of the one switch, a switch of its own since M28, design 6.1; issue 2761)
@@ -1350,8 +1350,8 @@ fn tray_rows() -> Vec<Entry> {
             Tray,
             dock,
             L::Volume2,
-            t!("Ses ve medya tuşları rustyfiles'ın açılır penceresini göstersin"),
-            Some(t!("Kabuk modunda klavyenin ses ve medya tuşları rustyfiles'ın açılır penceresiyle çalışır; onsuz bu tuşlar hiçbir şey yapmaz. Explorer'ın yanında bir şey değiştirmez.")),
+            t!("Ses ve medya tuşları rustydesk'ın açılır penceresini göstersin"),
+            Some(t!("Kabuk modunda klavyenin ses ve medya tuşları rustydesk'ın açılır penceresiyle çalışır; onsuz bu tuşlar hiçbir şey yapmaz. Explorer'ın yanında bir şey değiştirmez.")),
             Control::Switch(|s| s.shell_volume_keys, |s, v| s.shell_volume_keys = v),
         ),
         e(
@@ -1361,7 +1361,7 @@ fn tray_rows() -> Vec<Entry> {
             dock,
             L::VolumeOff,
             t!("Windows'un ses penceresi açılmasın"),
-            Some(t!("Explorer'ın yanında ses tuşlarını rustyfiles alır ve sesi kendisi değiştirir; Windows'un ses göstergesi çıkmaz. HyperIsland açıksa ses düzeyini o gösterir. Yönetici olarak çalışan bir program öndeyken gösterge yine çıkar.")),
+            Some(t!("Explorer'ın yanında ses tuşlarını rustydesk alır ve sesi kendisi değiştirir; Windows'un ses göstergesi çıkmaz. HyperIsland açıksa ses düzeyini o gösterir. Yönetici olarak çalışan bir program öndeyken gösterge yine çıkar.")),
             Control::Switch(|s| s.dock_hide_volume_popup, |s, v| s.dock_hide_volume_popup = v),
         ),
         e(
@@ -1370,8 +1370,8 @@ fn tray_rows() -> Vec<Entry> {
             Tray,
             dock,
             L::Calendar,
-            t!("rustyfiles takvimini kullan"),
-            Some(t!("Dock'taki saate tıklayınca Windows'un takvimi yerine rustyfiles'ın paneli açılır: ay, gün tablosu, saniyeli saat. Kapalıyken Windows'un bildirim merkezi ve takvimi açılır.")),
+            t!("rustydesk takvimini kullan"),
+            Some(t!("Dock'taki saate tıklayınca Windows'un takvimi yerine rustydesk'ın paneli açılır: ay, gün tablosu, saniyeli saat. Kapalıyken Windows'un bildirim merkezi ve takvimi açılır.")),
             Control::Switch(|s| s.dock_own_calendar, |s, v| s.dock_own_calendar = v),
         ),
         e(
@@ -1400,8 +1400,8 @@ fn tray_rows() -> Vec<Entry> {
             Tray,
             dock,
             L::Bell,
-            t!("rustyfiles bildirim panelini kullan"),
-            Some(t!("Dock'taki zile tıklayınca Windows'un bildirim merkezi yerine rustyfiles'ın paneli açılır: diğer uygulamaların bildirimleri uygulamaya göre gruplanır, zilde bildirim varken vurgu renginde bir rozet ve bildirim sayısı görünür. Kapalıyken Windows'un bildirim merkezi açılır.")),
+            t!("rustydesk bildirim panelini kullan"),
+            Some(t!("Dock'taki zile tıklayınca Windows'un bildirim merkezi yerine rustydesk'ın paneli açılır: diğer uygulamaların bildirimleri uygulamaya göre gruplanır, zilde bildirim varken vurgu renginde bir rozet ve bildirim sayısı görünür. Kapalıyken Windows'un bildirim merkezi açılır.")),
             Control::Switch(|s| s.dock_own_notifications, |s, v| s.dock_own_notifications = v),
         ),
         e(
@@ -1482,7 +1482,7 @@ fn tray_rows() -> Vec<Entry> {
             dock,
             L::ClipboardPaste,
             t!("Saat üzerinde tekerlek pano geçmişini göstersin"),
-            Some(t!("Kopyaladıklarınız sağ adada sırayla görünür; üzerinde bir saniye beklenen yeniden kopyalanır. Vazgeçmek için saate geri dönün ya da fareyi adadan çekin. rustyfiles pano geçmişi açıkken ve Dock ekranın altında ya da üstündeyken çalışır.")),
+            Some(t!("Kopyaladıklarınız sağ adada sırayla görünür; üzerinde bir saniye beklenen yeniden kopyalanır. Vazgeçmek için saate geri dönün ya da fareyi adadan çekin. rustydesk pano geçmişi açıkken ve Dock ekranın altında ya da üstündeyken çalışır.")),
             Control::Switch(|s| s.dock_clock_clips, |s, v| s.dock_clock_clips = v),
         ),
         e(
@@ -1508,7 +1508,7 @@ fn tray_rows() -> Vec<Entry> {
     ]
 }
 
-/// The rows of the Alt+Tab page: rustyfiles' own window switcher.
+/// The rows of the Alt+Tab page: rustydesk' own window switcher.
 fn alt_tab_rows() -> Vec<Entry> {
     use Section::*;
     let dock = Needs::DockOn;
@@ -1522,7 +1522,7 @@ fn alt_tab_rows() -> Vec<Entry> {
             AltTab,
             dock,
             L::ArrowLeftRight,
-            t!("Alt+Tab rustyfiles'ın pencere değiştiricisini açsın"),
+            t!("Alt+Tab rustydesk'ın pencere değiştiricisini açsın"),
             Some(t!("Kapalıyken Alt+Tab Windows'un kendi pencere değiştiricisini açar; Dock çalışmaya devam eder.")),
             Control::Switch(|s| s.shell_own_switcher, |s, v| s.shell_own_switcher = v),
         ),
@@ -1650,7 +1650,7 @@ fn keys_rows() -> Vec<Entry> {
             Needs::AsShell,
             L::Scissors,
             t!("Win+Shift+S diğer programlara kalsın"),
-            Some(t!("rustyfiles Explorer'ın yerine çalışırken Win+Shift+S ekran alıntısını başlatmaz; tuşu kullandığınız ekran görüntüsü programı alır. Alıntı, denetim merkezindeki düğmesinden açılmaya devam eder.")),
+            Some(t!("rustydesk Explorer'ın yerine çalışırken Win+Shift+S ekran alıntısını başlatmaz; tuşu kullandığınız ekran görüntüsü programı alır. Alıntı, denetim merkezindeki düğmesinden açılmaya devam eder.")),
             Control::Switch(|s| s.dock_leave_win_shift_s, |s, v| s.dock_leave_win_shift_s = v),
         ),
         e(
@@ -1660,7 +1660,7 @@ fn keys_rows() -> Vec<Entry> {
             Needs::AsShellNoHistory,
             L::ClipboardPaste,
             t!("Win+V diğer programlara kalsın"),
-            Some(t!("rustyfiles Explorer'ın yerine çalışırken Win+V'yi kullandığınız pano programı alır. rustyfiles'ın kendi pano geçmişi açıksa tuş onun olmaya devam eder.")),
+            Some(t!("rustydesk Explorer'ın yerine çalışırken Win+V'yi kullandığınız pano programı alır. rustydesk'ın kendi pano geçmişi açıksa tuş onun olmaya devam eder.")),
             Control::Switch(|s| s.dock_leave_win_v, |s, v| s.dock_leave_win_v = v),
         ),
     ]
@@ -1760,7 +1760,7 @@ fn opacity_back(cx: &mut App) {
     }
 }
 
-/// The settings as the Dock's page shows them: while rustyfiles is the Windows shell the Dock is on whatever its switch says.
+/// The settings as the Dock's page shows them: while rustydesk is the Windows shell the Dock is on whatever its switch says.
 pub(crate) fn as_the_dock_is(s: &Settings) -> std::borrow::Cow<'_, Settings> {
     if shell_holds_dock_on() && !s.dock_enabled {
         std::borrow::Cow::Owned(Settings { dock_enabled: true, ..s.clone() })
@@ -1963,7 +1963,7 @@ fn row(p: &Palette, s: &Settings, e: &Entry, slider: Option<AnyElement>, shell_h
             d.child(note_line(p, parts::desktop_only_note(s).unwrap(), false))
         })
         .when(shell_holds_dock && e.field == "dock_enabled", |d| {
-            d.child(note_line(p, t!("rustyfiles bu oturumda Windows kabuğu. Dock açık kalır, çünkü kapatılırsa görev çubuğu kalmaz. Explorer'a dönmek için kabuk modunu kapatıp yeniden oturum açın."), false))
+            d.child(note_line(p, t!("rustydesk bu oturumda Windows kabuğu. Dock açık kalır, çünkü kapatılırsa görev çubuğu kalmaz. Explorer'a dönmek için kabuk modunu kapatıp yeniden oturum açın."), false))
         })
         // under the one switch: what the risky parts do and how they end, then a part that could not start (the others go on)
         // (the two long notes wait behind "How it works": always open, they made the first card three paragraphs long, the user,
@@ -1994,7 +1994,7 @@ fn row(p: &Palette, s: &Settings, e: &Entry, slider: Option<AnyElement>, shell_h
 }
 
 /// What the row's … menu and Modified bar know of an entry (design 4.3, step M9): its one field, where it is, its default in words,
-/// and its reset through its own setter. `held`: the Dock switch while rustyfiles is the shell, which nothing here may turn off.
+/// and its reset through its own setter. `held`: the Dock switch while rustydesk is the shell, which nothing here may turn off.
 fn row_menu(e: &Entry, held: bool) -> RowMenu {
     // (every part as the page shows it: the title is translated already, see `RowMenu::path`)
     let mut path = vec![t!("Ayarlar")];
@@ -2704,7 +2704,7 @@ pub(crate) fn while_turkish(body: impl Fn()) {
 }
 
 
-/// How rustyfiles runs, in the English words of a bug report ("shell mode", "Dock beside Explorer", "file manager"). Here because the
+/// How rustydesk runs, in the English words of a bug report ("shell mode", "Dock beside Explorer", "file manager"). Here because the
 /// Dock's switch is read on this page alone (see the test below); the bug form in Settings › About asks for it.
 pub(crate) fn run_mode_words(s: &Settings) -> &'static str {
     // (only the host keeps the mode: in the process that shows Settings it is asked of the shell window, or a report from shell
@@ -3026,7 +3026,7 @@ mod tests {
             if e.section == Section::Keys {
                 assert!(matches!(e.needs, Needs::AsShell | Needs::AsShellNoHistory), "{}", e.field);
                 assert!(!e.needs.reason().is_empty());
-                // (this PC may have rustyfiles as its shell: then they are live)
+                // (this PC may have rustydesk as its shell: then they are live)
                 let want = if super::shell_holds_dock_on() && (e.needs == Needs::AsShell || !on.shell_clip_panel) { RowState::Live } else { RowState::Inert };
                 assert_eq!(e.state(&on), want, "{}", e.field);
                 continue;
@@ -3376,7 +3376,7 @@ mod tests {
     }
 
     #[test]
-    fn the_dock_switch_is_inert_while_rustyfiles_is_the_shell() {
+    fn the_dock_switch_is_inert_while_rustydesk_is_the_shell() {
         let all = entries();
         let dock = all.iter().find(|e| e.field == "dock_enabled").unwrap();
         let reserve = all.iter().find(|e| e.field == "dock_reserve").unwrap();

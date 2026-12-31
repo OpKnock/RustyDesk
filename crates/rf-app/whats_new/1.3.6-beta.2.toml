@@ -16,8 +16,8 @@ icon = "refresh"
 en = "The Recycle Bin opens again"
 tr = "Geri Dönüşüm Kutusu yeniden açılıyor"
 [card.text]
-en = "In beta 1, opening it closed rustyfiles when more than one drive had deleted files. Folders with some Greek file names no longer do that either."
-tr = "Beta 1'de, birden çok sürücüde silinmiş dosya varken kutuyu açmak rustyfiles'ı kapatıyordu. Bazı Yunanca dosya adları olan klasörler de artık kapatmıyor."
+en = "In beta 1, opening it closed rustydesk when more than one drive had deleted files. Folders with some Greek file names no longer do that either."
+tr = "Beta 1'de, birden çok sürücüde silinmiş dosya varken kutuyu açmak rustydesk'ı kapatıyordu. Bazı Yunanca dosya adları olan klasörler de artık kapatmıyor."
 
 [[card]]
 icon = "panel-bottom"

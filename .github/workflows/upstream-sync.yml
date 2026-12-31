@@ -1,0 +1,80 @@
+name: Upstream sync
+
+# Every day (and by hand): merge new commits from gelenmedya/rustyfiles into RustyDesk with
+# scripts/rebrand.py re-applied, validate with `cargo check`, and refresh the vendored WinRust
+# tree in shell/winrust from HuhDept/WinRust. A conflict in a file RustyDesk owns, or a build
+# that no longer compiles, leaves main untouched and opens (or comments on) an issue.
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+    inputs:
+      skip_rustyfiles:
+        description: "Only refresh WinRust"
+        type: boolean
+        default: false
+      skip_winrust:
+        description: "Only merge rustyfiles"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: upstream-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          # the default token can push back to the repository when the workflow has contents: write
+          persist-credentials: true
+      - name: Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: "1.101.0"
+      - name: Build cache
+        uses: Swatinem/rust-cache@v2
+        with:
+          shared-key: test
+      - name: Configure git
+        shell: pwsh
+        run: |
+          git config user.name "rustydesk-sync[bot]"
+          git config user.email "rustydesk-sync@users.noreply.github.com"
+          git config core.autocrlf false
+      - name: Sync upstreams
+        shell: pwsh
+        env:
+          SKIP_RUSTYFILES: ${{ inputs.skip_rustyfiles }}
+          SKIP_WINRUST: ${{ inputs.skip_winrust }}
+        run: |
+          $ErrorActionPreference = 'Continue'
+          $syncArgs = @()
+          if ($env:SKIP_RUSTYFILES -eq 'true') { $syncArgs += '--skip-rustyfiles' }
+          if ($env:SKIP_WINRUST -eq 'true') { $syncArgs += '--skip-winrust' }
+          $syncArgs += '--push'
+          python -X utf8 scripts/upstream_sync.py @syncArgs 2>&1 | Tee-Object -FilePath upstream-sync.log
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Open or update an issue when the sync needs a person
+        if: failure()
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          $tail = if (Test-Path upstream-sync.log) { (Get-Content upstream-sync.log -Tail 60) -join "`n" } else { 'no log was produced' }
+          $body = "The scheduled upstream sync could not finish. RustyDesk's main branch was left unchanged.`n`nRun: $env:RUN_URL`n`n``````n$tail`n```````n`nMerge it by hand (``git merge upstream-rustyfiles/main``, then ``python scripts/rebrand.py``) and push, or re-run the workflow after fixing the cause."
+          $existing = gh issue list --repo $env:GITHUB_REPOSITORY --state open --search 'Upstream sync failed in:title' --json number --jq '.[0].number'
+          if ($existing) {
+            gh issue comment $existing --repo $env:GITHUB_REPOSITORY --body $body
+          } else {
+            gh issue create --repo $env:GITHUB_REPOSITORY --title 'Upstream sync failed' --body $body
+          }

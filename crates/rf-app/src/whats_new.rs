@@ -1,4 +1,4 @@
-//! THE "WHAT'S NEW" PAGE (`Location::WhatsNew`): after rustyfiles was updated, the first main window opens one tab that tells what the
+//! THE "WHAT'S NEW" PAGE (`Location::WhatsNew`): after rustydesk was updated, the first main window opens one tab that tells what the
 //! new version brings, once, as Chrome's page after an update does. It is a page of our own (not the release notes, not a browser):
 //! a hero with the version, then a card for each of a few highlights, drawn in the app's own look and entering calmly.
 //!
@@ -52,7 +52,7 @@ const PICTURE_H: u32 = 712;
 #[cfg(test)]
 const PICTURE_MAX_BYTES: usize = 100 * 1024;
 
-const NOTES_URL: &str = "https://github.com/gelenmedya/rustyfiles/releases/tag/v";
+const NOTES_URL: &str = "https://github.com/OpKnock/RustyDesk/releases/tag/v";
 
 /// A text in English and Turkish, and in the other languages somebody wrote it in.
 #[derive(Debug, Deserialize)]
@@ -196,11 +196,11 @@ pub fn pages<'a>(releases: &'a [Release], current: Core, since: Option<Core>) ->
     out
 }
 
-/// The version this copy runs. A test copy (its own settings folder) may name another one in `RUSTYFILES_WHATS_NEW_VERSION`, so the page
+/// The version this copy runs. A test copy (its own settings folder) may name another one in `RUSTYDESK_WHATS_NEW_VERSION`, so the page
 /// can be tried without building another version.
 fn running_version() -> String {
-    if std::env::var_os("RUSTYFILES_CONFIG_DIR").is_some()
-        && let Ok(v) = std::env::var("RUSTYFILES_WHATS_NEW_VERSION")
+    if std::env::var_os("RUSTYDESK_CONFIG_DIR").is_some()
+        && let Ok(v) = std::env::var("RUSTYDESK_WHATS_NEW_VERSION")
     {
         return v;
     }
@@ -415,7 +415,7 @@ fn hero(p: &Palette, release: &Release, lang: &str) -> AnyElement {
                 .gap_2()
                 .items_center()
                 .child(Icon::new(L::Sparkles).size(icon::MD).text_color(p.accent))
-                .child(div().text_sm().font_weight(FontWeight::MEDIUM).text_color(p.accent).child(format!("rustyfiles {}", release.version))),
+                .child(div().text_sm().font_weight(FontWeight::MEDIUM).text_color(p.accent).child(format!("rustydesk {}", release.version))),
         )
         .child(div().text_3xl().font_weight(FontWeight::BOLD).whitespace_normal().child(release.title.shown(lang).to_string()))
         .child(div().text_base().text_color(p.text_secondary).whitespace_normal().child(release.subtitle.shown(lang).to_string()))

@@ -33,11 +33,11 @@ const fn tile(id: &'static str, title: Option<&'static str>, home: Option<Sub>) 
     Tile { id, title, home }
 }
 
-/// The twelve, in the FAQ's order (design 1.H): how rustyfiles runs, glass, the icons' growth, the update channel, the taskbar that
+/// The twelve, in the FAQ's order (design 1.H): how rustydesk runs, glass, the icons' growth, the update channel, the taskbar that
 /// slides up, HyperIsland, Alt+Tab, live wallpapers, every command, every tray icon, the taskbar layout, where folders from other
 /// programs open.
 pub(crate) const MOST_ASKED: [Tile; 12] = [
-    tile("preset:run_mode", Some("rustyfiles nasıl çalışsın"), Some(Sub::WindowsExplorer)),
+    tile("preset:run_mode", Some("rustydesk nasıl çalışsın"), Some(Sub::WindowsExplorer)),
     tile("preset:glass", Some("Cam"), Some(Sub::AppearanceGlass)),
     tile("dock_magnify", None, None),
     tile("beta_updates", Some("Güncelleme kanalı"), None),

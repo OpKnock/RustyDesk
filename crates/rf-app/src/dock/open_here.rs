@@ -33,7 +33,7 @@ const LIMIT: Duration = Duration::from_secs(20);
 pub enum Who {
     Pin(PinnedApp),
     Group(String),
-    /// The program at this path, whatever its windows call themselves: rustyfiles, for the Dock's own places.
+    /// The program at this path, whatever its windows call themselves: rustydesk, for the Dock's own places.
     Program(PathBuf),
 }
 
@@ -63,7 +63,7 @@ pub fn wish_with(mon: MonId, app: &DockApp, pin: impl FnOnce() -> Option<PinnedA
     Some(Wish { monitor, who: pin().map_or_else(|| Who::Group(app.key.clone()), Who::Pin) })
 }
 
-/// [`wish`] for the Recycle Bin and the Downloads button: the folder's window is rustyfiles' own (issue 5627).
+/// [`wish`] for the Recycle Bin and the Downloads button: the folder's window is rustydesk' own (issue 5627).
 pub fn wish_place(mon: MonId, cx: &App) -> Option<Wish> {
     if !wanted(cx.try_global::<Settings>().is_some_and(|s| s.dock_open_on_clicked_monitor), host::dock_count(cx)) {
         return None;

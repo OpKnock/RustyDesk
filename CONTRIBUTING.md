@@ -1,8 +1,8 @@
-# Contributing to rustyfiles
+# Contributing to rustydesk
 
 Start with the smallest change someone can try. A bug report with a folder layout, the steps and what you expected is useful even if you never write code.
 
-- [Report a bug or request a feature](https://github.com/gelenmedya/rustyfiles/issues/new/choose). For questions and early ideas use [Discussions](https://github.com/gelenmedya/rustyfiles/discussions).
+- [Report a bug or request a feature](https://github.com/OpKnock/RustyDesk/issues/new/choose). For questions and early ideas use [Discussions](https://github.com/OpKnock/RustyDesk/discussions).
 - Report security problems [privately](SECURITY.md).
 - To list or update a separate program, follow the [add-on guide](docs/addons.md). For a palette or icon pack, see [theme folders](docs/themes.md).
 
@@ -10,7 +10,7 @@ Everyone here, on Discord and in the add-on repositories follows the [code of co
 
 ## Before writing code
 
-1. Start from today's `main` of `gelenmedya/rustyfiles`. A fork can be behind. Read the issue through its last comment and search open and merged pull requests. Say when you take on a large issue.
+1. Start from today's `main` of `gelenmedya/rustydesk`. A fork can be behind. Read the issue through its last comment and search open and merged pull requests. Say when you take on a large issue.
 2. Reproduce the problem or measure it. Find out why it happens. Keep the steps and a small example for the reviewer.
 3. Keep one change per pull request. Ask in the issue before adding a dependency. Leave unrelated formatting, version numbers, workflows and generated files alone. Do not run `cargo fmt` across this tree.
 
@@ -53,7 +53,7 @@ For new text, use Turkish in `t!("Gizli öğeleri göster")` and add the matchin
 - Link the issue. Explain the cause, the fix and how you tested it. Include the operating system, steps, relevant measurements and what you could not try. Attach a screenshot for a visible change or a short GIF for motion.
 - End with [one line for the update notes](docs/release-notes.md), about 120 characters or less. Write “none” for changes people will not notice.
 
-After a merge here or in [rarchive](https://github.com/gelenmedya/rarchive), [hyperdownload](https://github.com/gelenmedya/hyperdownload), [hypertask](https://github.com/gelenmedya/hypertask), [inalterm](https://github.com/gelenmedya/inalterm), [hypersnip](https://github.com/gelenmedya/hypersnip) or [rustyeq](https://github.com/gelenmedya/rustyeq), you can claim the Contributor role on [Discord](https://discord.gg/rustyfiles). Connect GitHub to Discord and choose the server name › Linked Roles › Contributor.
+After a merge here or in [rarchive](https://github.com/gelenmedya/rarchive), [hyperdownload](https://github.com/gelenmedya/hyperdownload), [hypertask](https://github.com/gelenmedya/hypertask), [inalterm](https://github.com/gelenmedya/inalterm), [hypersnip](https://github.com/gelenmedya/hypersnip) or [rustyeq](https://github.com/gelenmedya/rustyeq), you can claim the Contributor role on [Discord](https://github.com/OpKnock/RustyDesk/discussions). Connect GitHub to Discord and choose the server name › Linked Roles › Contributor.
 
 [docs/wording.md](docs/wording.md) shows how to word texts so they are easy to understand, with examples
 from the app. It covers test names, commits and pull requests too.

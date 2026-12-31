@@ -1,6 +1,12 @@
 MIT License
 
 Copyright (c) 2026 Özer Güzel (gelenmedya)
+Copyright (c) 2026 RustyDesk contributors
+
+RustyDesk is a derivative of RustyFiles (https://github.com/gelenmedya/rustyfiles), MIT licensed.
+The optional Shell Tools companion built from shell/winrust (WinRust, https://github.com/HuhDept/WinRust)
+is Copyright (c) 2026 Lemxy and WinRust contributors and licensed under MIT OR Apache-2.0; see
+shell/winrust/LICENSE-MIT and shell/winrust/LICENSE-APACHE.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

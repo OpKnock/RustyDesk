@@ -3,10 +3,10 @@
 //! A right click on our Start button gave nothing, where Windows' gives its list of system tools ("Win+X"), and
 //! ours should be at least that. So it is that list and a little more: the tools Windows' own menu has (installed apps, power
 //! options, system, Device Manager, network connections, Disk Management, Computer Management, Event Viewer, Terminal, Task
-//! Manager, Settings, Run), plus Services, the Control Panel and rustyfiles' own settings and file manager, and the power menu.
+//! Manager, Settings, Run), plus Services, the Control Panel and rustydesk' own settings and file manager, and the power menu.
 //!
 //! THE WINDOW (issue 156): the menu lives in a pop-up window of its own above the left island (`popup_win`), like the dock's
-//! app and island menus, instead of opening the Start panel behind it. It works both when rustyfiles' own Start panel is on
+//! app and island menus, instead of opening the Start panel behind it. It works both when rustydesk' own Start panel is on
 //! and when it is off. It is placed as that panel is, lined up with the island's left edge (`place_rect`).
 
 use std::cell::RefCell;
@@ -57,9 +57,9 @@ pub enum Act {
     TaskManager,
     /// Windows' Run dialog, opened by us as Win+R is: Explorer's own came up behind a maximized window (issue 3200).
     Run,
-    /// rustyfiles' own Settings window.
+    /// rustydesk' own Settings window.
     OwnSettings,
-    /// A rustyfiles window.
+    /// A rustydesk window.
     Files,
     /// The power submenu (lock, sleep, sign out, restart, shut down).
     Power,
@@ -97,7 +97,7 @@ pub fn rows() -> Vec<Row> {
         r(t!("Görev Yöneticisi"), L::Activity, Act::TaskManager, 1),
         r(t!("Denetim Masası"), L::SlidersHorizontal, Act::Open("control.exe"), 1),
         r(t!("Windows Ayarları"), L::Settings, Act::Uri("ms-settings:"), 1),
-        r(t!("rustyfiles ayarları"), L::Settings2, Act::OwnSettings, 1),
+        r(t!("rustydesk ayarları"), L::Settings2, Act::OwnSettings, 1),
         r(t!("Dosya yöneticisi"), L::Folder, Act::Files, 2),
         // (the shell's own Run dialog)
         r(t!("Çalıştır"), L::Play, Act::Run, 2),
@@ -106,7 +106,7 @@ pub fn rows() -> Vec<Row> {
 }
 
 /// The row Windows' own Win+X menu reaches with this letter (its English access keys, which people type blind: Win+X, U, U shuts
-/// the PC down). The rows Windows has no letter for (Services, the Control Panel, rustyfiles' own) have none here either.
+/// the PC down). The rows Windows has no letter for (Services, the Control Panel, rustydesk' own) have none here either.
 fn letter_act(key: &str) -> Option<Act> {
     Some(match key {
         "f" => Act::Uri("ms-settings:appsfeatures"),
@@ -650,12 +650,12 @@ impl MenuView {
             }
             Act::OwnSettings => {
                 rf_win::look::win::allow_any_foreground();
-                super::actions::run_rustyfiles(super::actions::settings_args());
+                super::actions::run_rustydesk(super::actions::settings_args());
                 self.finish_chosen(cx);
             }
             Act::Files => {
                 rf_win::look::win::allow_any_foreground();
-                super::actions::run_rustyfiles(Vec::new());
+                super::actions::run_rustydesk(Vec::new());
                 self.finish_chosen(cx);
             }
             Act::Power => {

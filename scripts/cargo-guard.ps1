@@ -10,7 +10,7 @@ if (-not $env:CARGO_PROFILE_TEST_DEBUG) { $env:CARGO_PROFILE_TEST_DEBUG = '0' }
 
 $CargoArgs = @($args)
 
-$mutex = New-Object System.Threading.Mutex($false, 'Local\rustyfiles-cargo-guard')
+$mutex = New-Object System.Threading.Mutex($false, 'Local\rustydesk-cargo-guard')
 $locked = $false
 $code = 0
 try {

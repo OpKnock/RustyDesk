@@ -300,7 +300,7 @@ fn approximate_frame_count(mut source: &mut MediaSourceStream) -> Result<Option<
         // The number of points to sample within the stream.
         const NUM_SAMPLE_POINTS: u64 = 4;
 
-        // (rustyfiles: `total_len` is what is left after `original_pos`, and a step of 0 is a panic; see VENDORED.md)
+        // (rustydesk: `total_len` is what is left after `original_pos`, and a step of 0 is a panic; see VENDORED.md)
         let step = (total_len / NUM_SAMPLE_POINTS).max(1);
 
         // Skip the first sample point (start of file) since it is an outlier.

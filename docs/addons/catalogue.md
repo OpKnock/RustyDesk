@@ -47,7 +47,7 @@ The first five strings must be present to parse an entry. A field that can be om
 | `source` | Public repository URL. A recognised GitHub repository also supplies star and download counts. |
 | `files` | Map from processor keys to file objects. Defaults to empty. A missing build cannot be installed on that processor. |
 | `extension` | Optional single file object for a separate browser-extension ZIP. See below. |
-| `by` | Set `community` for an outside project. The parser recognises it after trimming and ignoring case. Missing or other values count as rustyfiles. The list test requires an explicit maker. Use no surrounding spaces. |
+| `by` | Set `community` for an outside project. The parser recognises it after trimming and ignoring case. Missing or other values count as rustydesk. The list test requires an explicit maker. Use no surrounding spaces. |
 | `author` | Display name beside the community badge. Optional to parse. The list test requires it for a community project. Give the public project or author name. |
 | `experimental` | Boolean, defaults to false in the parser. Use true for a new community listing. |
 | `icon` | Optional to parse. The [catalogue tests](../../crates/rf-app/src/addons_page.rs) require an `https://` logo for every entry. Use PNG, ICO or SVG, at most 2 MiB. Use a URL ending in `.svg` for SVG. |

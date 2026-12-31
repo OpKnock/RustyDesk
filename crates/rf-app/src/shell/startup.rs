@@ -1,5 +1,5 @@
-//! The start-up programs, when rustyfiles is the Windows shell. Explorer starts at every sign-in what the user has set to start with
-//! Windows (the Run keys, RunOnce, the Startup folders), skipping what Task Manager's Startup tab switched off. With rustyfiles as
+//! The start-up programs, when rustydesk is the Windows shell. Explorer starts at every sign-in what the user has set to start with
+//! Windows (the Run keys, RunOnce, the Startup folders), skipping what Task Manager's Startup tab switched off. With rustydesk as
 //! the shell nobody did: enabled programs never started (graphics driver helpers among them, issue 812), and what did start, started
 //! itself through a task or a service of its own (issue 1285: "some apps I disabled open, some enabled ones don't").
 //!
@@ -10,7 +10,7 @@
 //! sign-in marker (a host the guard restarts after a crash does not start the list again).
 //!
 //! The decisions and results go to `shell-startup.log` in the app's data folder, with the programs' names (the user's own log);
-//! rustyfiles.log gets only the counts.
+//! rustydesk.log gets only the counts.
 
 use std::io::Write as _;
 
@@ -61,9 +61,9 @@ pub fn run_once_per_sign_in(ready: Option<std::sync::mpsc::Receiver<()>>) {
             Err(why) => {
                 // (a warning, and in the list's own log: a tester whose Startup folder was not run found no log at all, and the
                 // reason was in a line that the log file leaves out. Discord, 1.3.5-beta.2)
-                log::warn!("shell: the start-up programs are not started by rustyfiles: {why:?}");
+                log::warn!("shell: the start-up programs are not started by rustydesk: {why:?}");
                 if let Some(dir) = crate::settings::local_data_dir() {
-                    write_log(&dir, &format!("not started by rustyfiles: {why:?}"));
+                    write_log(&dir, &format!("not started by rustydesk: {why:?}"));
                 }
                 return;
             }
@@ -72,8 +72,8 @@ pub fn run_once_per_sign_in(ready: Option<std::sync::mpsc::Receiver<()>>) {
             log::warn!("shell: the start-up programs were not started: no data folder to remember this sign-in in");
             return;
         };
-        // The memory of the sign-in lives with the settings, not in the install folder: installing over rustyfiles with its Setup
-        // empties %LOCALAPPDATA%\rustyfiles, and the next host started every start-up program again (the user, 2026-12-25, after a
+        // The memory of the sign-in lives with the settings, not in the install folder: installing over rustydesk with its Setup
+        // empties %LOCALAPPDATA%\rustydesk, and the next host started every start-up program again (the user, 2026-12-25, after a
         // local package). A memory left there by an older version is carried over once.
         let keep = crate::settings::app_dir().unwrap_or_else(|| dir.clone());
         let file = FileSessionMarker::FILE_NAME;

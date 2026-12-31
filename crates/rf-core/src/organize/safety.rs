@@ -88,7 +88,7 @@ impl Refusal {
             Refusal::ProgramFiles => T!("Program Files klasörleri düzenlenemez"),
             Refusal::UserProfile => T!("Kullanıcı klasörünün kendisi düzenlenemez: İndirilenler gibi bir alt klasör seçin"),
             Refusal::AppData => T!("AppData klasörü düzenlenemez: uygulamaların ayarları orada durur"),
-            Refusal::AppOwn => T!("rustyfiles'ın kendi ayar ve veri klasörü düzenlenemez"),
+            Refusal::AppOwn => T!("rustydesk'ın kendi ayar ve veri klasörü düzenlenemez"),
         }
     }
 }
@@ -199,8 +199,8 @@ mod tests {
             program_files: vec![PathBuf::from(r"C:\Program Files"), PathBuf::from(r"C:\Program Files (x86)"), PathBuf::from(r"C:\ProgramData")],
             user_profile: Some(PathBuf::from(r"C:\Users\Özge")),
             app_data: vec![PathBuf::from(r"C:\Users\Özge\AppData")],
-            app_dirs: vec![PathBuf::from(r"C:\Users\Özge\AppData\Roaming\rustyfiles"), PathBuf::from(r"D:\portable\rustyfiles")],
-            app_files: vec![PathBuf::from(r"E:\Indirilenler\rustyfiles.exe")],
+            app_dirs: vec![PathBuf::from(r"C:\Users\Özge\AppData\Roaming\rustydesk"), PathBuf::from(r"D:\portable\rustydesk")],
+            app_files: vec![PathBuf::from(r"E:\Indirilenler\rustydesk.exe")],
         }
     }
 
@@ -250,9 +250,9 @@ mod tests {
         assert_eq!(r(r"c:\users\özge\", false), Some(Refusal::UserProfile));
         assert_eq!(r(r"C:\Users\Özge\AppData", false), Some(Refusal::AppData));
         assert_eq!(r(r"C:\Users\Özge\AppData\Local\Temp", false), Some(Refusal::AppData));
-        assert_eq!(r(r"C:\Users\Özge\AppData\Roaming\rustyfiles\jobs", false), Some(Refusal::AppData));
-        assert_eq!(r(r"D:\portable\rustyfiles", false), Some(Refusal::AppOwn));
-        assert_eq!(r(r"D:\portable\rustyfiles\index", false), Some(Refusal::AppOwn));
+        assert_eq!(r(r"C:\Users\Özge\AppData\Roaming\rustydesk\jobs", false), Some(Refusal::AppData));
+        assert_eq!(r(r"D:\portable\rustydesk", false), Some(Refusal::AppOwn));
+        assert_eq!(r(r"D:\portable\rustydesk\index", false), Some(Refusal::AppOwn));
         // fine
         assert_eq!(r(r"C:\Users\Özge\Downloads", false), None);
         assert_eq!(r(r"C:\Users\Özge\Desktop", true), None);
@@ -281,8 +281,8 @@ mod tests {
     #[test]
     fn the_apps_own_files() {
         let p = prot();
-        assert!(p.is_app_file(Path::new(r"C:\Users\Özge\AppData\Roaming\rustyfiles\settings.toml")));
-        assert!(p.is_app_file(Path::new(r"d:\PORTABLE\rustyfiles\x.bozuk-1")));
+        assert!(p.is_app_file(Path::new(r"C:\Users\Özge\AppData\Roaming\rustydesk\settings.toml")));
+        assert!(p.is_app_file(Path::new(r"d:\PORTABLE\rustydesk\x.bozuk-1")));
         assert!(!p.is_app_file(Path::new(r"C:\Users\Özge\Downloads\settings.toml")));
         assert!(!ProtectedPaths::default().is_app_file(Path::new(r"C:\x")));
     }
@@ -293,7 +293,7 @@ mod tests {
     fn a_program_run_from_a_folder_does_not_make_the_folder_the_apps_own() {
         let p = prot();
         // only the program file itself is left alone
-        assert!(p.is_app_file(Path::new(r"e:\indirilenler\RUSTYFILES.EXE")));
+        assert!(p.is_app_file(Path::new(r"e:\indirilenler\RUSTYDESK.EXE")));
         assert!(!p.is_app_file(Path::new(r"E:\Indirilenler\foto.jpg")));
         assert_eq!(p.refuse(Path::new(r"E:\Indirilenler"), false), None);
         assert_eq!(p.refuse(Path::new(r"E:\Indirilenler"), true), None);
@@ -306,7 +306,7 @@ mod tests {
         assert_eq!(r(r"C:\Windows\System32"), Some(Refusal::WindowsFolder));
         assert_eq!(r(r"C:\Program Files\Foo"), Some(Refusal::ProgramFiles));
         assert_eq!(r(r"C:\Users\Özge\AppData\Roaming\Foo"), Some(Refusal::AppData));
-        assert_eq!(r(r"D:\portable\rustyfiles\x"), Some(Refusal::AppOwn));
+        assert_eq!(r(r"D:\portable\rustydesk\x"), Some(Refusal::AppOwn));
         // the profile folder itself and its ordinary folders are fine places to send files to
         assert_eq!(r(r"C:\Users\Özge"), None);
         assert_eq!(r(r"C:\Users\Özge\Pictures\2026"), None);

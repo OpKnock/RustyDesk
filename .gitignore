@@ -3,10 +3,21 @@
 /.claude/
 .superpowers/
 /notes/
-/rustyfilescom/
+/rustydeskcom/
 /macos/.build/
 /macos/build/
-/macos/Sources/RustyFiles/Generated/
+/macos/Sources/RustyDesk/Generated/
 /macos/Sources/rf_macFFI/include/
 /crates/rf-mac/target/
 /.agent-screenshots/
+
+# release and companion build outputs
+/publish/
+/publish-shell/
+/Releases/
+/shell/winrust/target/
+/shell/winrust/payload/
+/shell/winrust/plugins/rust-search/target/
+
+__pycache__/
+*.pyc

@@ -1,4 +1,4 @@
-//! Settings > rustyfiles and Windows: "Open in rustyfiles" in File Explorer's right-click menu, for those who keep Explorer (Discord,
+//! Settings > rustydesk and Windows: "Open in rustydesk" in File Explorer's right-click menu, for those who keep Explorer (Discord,
 //! 2026-12-28). Off by default; the registry itself says whether it is on (`rf_win::default_fm::menu_entry_on`).
 
 use std::sync::atomic::{AtomicBool, Ordering};
@@ -46,7 +46,7 @@ pub(crate) fn row(p: &Palette, cx: &mut App) -> AnyElement {
     card(
         p,
         L::Menu,
-        t!("Dosya Gezgini'nin menüsünde “rustyfiles'ta aç”"),
+        t!("Dosya Gezgini'nin menüsünde “rustydesk'ta aç”"),
         Some(t!("Dosya Gezgini'nde bir klasöre, sürücüye ya da boş alana sağ tıklayınca çıkar. Windows 11'de “Daha fazla seçenek göster” altındadır.")),
         switch("explorer-entry", p, on, move |_, cx| work(move || write(!on), cx)),
     )
@@ -57,7 +57,7 @@ fn write(on: bool) {
         return default_fm::remove_menu_entry(CLASSES);
     }
     let Ok(exe) = std::env::current_exe().map(|e| rf_win::package::launch_path(&e)) else { return };
-    if let Err(e) = default_fm::add_menu_entry(&exe.display().to_string(), t!("rustyfiles'ta aç"), CLASSES) {
+    if let Err(e) = default_fm::add_menu_entry(&exe.display().to_string(), t!("rustydesk'ta aç"), CLASSES) {
         log::warn!("Explorer's menu entry: {e:#}");
     }
 }

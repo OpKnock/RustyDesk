@@ -16,8 +16,8 @@ icon = "zap"
 en = "Glass windows open sooner"
 tr = "Cam pencereler daha çabuk açılıyor"
 [card.text]
-en = "A window with HyperGlass opens in about half the time while rustyfiles is running, and no longer flashes dark when it is maximized."
-tr = "rustyfiles çalışırken HyperGlass'lı bir pencere yaklaşık yarı sürede açılıyor ve ekranı kapladığında artık koyu yanıp sönmüyor."
+en = "A window with HyperGlass opens in about half the time while rustydesk is running, and no longer flashes dark when it is maximized."
+tr = "rustydesk çalışırken HyperGlass'lı bir pencere yaklaşık yarı sürede açılıyor ve ekranı kapladığında artık koyu yanıp sönmüyor."
 
 [[card]]
 icon = "panel-bottom"
@@ -34,8 +34,8 @@ icon = "refresh"
 en = "Save where you already are"
 tr = "Bulunduğunuz yere kaydedin"
 [card.text]
-en = "Windows' own Open and Save windows can go to the folder that is open in rustyfiles: with Ctrl+G, or by themselves."
-tr = "Windows'un kendi Aç ve Kaydet pencereleri, rustyfiles'ta açık olan klasöre gidebiliyor: Ctrl+G ile ya da kendiliğinden."
+en = "Windows' own Open and Save windows can go to the folder that is open in rustydesk: with Ctrl+G, or by themselves."
+tr = "Windows'un kendi Aç ve Kaydet pencereleri, rustydesk'ta açık olan klasöre gidebiliyor: Ctrl+G ile ya da kendiliğinden."
 
 [[card]]
 icon = "keyboard"

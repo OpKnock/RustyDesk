@@ -19,10 +19,10 @@ The [workspace manifest](../../Cargo.toml) lists the members and pins the projec
 
 [rf-app's entry point](../../crates/rf-app/src/lib.rs) dispatches by argument. A second file-manager launch normally passes a request to the existing instance. Closing the last window can leave that process running. A window's lifetime can therefore be much shorter than a cache's or a subscription's.
 
-- DirectLook runs as `rustyfiles.exe --directlook`. [directlook.exe](../../crates/rf-launcher/src/directlook.rs) starts that mode for callers that use the old name. DirectLook has [its own instance channel](../../crates/rf-app/src/look/ipc.rs).
+- DirectLook runs as `rustydesk.exe --directlook`. [directlook.exe](../../crates/rf-launcher/src/directlook.rs) starts that mode for callers that use the old name. DirectLook has [its own instance channel](../../crates/rf-app/src/look/ipc.rs).
 - `--dock` and `--shell` enter the Dock host in its own process. The [host](../../crates/rf-app/src/dock/host.rs) manages monitor windows. [parts.rs](../../crates/rf-app/src/dock/parts.rs) decides which parts run. `dock_enabled` starts off. Desktop, taskbar hiding, Windows key, switcher, tray and volume keys have individual choices. `desktop_only` allows the desktop alone. Shell mode has extra safeguards. Use `parts::runs` instead of inferring behaviour from one stored field.
 - The [guard](../../crates/rf-shellguard/src/lib.rs) keeps crash recovery and the return to Explorer separate from the host. Its state machine can be tested with fakes. The [sign-in runner](../../crates/rf-app/src/shell/startup.rs) requires the guard's signal, a check for Explorer and a session marker. See [startup](../shell-startup.md).
-- [rf-dialog](../../crates/rf-dialog/src/lib.rs) runs inside another program. It forwards setup to the real Windows dialog. If the caller adds custom controls or rustyfiles cannot answer, Windows can show the prepared dialog. Preserve that fallback.
+- [rf-dialog](../../crates/rf-dialog/src/lib.rs) runs inside another program. It forwards setup to the real Windows dialog. If the caller adds custom controls or rustydesk cannot answer, Windows can show the prepared dialog. Preserve that fallback.
 - [Add-ons](../addons.md) are separate programs. A failed download, missing executable or unavailable service should affect its own action. Let the rest of the window work.
 
 ## Keep the window responsive

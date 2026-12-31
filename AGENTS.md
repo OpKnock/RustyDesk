@@ -6,7 +6,7 @@ Short rules for a tool that writes code here (and for the person driving it). Th
 ## Before you write anything
 
 1. **Work from today's `main` of `OpKnock/RustyDesk`.** RustyDesk is a derivative of
-   [RustyFiles](https://github.com/gelenmedya/rustyfiles) that syncs upstream through
+   [RustyDesk](https://github.com/OpKnock/RustyDesk) that syncs upstream through
    `.github/workflows/upstream-sync.yml`; pull new upstream work with that workflow or
    `python scripts/upstream_sync.py --push`, never by force-pushing over `main`.
    Read the code as it is there, not the released version the issue was written against.

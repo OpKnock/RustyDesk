@@ -1,7 +1,7 @@
 # WinRust inside RustyDesk
 
 This folder is a vendored copy of [HuhDept/WinRust](https://github.com/HuhDept/WinRust) at commit
-`958e28dc29dbdeb97705f50a2a3371f1c8819342` (2026-12-31), kept as an independent nested Cargo
+`bc4288fa05ea98d080506e8f4a09ab67eaf62952` (2026-12-31), kept as an independent nested Cargo
 workspace. It is **not** part of RustyDesk's root workspace and is **not** linked into `rustydesk.exe`.
 
 - Upstream: <https://github.com/HuhDept/WinRust>

@@ -5,3 +5,4 @@ upstream-sync: resolved by rebranding upstream's side: crates/rf-app/src/lib.rs
 upstream-sync: resolved by rebranding upstream's side: crates/rf-win/src/shell_switch.rs
 upstream-sync: resolved by rebranding upstream's side: docs/contributing/testing.md
 upstream-sync: WARNING: some conflicts could not be auto-resolved, forcing ours
+upstream-sync: validating with cargo check (this can take a few minutes)

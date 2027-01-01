@@ -90,6 +90,7 @@ Set only the controls needed for the run. Many flags check presence, so a value 
 | `RUSTYDESK_FAKE_UPDATE=1` or `important`, `RUSTYDESK_WHATS_NEW_VERSION` | Simulate an [update](../../crates/rf-app/src/installer.rs) or select a version for [What's new](../../crates/rf-app/src/whats_new.rs) in a test configuration. |
 | `RUSTYDESK_RENDERER` | Compare `auto`, `gpu` and `cpu`. `RUSTYDESK_FAST_START` accepts `1` or `0` to pin the startup choice. |
 | `RUSTYDESK_GLASS=1`, `RUSTYDESK_NO_BACKDROP=1` | Request glass for a run or simulate missing system backdrops. Try them separately. |
+| `RUSTYDESK_NO_D3D11=1` | Simulate a graphics card that cannot draw HyperGlass (no Direct3D 11). |
 | `RUST_LOG`, `RUSTYDESK_TRACE_START`, `RUSTYDESK_TRACE_LIVE`, `RUSTYDESK_TRACE_STALL`, `RUSTYDESK_GPU_LOG`, `RUSTYDESK_GLASS_STATS` | [Time startup, lists and stalls or sample GPU use](performance-and-memory.md). |
 | `RUSTYDESK_TRACE_HANDOVER=1`, `RUSTYDESK_TRACE_OPEN=1` | Trace [handover](../../crates/rf-win/src/handover.rs) or [desktop open](../../crates/rf-app/src/shell/desktop/open.rs) in both processes. |
 | `RUSTYDESK_PREVIEW_TRACE=1`, `RUSTYDESK_LOOK_TRACE=1`, `RUSTYDESK_NO_PREFETCH=1` | Write `preview-trace.log` in the test config, time DirectLook on stderr or disable JPEG preview prefetch. |

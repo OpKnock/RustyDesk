@@ -8401,13 +8401,18 @@ impl Workspace {
                 .text_color(p.text_secondary)
                 .hover(|s| s.bg(p.hover))
                 .child(new_tab_icon)
+                // Keep TitleBar's WindowControlArea::Drag from making "+" HTCAPTION on Windows, which opens the system menu on right-click.
+                .occlude()
                 .on_mouse_down(MouseButton::Left, |_, _, cx| cx.stop_propagation())
                 .on_click(cx.listener(|this, _, window, cx| this.open_new_tab(window, cx)))
                 // a right click lists every tab, to find one among many (discussion 1101): the tab search of Ctrl+Shift+A
                 .on_mouse_down(MouseButton::Right, |_, _, cx| cx.stop_propagation())
                 .on_mouse_up(
                     MouseButton::Right,
-                    cx.listener(|this, _, window, cx| this.toggle_palette(crate::command_palette::PaletteMode::Tabs, window, cx)),
+                    cx.listener(|this, _, window, cx| {
+                        cx.stop_propagation();
+                        this.toggle_palette(crate::command_palette::PaletteMode::Tabs, window, cx);
+                    }),
                 )
         };
         // after the new tab has grown, the next "+" slides out from behind it

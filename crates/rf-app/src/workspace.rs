@@ -2455,6 +2455,7 @@ pub(crate) fn hide_all_windows(cx: &mut App) {
 }
 
 pub fn save_all_sessions(cx: &mut App) {
+    crate::restart_windows::remember_session(cx);
     let list = cx.try_global::<OpenWorkspaces>().map(|g| g.0.clone()).unwrap_or_default();
     for (handle, ws) in list {
         let Some(ws) = ws.upgrade() else { continue };
@@ -4334,6 +4335,20 @@ impl Workspace {
         self.active_tab().clone()
     }
 
+    pub(crate) fn is_dual_pane(&self) -> bool {
+        self.tabs.get(self.active).is_some_and(|t| t.right.is_some())
+    }
+
+    pub(crate) fn can_toggle_dual_pane(&self, cx: &App) -> bool {
+        self.tabs.get(self.active).is_some_and(|t| {
+            t.right.is_some() || dual_pane_allowed(self.picker.is_some(), matches!(t.left.read(cx).location(), Location::Settings))
+        })
+    }
+
+    pub(crate) fn is_shelf_open(&self) -> bool {
+        self.shelf_open
+    }
+
     /// Settings → "dual_pane_tab_card": the pointer came onto (`on`) or left a dual-pane tab (`key`: its left pane). Coming from
     /// outside the tabs the card opens after a moment, so a pointer on its way past the tab bar opens none; from another tab's card it
     /// is there at once, without folding out again, so moving along the tabs does not make it flicker. Leaving, it folds away.
@@ -4527,10 +4542,17 @@ impl Workspace {
             (v.filter.query.clone(), v.query_by_filter)
         };
         // (panes with a strip each show their own: it goes by what they are filtered by. The shared strip comes back too for a choice
-        // made in a pane's own one, before the setting went off: files would be missing with nothing to say why)
+        // or filter text left in either pane before the setting went off: files would be missing with nothing to say why)
         let own_strips = self.panes_have_toolbar(cx);
         let tab = &self.tabs[self.active];
-        if !own_strips && std::iter::once(&tab.left).chain(&tab.right).any(|v| v.read(cx).has_choices()) {
+        let pane_filters: Vec<_> = std::iter::once(&tab.left)
+            .chain(&tab.right)
+            .map(|v| {
+                let v = v.read(cx);
+                (false, v.query_by_filter && !v.filter.query.is_empty(), v.has_choices())
+            })
+            .collect();
+        if !own_strips && any_pane_has_filter(&pane_filters) {
             self.filter_bar = true;
         }
         if by_filter && !q.is_empty() {
@@ -6888,12 +6910,15 @@ impl Workspace {
             self.filter_input.update(cx, |s, cx| s.focus(window, cx));
         } else {
             self.filter_input.update(cx, |s, cx| s.set_value("", window, cx));
-            // (the search box's text is not the strip's to clear)
-            self.bars_pane(cx).update(cx, |v, cx| {
-                if v.query_by_filter {
-                    v.set_query(String::new(), cx)
-                }
-            });
+            // (the search box's text is not the strip's to clear; clear every tab and pane, matching `clear_choices`)
+            let views: Vec<_> = self.tabs.iter().flat_map(|t| [Some(t.left.clone()), t.right.clone()]).flatten().collect();
+            for view in views {
+                view.update(cx, |v, cx| {
+                    if should_clear_filter_text(v.query_by_filter) {
+                        v.set_query(String::new(), cx);
+                    }
+                });
+            }
             self.clear_choices(cx);
             self.focus_active(window, cx);
         }
@@ -10677,7 +10702,7 @@ impl Workspace {
                 button.w(command_width)
             }
         };
-        let drop = |id: &'static str, icon: L, label: Option<&'static str>, tip: &'static str, enabled: bool, look: crate::toolbar_layout::Look, cx: &mut Context<Self>, which: fn(&Self, &App) -> crate::ctx_menu::BarMenu| {
+        let drop = |id: &'static str, icon: L, label: Option<&'static str>, tip: &'static str, enabled: bool, look: crate::toolbar_layout::Look, cx: &mut Context<Self>, which: fn(&Self, &Context<Self>) -> crate::ctx_menu::BarMenu| {
             // (a word of its own, or the tooltip's: "Sırala ve gruplandır")
             let label: Option<SharedString> = look.word_shown(label.is_some()).then(|| label.map(SharedString::from).unwrap_or_else(|| crate::i18n::t(tip).into()));
             // (where the button stands, so its menu can open on its left edge: a click carries no bounds, issue 1876)
@@ -10930,7 +10955,12 @@ impl Workspace {
                 // (in the Explorer look only: in the other one they stand in the right group)
                 "sort" => on("sort").then(|| drop("cb-sort", L::ArrowUpDown, sort_label, "Sırala ve gruplandır", can_organize, look("sort"), cx, |_, _| crate::ctx_menu::BarMenu::Sort).into_any_element()),
                 "view" => on("view").then(|| {
-                    drop("cb-view", L::LayoutGrid, view_label, "Görünüm", true, look("view"), cx, move |this, _| crate::ctx_menu::BarMenu::View { dual: this.tabs[this.active].right.is_some(), shelf: this.shelf_open }).into_any_element()
+                    drop("cb-view", L::LayoutGrid, view_label, "Görünüm", true, look("view"), cx, move |this, cx| crate::ctx_menu::BarMenu::View {
+                        workspace: cx.entity().downgrade(),
+                        dual: this.is_dual_pane(),
+                        can_split: this.can_toggle_dual_pane(cx),
+                        shelf: this.is_shelf_open(),
+                    }).into_any_element()
                 }),
                 _ => None,
             };
@@ -11179,7 +11209,12 @@ impl Workspace {
                         }),
                         "sort" => (!windows_theme && on("sort")).then(|| drop("cb-sort", L::ArrowUpDown, None, "Sırala ve gruplandır", can_organize, look("sort"), cx, |_, _| crate::ctx_menu::BarMenu::Sort).into_any_element()),
                         "view" => (!windows_theme && on("view")).then(|| {
-                            drop("cb-view", L::LayoutGrid, None, "Görünüm", true, look("view"), cx, move |this, _| crate::ctx_menu::BarMenu::View { dual: this.tabs[this.active].right.is_some(), shelf: this.shelf_open }).into_any_element()
+                            drop("cb-view", L::LayoutGrid, None, "Görünüm", true, look("view"), cx, move |this, cx| crate::ctx_menu::BarMenu::View {
+                                workspace: cx.entity().downgrade(),
+                                dual: this.is_dual_pane(),
+                                can_split: this.can_toggle_dual_pane(cx),
+                                shelf: this.is_shelf_open(),
+                            }).into_any_element()
                         }),
                         // (the line before it stays with it, wherever it stands)
                         "preview" => on("preview").then(|| {
@@ -14957,28 +14992,57 @@ fn tab_path_shown(path: &str, max_w: f32, measure: &dyn Fn(&str) -> f32) -> Stri
 /// two "Programs" tabs, one under ProgramData and one under the user's AppData): the nearest level whose name differs, up to five
 /// levels; `None` for a tab whose folder name no other tab has, and for places that are no folder.
 pub(crate) fn tab_hints(paths: &[Option<PathBuf>]) -> Vec<Option<String>> {
+    use std::collections::HashMap;
+    let mut hints = vec![None; paths.len()];
+    if paths.len() < 2 {
+        return hints;
+    }
     let name = |p: &Path| p.file_name().map(|n| n.to_string_lossy().to_lowercase());
     let level = |p: &Path, up: usize| -> Option<String> { p.ancestors().nth(up).and_then(|a| a.file_name().or_else(|| a.to_str().map(std::ffi::OsStr::new))).map(|n| n.to_string_lossy().trim_end_matches('\\').to_string()) };
-    paths
-        .iter()
-        .map(|me| {
-            let me = me.as_deref()?;
-            let mine = name(me)?;
-            let others: Vec<&Path> = paths
-                .iter()
-                .flatten()
-                .map(PathBuf::as_path)
-                .filter(|o| name(o).as_deref() == Some(mine.as_str()) && !o.as_os_str().eq_ignore_ascii_case(me.as_os_str()))
-                .collect();
-            if others.is_empty() {
-                return None;
+    // Group same-named folders once instead of folding every other name for every tab on every render.
+    let mut groups: HashMap<String, Vec<(usize, &Path)>> = HashMap::new();
+    for (i, path) in paths.iter().enumerate() {
+        if let Some(path) = path.as_deref() {
+            if let Some(key) = name(path) {
+                groups.entry(key).or_default().push((i, path));
             }
-            (1..=5).find_map(|up| {
-                let here = level(me, up)?;
-                others.iter().all(|o| level(o, up).is_none_or(|t| !t.eq_ignore_ascii_case(&here))).then_some(here)
-            })
-        })
-        .collect()
+        }
+    }
+    for group in groups.into_values().filter(|g| g.len() > 1) {
+        // Repeated tabs of the same path do not need to distinguish one another.
+        // The original path comparison ignores ASCII case only; the encoded byte key does too.
+        let mut distinct: HashMap<Vec<u8>, Vec<(usize, &Path)>> = HashMap::new();
+        for (i, path) in group {
+            distinct.entry(path.as_os_str().as_encoded_bytes().to_ascii_lowercase()).or_default().push((i, path));
+        }
+        if distinct.len() < 2 {
+            continue;
+        }
+        let mut unresolved = distinct.len();
+        for up in 1..=5 {
+            let mut counts: HashMap<String, usize> = HashMap::new();
+            let levels: Vec<_> = distinct.values().map(|tabs| {
+                let key = level(tabs[0].1, up).map(|s| s.to_ascii_lowercase());
+                if let Some(key) = &key {
+                    *counts.entry(key.clone()).or_default() += 1;
+                }
+                (tabs, key)
+            }).collect();
+            for (tabs, key) in levels {
+                if hints[tabs[0].0].is_none() && key.as_ref().is_some_and(|key| counts.get(key) == Some(&1)) {
+                    // Keep each tab's own spelling, even if another tab of the same path has different case.
+                    for &(i, path) in tabs {
+                        hints[i] = level(path, up);
+                    }
+                    unresolved -= 1;
+                }
+            }
+            if unresolved == 0 {
+                break;
+            }
+        }
+    }
+    hints
 }
 
 /// What a screen reader says for an icon-only button: its tooltip without the key ("Geri  (Alt+←)" is "Geri"), the same words a
@@ -16504,13 +16568,20 @@ impl Render for Workspace {
         // (Settings → `dual_pane_own_toolbar`: each pane draws its own further down)
         let own_toolbar = self.panes_have_toolbar(cx);
         if std::mem::replace(&mut self.bars_in_panes, own_toolbar) && !own_toolbar {
-            // (one pane is left, or the setting went off: a strip that was open over the pane goes on as the shared one)
-            let was_open = self.bars_pane(cx).update(cx, |v, _| {
-                let shown = v.filter_row_shown();
-                v.filter_row = false;
-                shown
-            });
-            self.filter_bar |= was_open;
+            // (one pane is left, or the setting went off: keep the shared strip open if either pane of the active tab had one,
+            // and clear per-pane flags on every tab so none stay hidden behind the shared bar)
+            let active_filters: Vec<_> = std::iter::once(&self.tabs[self.active].left)
+                .chain(&self.tabs[self.active].right)
+                .map(|v| {
+                    let v = v.read(cx);
+                    (v.filter_row, v.query_by_filter && !v.filter.query.is_empty(), v.has_choices())
+                })
+                .collect();
+            self.filter_bar |= any_pane_has_filter(&active_filters);
+            let views: Vec<_> = self.tabs.iter().flat_map(|t| [Some(t.left.clone()), t.right.clone()]).flatten().collect();
+            for view in views {
+                view.update(cx, |v, _| v.filter_row = false);
+            }
         }
         let bar_drawn = show_commandbar && show_toolbar && !own_toolbar;
         let commandbar = bar_drawn.then(|| {
@@ -18138,6 +18209,26 @@ mod tests {
     }
 
     #[test]
+    fn tab_hints_keep_duplicate_paths_and_original_parent_spelling() {
+        let p = |s: &str| Some(PathBuf::from(s));
+        let hints = tab_hints(&[
+            p("C:/A/Shared/Reports"),
+            p("c:/a/shared/reports"),
+            p("D:/B/Shared/REPORTS"),
+            p("D:/B/Other/Reports"),
+            p("C:/Unique"),
+            None,
+        ]);
+        assert_eq!(hints[0].as_deref(), Some("A"));
+        assert_eq!(hints[1].as_deref(), Some("a"));
+        assert_eq!(hints[2], None, "each ancestor is shared by another different path");
+        assert_eq!(hints[3].as_deref(), Some("Other"));
+        assert_eq!(hints[4], None);
+        assert_eq!(hints[5], None);
+        assert_eq!(tab_hints(&[p("C:/A/Reports"), p("c:/a/reports")]), vec![None, None]);
+    }
+
+    #[test]
     fn selection_status_formats_size_and_media_duration() {
         // Single clip: "<item> · <size> · <Duration> 3:25"
         let single_3m25s = (3 * 60 + 25) * 10_000_000u64;
@@ -19751,6 +19842,16 @@ fn filter_button_enabled(filter_open: bool, loc: &Location) -> bool {
     filter_open || can_sort_or_filter(loc)
 }
 
+/// Whether any pane in the list has an open filter strip or active filter (`filter_row`, typed filter query, choices).
+fn any_pane_has_filter(panes: &[(bool, bool, bool)]) -> bool {
+    panes.iter().any(|&(row_open, has_text, has_choices)| row_open || has_text || has_choices)
+}
+
+/// Whether closing the shared filter strip clears a pane's query (leaves search-box queries alone).
+fn should_clear_filter_text(query_by_filter: bool) -> bool {
+    query_by_filter
+}
+
 /// Whether the search key (Ctrl+F) goes to the search box of the page rather than to the toolbar's, which looks for files: Settings
 /// has a box of its own (issue 6634).
 fn search_key_is_for_settings(loc: &Location) -> bool {
@@ -19828,6 +19929,22 @@ mod picker_single_pane_tests {
             assert!(!search_key_is_for_settings(&loc), "{loc:?}");
             assert_eq!(search_button_tip(&loc).1, "Ctrl+F", "{loc:?}");
         }
+    }
+
+    #[test]
+    fn closing_shared_filter_clears_typed_filters_and_keeps_search_queries() {
+        use super::should_clear_filter_text;
+        assert!(should_clear_filter_text(true), "a pane's typed filter is cleared when the shared strip closes");
+        assert!(!should_clear_filter_text(false), "a search-box query is kept when the shared strip closes");
+    }
+
+    #[test]
+    fn turning_off_pane_toolbars_keeps_inactive_panes_filter_visible() {
+        use super::any_pane_has_filter;
+        assert!(!any_pane_has_filter(&[(false, false, false), (false, false, false)]));
+        assert!(any_pane_has_filter(&[(true, false, false), (false, false, false)]), "open empty strip on the inactive pane");
+        assert!(any_pane_has_filter(&[(false, true, false), (false, false, false)]), "typed filter text on the inactive pane");
+        assert!(any_pane_has_filter(&[(false, false, true), (false, false, false)]), "filter choices on the inactive pane");
     }
 
     #[test]

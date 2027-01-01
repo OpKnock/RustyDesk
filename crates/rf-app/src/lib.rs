@@ -2364,6 +2364,8 @@ pub fn main() {
         rf_core::sort::set_char_collator(rf_win::collate::compare_chars);
         configure_text_encoding();
         settings::apply_window_theme(cx);
+        #[cfg(windows)]
+        glass::watch_slow_card(cx);
         settings::prewarm_icon_pack(cx);
         cx.set_global(tags::load());
         cx.set_global(stopped_drives::StoppedDrives::default());
@@ -2457,9 +2459,10 @@ pub fn main() {
                     }
                     let _ = cx.update(|cx| {
                         if no_session {
+                            restart_windows::forget_session();
                             // A window saved before an update can contain the same crashing tab (issue 8143).
                             let _ = open_main_window_handle(workspace::WindowStart::WithoutSession, None, None, cx);
-                        } else if restart_windows::reopen(cx) == 0 || first.is_some() {
+                        } else if restart_windows::reopen_all(cx) == 0 || first.is_some() {
                             // After a restart, open an explicitly requested folder alongside the restored windows (issue 5132).
                             open_main_window(first, None, None, cx);
                         }

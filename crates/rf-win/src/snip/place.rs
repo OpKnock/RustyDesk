@@ -67,7 +67,7 @@ pub fn is_ours(hwnd: isize) -> bool {
     pid != 0 && pid == unsafe { GetCurrentProcessId() }
 }
 
-/// Whether the window is a menu or a panel of another rustyfiles process: the Dock runs in one of its own. Those have no caption, a
+/// Whether the window is a menu or a panel of another rustydesk process: the Dock runs in one of its own. Those have no caption, a
 /// file window has one.
 pub fn is_our_popup(hwnd: isize) -> bool {
     use windows::Win32::UI::WindowsAndMessaging::{GWL_STYLE, GetWindowLongPtrW, GetWindowThreadProcessId, WS_CAPTION};

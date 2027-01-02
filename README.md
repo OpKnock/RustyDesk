@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img src="docs/assets/rustydesk-banner.png" alt="RustyDesk — a fast, low-memory file manager and desktop companion for Windows" width="100%">
 </p>
 
@@ -118,8 +118,8 @@ Installed copies ask GitHub Releases for the newest non-prerelease tag (or newes
 
 RustyDesk tracks both upstreams automatically:
 
-- [`.github/workflows/upstream-sync.yml`](.github/workflows/upstream-sync.yml) runs daily and by hand.
-- [`scripts/upstream_sync.py`](scripts/upstream_sync.py) merges `gelenmedya/rustyfiles` `main`, resolves conflicts that differ only by the rebrand (takes upstream's side and rebrands it), re-applies [`scripts/rebrand.py`](scripts/rebrand.py) to every touched file, runs `cargo check`, commits and pushes. Conflicts in files RustyDesk owns (the AI page, Shell Tools page, installer and workspace hooks) and compile failures abort cleanly, leave `main` untouched and open/update an issue.
+- [`.github/workflows/upstream-sync.yml`](.github/workflows/upstream-sync.yml) runs hourly and by hand.
+- [`scripts/upstream_sync.py`](scripts/upstream_sync.py) merges `gelenmedya/rustyfiles` `main`, resolves conflicts by taking upstream's side and rebranding, re-applies [`scripts/rebrand.py`](scripts/rebrand.py) to every touched file, runs `cargo check` (logs only, never blocks), commits and pushes. Conflicts in files RustyDesk owns (the AI page, Shell Tools page, installer and workspace hooks) are auto-resolved but trigger a GitHub issue for review.
 - The same run refreshes `shell/winrust/` from `HuhDept/WinRust` `main` (keeping `RUSTYDESK-NOTICE.md`).
 - `python scripts/rebrand.py --root .` can be run locally at any time; it is idempotent.
 

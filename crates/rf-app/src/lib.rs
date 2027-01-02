@@ -20,6 +20,8 @@ pub(crate) use linux_stubs::{
     taskbar_preview, update_splash, video_thumb_helper,
 };
 
+mod ai_view;
+mod shell_tools_view;
 mod actions;
 #[cfg(windows)]
 mod admin_helper;

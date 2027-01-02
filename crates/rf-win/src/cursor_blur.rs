@@ -821,7 +821,7 @@ fn should_pause(p: &PauseProbe<'_>) -> bool {
         "NVIDIA GeForce Overlay",
         "WPETrayWindow",
         "WPEEventWindow",
-        "rustyfiles.CursorBlur",
+        "rustydesk.CursorBlur",
     ];
     if IGNORED_CLASSES.iter().any(|c| p.fg_class.eq_ignore_ascii_case(c)) {
         return false;
@@ -2139,7 +2139,7 @@ mod tests {
             "Shell_SecondaryTrayWnd",
             "CEF-OSC-WIDGET",
             "NVIDIA GeForce Overlay",
-            "rustyfiles.CursorBlur",
+            "rustydesk.CursorBlur",
             "cef-osc-widget",
         ] {
             let p = PauseProbe {

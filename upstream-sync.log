@@ -1,4 +1,4 @@
-upstream-sync: fetching gelenmedya/rustyfiles main
+upstream-sync: fetching gelenmedya/rustydesk main
 upstream-sync: merging 102 new upstream commit(s) from 36307ced4b
 upstream-sync: both deleted: warning: in the working copy of 'upstream-sync.log', CRLF will be replaced by LF the next time Git touches it
 upstream-sync: resolved by rebranding upstream's side: addons.json

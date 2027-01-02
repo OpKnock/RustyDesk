@@ -234,7 +234,7 @@ impl SessionWatch {
         self.foreground
     }
 
-    /// `popup`: the window in front is a menu or panel of another rustyfiles process (the Dock's). It closes by itself when the snip
+    /// `popup`: the window in front is a menu or panel of another rustydesk process (the Dock's). It closes by itself when the snip
     /// begins, and what comes to the front then is the program the user was in: the overlay was gone half a second after it appeared.
     pub fn check_drag(&mut self, elapsed_ms: u64, foreground_now: isize, ours: bool, popup: bool, dragging: bool, screen_now: [i32; 5]) -> Option<EndReason> {
         if screen_now != self.screen {

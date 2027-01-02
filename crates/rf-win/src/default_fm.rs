@@ -242,7 +242,7 @@ pub fn set_app_icon(icon: Option<&str>, classes_root: &str) -> bool {
     app.set_string("ApplicationIcon", wanted).is_ok()
 }
 
-/// The same for "Open in rustyfiles" in Explorer's menu, which kept the program's own icon too (issue 3416). True when it changed.
+/// The same for "Open in rustydesk" in Explorer's menu, which kept the program's own icon too (issue 3416). True when it changed.
 /// Nothing is written where the entry is off.
 pub fn set_menu_icon(icon: Option<&str>, classes_root: &str) -> bool {
     let mut changed = false;
@@ -529,26 +529,26 @@ mod tests {
         let _ = CURRENT_USER.remove_tree(root.trim_end_matches(r"\Classes"));
     }
 
-    /// Issue 3416: "Open in rustyfiles" in Explorer's menu shows the icon chosen in Settings, also after the program has moved, and
+    /// Issue 3416: "Open in rustydesk" in Explorer's menu shows the icon chosen in Settings, also after the program has moved, and
     /// the program's own again when the choice is taken back.
     #[test]
     fn the_menu_entry_shows_the_chosen_app_icon() {
-        let root = format!(r"Software\rustyfiles-test-menu-icon-{}\Classes", std::process::id());
+        let root = format!(r"Software\rustydesk-test-menu-icon-{}\Classes", std::process::id());
         let icon = |class: &str| CURRENT_USER.open(format!(r"{root}\{class}\shell\{MENU_VERB}")).unwrap().get_string("Icon").unwrap();
         // (a program with an icon that is on every PC)
         let folder = format!(r"{}\explorer.exe", std::env::var("WINDIR").unwrap());
         assert!(!set_menu_icon(Some(&folder), &root));
         assert!(CURRENT_USER.open(&root).is_err(), "choosing an icon does not turn the entry on");
-        add_menu_entry(r"C:\a\rustyfiles.exe", "Open in rustyfiles", &root).unwrap();
+        add_menu_entry(r"C:\a\rustydesk.exe", "Open in rustydesk", &root).unwrap();
         assert!(set_menu_icon(Some(&folder), &root));
         for class in MENU_CLASSES {
             assert_eq!(icon(class), format!("\"{folder}\",0"), "{class}");
         }
         assert!(!set_menu_icon(Some(&folder), &root), "nothing to do the second time");
-        assert!(heal_menu_entry(r"C:\b\rustyfiles.exe", "Open in rustyfiles", &root));
+        assert!(heal_menu_entry(r"C:\b\rustydesk.exe", "Open in rustydesk", &root));
         assert_eq!(icon("Drive"), format!("\"{folder}\",0"), "the program has moved");
         assert!(set_menu_icon(None, &root));
-        assert_eq!(icon("Drive"), r#""C:\b\rustyfiles.exe",0"#);
+        assert_eq!(icon("Drive"), r#""C:\b\rustydesk.exe",0"#);
         let _ = CURRENT_USER.remove_tree(root.trim_end_matches(r"\Classes"));
     }
 

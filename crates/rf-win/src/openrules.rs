@@ -273,7 +273,7 @@ mod tests {
     #[test]
     fn copies_in_the_temporary_folder_are_not_recent() {
         let temp = Path::new(r"C:\Users\me\AppData\Local\Temp\");
-        assert!(is_temporary(Path::new(r"c:\users\ME\appdata\local\temp\rustyfiles-arsiv\1\a.pdf"), temp));
+        assert!(is_temporary(Path::new(r"c:\users\ME\appdata\local\temp\rustydesk-arsiv\1\a.pdf"), temp));
         assert!(!is_temporary(Path::new(r"C:\Users\me\AppData\Local\Temporary\a.pdf"), temp));
         assert!(!is_temporary(Path::new(r"G:\My Drive\a.pdf"), temp));
     }

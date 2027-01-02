@@ -508,7 +508,7 @@ mod tests {
     /// The shell itself: an icon file with only a 48 px frame, asked for at a size above it.
     #[test]
     fn an_icon_without_a_big_frame_fills_the_size_it_is_drawn_at() {
-        let ico = std::env::temp_dir().join(format!("rustyfiles-only-48-px-{}.ico", std::process::id()));
+        let ico = std::env::temp_dir().join(format!("rustydesk-only-48-px-{}.ico", std::process::id()));
         image::RgbaImage::from_pixel(48, 48, image::Rgba([0, 174, 66, 255])).save(&ico).unwrap();
         let b = icon_bgra(&IconSource::Shell(ico.to_string_lossy().into_owned()), 54);
         let _ = std::fs::remove_file(&ico);
@@ -524,7 +524,7 @@ mod tests {
     fn an_icon_without_a_big_frame_fills_its_size_on_a_scaled_display() {
         let child = std::process::Command::new(std::env::current_exe().unwrap())
             .args(["--exact", "dock::icons::tests::scaled_display_child", "--nocapture"])
-            .env("RUSTYFILES_ICON_SCALED_TEST", "1")
+            .env("RUSTYDESK_ICON_SCALED_TEST", "1")
             .output()
             .unwrap();
         assert!(child.status.success(), "{}", String::from_utf8_lossy(&child.stderr));
@@ -533,11 +533,11 @@ mod tests {
     #[test]
     fn scaled_display_child() {
         use windows::Win32::UI::HiDpi::{DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2, SetProcessDpiAwarenessContext};
-        if std::env::var_os("RUSTYFILES_ICON_SCALED_TEST").is_none() {
+        if std::env::var_os("RUSTYDESK_ICON_SCALED_TEST").is_none() {
             return;
         }
         unsafe { SetProcessDpiAwarenessContext(DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2) }.unwrap();
-        let ico = std::env::temp_dir().join(format!("rustyfiles-only-48-px-scaled-{}.ico", std::process::id()));
+        let ico = std::env::temp_dir().join(format!("rustydesk-only-48-px-scaled-{}.ico", std::process::id()));
         image::RgbaImage::from_pixel(48, 48, image::Rgba([0, 174, 66, 255])).save(&ico).unwrap();
         // (the loader Start uses: it asks the shell for 256 px, and at 64 px there is no box)
         let b = crate::dock::iconload::load_one(&[IconSource::Shell(ico.to_string_lossy().into_owned())], 54);

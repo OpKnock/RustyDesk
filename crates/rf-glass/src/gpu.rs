@@ -377,10 +377,10 @@ fn make_cb(g: &Geometry, look: &Look, src: (u32, u32), region: &Region, check: b
 // Device and shaders
 // ---------------------------------------------------------------------------------------------------------------------------------
 
-/// `RUSTYFILES_NO_D3D11=1`: the live glass finds no usable graphics card, to look at that state on a developer's PC. Read once.
+/// `RUSTYDESK_NO_D3D11=1`: the live glass finds no usable graphics card, to look at that state on a developer's PC. Read once.
 fn no_d3d11() -> bool {
     static V: std::sync::OnceLock<bool> = std::sync::OnceLock::new();
-    *V.get_or_init(|| std::env::var_os("RUSTYFILES_NO_D3D11").is_some())
+    *V.get_or_init(|| std::env::var_os("RUSTYDESK_NO_D3D11").is_some())
 }
 
 pub(super) struct Gpu {

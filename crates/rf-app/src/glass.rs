@@ -64,7 +64,7 @@ pub fn watch_slow_card(cx: &mut App) {
     });
     cx.spawn(async move |cx| {
         // (a slow card that is only played, see `rf-glass`: nobody waits three minutes for the end of a trial)
-        let mut rest = if std::env::var_os("RUSTYFILES_GLASS_FAKE_LOAD").is_some() { Duration::from_secs(10) } else { SLOW_REST };
+        let mut rest = if std::env::var_os("RUSTYDESK_GLASS_FAKE_LOAD").is_some() { Duration::from_secs(10) } else { SLOW_REST };
         while slow.next().await.is_some() {
             crate::settings::set_glass_card_slow(true);
             if forced() || !crate::settings::glass_card_slow() {

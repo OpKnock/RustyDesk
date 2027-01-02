@@ -16,8 +16,8 @@ icon = "sparkles"
 en = "Glass folders on the desktop"
 tr = "Masaüstünde cam klasörler"
 [card.text]
-en = "With \"HyperGlass icons\" in Settings, Appearance, folders on the rustyfiles desktop bend the wallpaper behind them and show what is inside. It is off at first."
-tr = "Ayarlar, Görünüm'deki \"HyperGlass simgeler\" açılınca rustyfiles masaüstündeki klasörler arkalarındaki duvar kâğıdını büküyor ve içindekileri gösteriyor. Başta kapalı."
+en = "With \"HyperGlass icons\" in Settings, Appearance, folders on the rustydesk desktop bend the wallpaper behind them and show what is inside. It is off at first."
+tr = "Ayarlar, Görünüm'deki \"HyperGlass simgeler\" açılınca rustydesk masaüstündeki klasörler arkalarındaki duvar kâğıdını büküyor ve içindekileri gösteriyor. Başta kapalı."
 
 [[card]]
 icon = "panel-bottom"

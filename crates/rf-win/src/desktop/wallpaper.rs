@@ -167,7 +167,7 @@ pub fn read_com(registry: std::sync::Arc<dyn RegRead + Send + Sync>) -> anyhow::
 
 /// `GetWallpaper` names the original picture, and Explorer goes on showing its own copy (`TranscodedWallpaper`, the registry's
 /// `WallPaper`) when that file was moved or deleted. Only the colour was left to our desktop then: a black screen beside Explorer
-/// that came back as soon as rustyfiles was closed (Discord, 2027-01-02). `copy` is that value; it is one picture, so it stands in
+/// that came back as soon as rustydesk was closed (Discord, 2027-01-02). `copy` is that value; it is one picture, so it stands in
 /// only where every monitor shows the same one. Returns the picture that is gone when the copy took its place.
 fn use_windows_copy(w: &mut Wallpaper, copy: Option<&Path>, there: &dyn Fn(&Path) -> bool) -> Option<PathBuf> {
     let copy = copy.filter(|c| rf_core::desktop::wallpaper::is_transcoded_copy(c))?;

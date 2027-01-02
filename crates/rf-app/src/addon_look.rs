@@ -87,7 +87,7 @@ pub fn describe(s: &crate::settings::Settings, p: &crate::theme::Palette, font: 
     })
 }
 
-/// The palette as rustyfiles' own windows paint it on `material`: with "Solid" there is nothing behind the window's thin wash, so its
+/// The palette as rustydesk' own windows paint it on `material`: with "Solid" there is nothing behind the window's thin wash, so its
 /// ground is opaque. hyperdownload painted the wash over nothing and was light grey with the dark theme's white text (issue 8576).
 fn on_ground(p: crate::theme::Palette, material: crate::settings::BackdropPref) -> crate::theme::Palette {
     if material == crate::settings::BackdropPref::Solid { p.matte() } else { p }

@@ -1636,7 +1636,7 @@ fn matching_history<'a>(used: &'a HashMap<String, Use>, query: &str, q: &'a Pars
 /// What lifts an item for one query, made once and shared by every source that answers it: what was opened before (for the
 /// candidates it adds), how often it is opened ([`boost`]) and whether it was chosen for these letters ([`pick_points`], the
 /// weights [`merge_with`] puts the best match first by). Made fresh for every query, never kept for the next one: making it is
-/// what reads the store again when the other rustyfiles process has written it since ([`with_store`]), so a choice made in the
+/// what reads the store again when the other rustydesk process has written it since ([`with_store`]), so a choice made in the
 /// dock's Start counts in the main app's search at the next keystroke. The maps sit behind an `Arc` so the dock can hand the one
 /// ranking it made for a keystroke to its worker thread and to every rebuild of the rows without copying them again.
 #[derive(Clone, Default)]

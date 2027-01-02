@@ -2894,7 +2894,7 @@ async fn probe_startup_folder_bounded(candidate: PathBuf, cx: &mut AsyncApp) -> 
     probe_startup_folder_within(STARTUP_PROBE_LIMIT, candidate, cx).await
 }
 
-/// Asks about the folder rustyfiles starts in before the first window is made, so that the window opens there. It opened on Home and
+/// Asks about the folder rustydesk starts in before the first window is made, so that the window opens there. It opened on Home and
 /// moved to the folder a moment later, seen at every Win+E that started the program (Discord, 2027-01-01). A folder that does not answer
 /// within [`FIRST_WINDOW_PROBE_LIMIT`] (a sleeping drive) does not hold the window up: it opens on Home and follows, as before.
 pub(crate) async fn know_startup_folder(cx: &mut AsyncApp) {

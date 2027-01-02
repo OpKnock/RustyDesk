@@ -116,7 +116,7 @@ With an installed add-on, rustydesk checks after about 30 seconds and then every
 
 If you change anything outside your installation and settings, provide one argument such as `"--uninstall"`. **Remove** starts the installed program with that argument alone when available. It waits up to 120 seconds, then proceeds with stopping remaining programs in that directory and removing the installation. Do not depend on a nonzero exit code cancelling removal.
 
-If versions without the argument are already out, add `"uninstall_from": "0.1.2"` with the first version that knows it. rustyfiles then removes an older installed version without starting it. Versions of rustyfiles before 1.3.6 do not know this field and pass the argument to every version.
+If versions without the argument are already out, add `"uninstall_from": "0.1.2"` with the first version that knows it. rustydesk then removes an older installed version without starting it. Versions of rustydesk before 1.3.6 do not know this field and pass the argument to every version.
 
 1. Recognise the argument before opening a window or activating another instance. Tell a running copy to save and stop.
 2. Remove your own sign-in entries, scheduled tasks, hooks and integrations. Restore cursor changes or files you hid. Keep the previous state so you can undo only your own changes.

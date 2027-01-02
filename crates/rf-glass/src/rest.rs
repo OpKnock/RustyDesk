@@ -213,10 +213,10 @@ const TOO_SLOW_FOR: Duration = Duration::from_secs(10);
 const TOO_SLOW_DRAWS: u32 = 8;
 const TOO_SLOW_PAUSE: Duration = Duration::from_secs(4);
 
-/// `RUSTYFILES_GLASS_FAKE_LOAD=60`: every backdrop counts as one that took this many ms, to see on a quick card what a slow one brings.
+/// `RUSTYDESK_GLASS_FAKE_LOAD=60`: every backdrop counts as one that took this many ms, to see on a quick card what a slow one brings.
 pub(super) fn fake_load() -> Option<Duration> {
     static MS: std::sync::OnceLock<Option<u64>> = std::sync::OnceLock::new();
-    MS.get_or_init(|| std::env::var("RUSTYFILES_GLASS_FAKE_LOAD").ok()?.trim().parse().ok()).map(Duration::from_millis)
+    MS.get_or_init(|| std::env::var("RUSTYDESK_GLASS_FAKE_LOAD").ok()?.trim().parse().ok()).map(Duration::from_millis)
 }
 
 /// Notices that the glass is too much for the card, see [`Strain::note`].

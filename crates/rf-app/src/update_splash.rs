@@ -96,7 +96,7 @@ fn play(send: impl Fn(Arc<RenderImage>) -> bool) {
 /// installed place was looked at; a portable copy lives in a folder of its own, so its new window was never seen, and the splash
 /// stayed until its two minutes were up.
 fn installed_exe() -> Option<PathBuf> {
-    exe_from_args(std::env::args()).or_else(|| Some(PathBuf::from(std::env::var_os("LOCALAPPDATA")?).join("rustydesk").join("current").join("rustydesk.exe")))
+    exe_from_args(crate::args()).or_else(|| Some(PathBuf::from(std::env::var_os("LOCALAPPDATA")?).join("rustydesk").join("current").join("rustydesk.exe")))
 }
 
 /// The `--exe=<path>` among the arguments.
